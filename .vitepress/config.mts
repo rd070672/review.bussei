@@ -138,6 +138,9 @@ export default defineConfig({
     sidebar: [
 
       { text: 'December, 2026', collapsed: false, items: [
+        { text: '2026-12-19', collapsed: false, items: [
+          { text: "柔らかい障害物が生む平均流と異常拡散", link: '/topic/2612/2026-12-19_active-particle-transport-through-soft-obstacles' },
+        ]},
         { text: '2026-12-18', collapsed: false, items: [
           { text: "水素で覆われたタングステンでは水素原子はどこで跳ね返るか", link: '/topic/2612/2026-12-18_hydrogen-scattering-from-tungsten-surfaces' },
           { text: "まれに長く続く外力がつくる定常分布のピーク・端・裾", link: '/topic/2612/2026-12-18_heavy-tailed-forcing-shapes-stationary-distributions' },

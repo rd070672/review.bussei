@@ -21,6 +21,9 @@ hero:
 
 ## トピック記事
 
+### 2026年12月19日更新
+- [柔らかい障害物が生む平均流と異常拡散](topic/2612/2026-12-19_active-particle-transport-through-soft-obstacles)
+
 ### 2026年12月18日更新
 - [水素で覆われたタングステンでは水素原子はどこで跳ね返るか](topic/2612/2026-12-18_hydrogen-scattering-from-tungsten-surfaces)
 - [まれに長く続く外力がつくる定常分布のピーク・端・裾](topic/2612/2026-12-18_heavy-tailed-forcing-shapes-stationary-distributions)
