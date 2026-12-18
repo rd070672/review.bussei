@@ -1,6 +1,10 @@
 :root {
   --vp-layout-top-height: 42px;
-  --vp-font-family-base: "Inter", "Hiragino Kaku Gothic ProN", "Yu Gothic Medium", "Yu Gothic", Meiryo, sans-serif;
+  /* Codex デスクトップ版の本文・コードの既定フォント */
+  --vp-font-family-base: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --vp-font-family-mono: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --series-gutter: 24px;
+  --series-width: min(1152px, 100% - 2 * var(--series-gutter));
   --vp-c-brand-1: color-mix(in srgb, var(--accent) 85%, #101923);
   --vp-c-brand-2: var(--accent);
   --vp-c-brand-3: var(--vp-c-brand-1);
@@ -17,13 +21,13 @@
   --vp-button-brand-text: #141920;
 }
 .bussei-strip { position: fixed; inset: 0 0 auto; z-index: 35; height: var(--vp-layout-top-height); background: var(--vp-c-bg); border-bottom: 1px solid var(--vp-c-divider) }
-.bussei-strip div { max-width: 1440px; margin: auto; display:flex; align-items:center; height:100%; padding-inline:clamp(12px,3vw,44px); gap: clamp(14px,3vw,38px) }
+.bussei-strip div { width: var(--series-width); margin: auto; display:flex; align-items:center; height:100%;  gap: clamp(14px,3vw,38px) }
 .bussei-strip a { display:flex; height:100%; align-items:center; gap:6px; color:var(--vp-c-text-2); font-size:14px; font-weight:600; border-bottom: 3px solid transparent; padding-top:3px }
 .bussei-strip a:first-child { font-size:18px; letter-spacing:-.04em; font-weight:750; margin-right:8px; color:var(--vp-c-text-1) }
 .bussei-strip a:hover,.bussei-strip a[aria-current] { color: var(--vp-c-brand-1); border-color:var(--accent) }
 .bussei-trail { font-size:12px; line-height:1.7; color:var(--vp-c-text-2); margin:0 0 18px; overflow-wrap:anywhere }
 .bussei-trail a,.bussei-related strong,.bussei-missing a { color:var(--vp-c-brand-1) }
-.bussei-related { max-width:1000px; width:calc(100% - 32px); margin:24px auto; display:grid; gap:10px }
+.bussei-related { width:var(--series-width); margin:24px auto; display:grid; gap:10px }
 .bussei-related a { display:flex; gap:12px; padding:14px 16px; font-size:14px; border:1px solid var(--vp-c-divider); border-radius:12px }
 .bussei-related a:hover,.VPFeature:hover { border-color:var(--vp-c-brand-1) }
 .bussei-related strong { min-width:54px }
@@ -41,4 +45,56 @@
  .bussei-strip a { font-size:13px }
  .bussei-strip a:first-child { font-size:16px; margin-right:0 }
  .bussei-strip img { width:21px }
+}
+
+@media(min-width:640px) { :root { --series-gutter:48px } }
+@media(min-width:960px) { :root { --series-gutter:64px } }
+@media(max-width:359px) { :root { --series-gutter:16px } }
+body,button,input,select,textarea { font-family:var(--vp-font-family-base) }
+code,pre,kbd,samp { font-family:var(--vp-font-family-mono) }
+html { scroll-padding-top:calc(var(--vp-nav-height) + var(--vp-layout-top-height) + 12px) }
+.bussei-frame,.VPHome .home-articles.vp-doc,.VPHome .vp-doc.container {
+  width:var(--series-width); margin-inline:auto; padding-inline:0; max-width:none;
+}
+.VPNav .VPNavBar:not(.has-sidebar) .wrapper { padding-inline:0 }
+.VPNav .VPNavBar:not(.has-sidebar) .wrapper > .container { width:var(--series-width); max-width:none }
+@media(max-width:767px) {
+  .VPNav .VPNavBar:not(.has-sidebar) .content-body { margin-right:-12px }
+}
+@media(min-width:768px) and (max-width:1099px) {
+  .VPNav .VPNavBar:not(.has-sidebar) .VPNavBarSocialLinks {display:none}
+  .VPNav .VPNavBar:not(.has-sidebar) .content-body .appearance::before { display:none }
+  .VPNav .VPNavBar:not(.has-sidebar) .VPNavBarSearch {padding-left:12px}
+}
+.VPHome .VPHero.VPHomeHero {
+  padding-inline:var(--series-gutter);
+  padding-top:calc(var(--vp-nav-height) + var(--vp-layout-top-height) + clamp(44px,6vw,80px));
+}
+.VPHome .VPHero.VPHomeHero .heading .text {
+  margin-top:1lh; padding:0; letter-spacing:-.025em;
+}
+@media(max-width:639px){
+  .VPHome .VPHero.VPHomeHero .heading .text {font-size:min(32px,8.6vw)}
+}
+.VPNavBar.home.top:not(.screen-open) :is(.VPNavBarTitle .title,.VPNavBarMenuLink,.VPFlyout > .button,.VPSocialLink,.VPNavBarHamburger){
+  color:#fff; --vp-c-text-1:#fff; --vp-c-text-2:#edf3ff;
+}
+.VPNavBar.home.top:not(.screen-open) .VPNavBarHamburger .container > span {background-color:currentColor}
+.VPNavBar.home.top:not(.screen-open) .VPFlyout > .button .text {color:inherit}
+.VPNavBar.home.top:not(.screen-open) :is(.VPNavBarMenuLink,.VPFlyout > .button,.VPSocialLink):hover {color:#cfe4ff}
+@media(max-width:767px) {
+  .VPNavBar.home.top:not(.screen-open) .DocSearch-Button { --vp-c-text-1:#fff; color:white; background:transparent }
+}
+.series-entrance .VPHome .VPHero {
+  color:#fff;
+  padding-bottom:120px;
+  background:linear-gradient(180deg,#030b20b8,transparent 35%),
+             linear-gradient(90deg,#061127d9 0%,#06112788 45%,#07112b0d 85%),
+             #0a1834 var(--cover) center center/cover no-repeat;
+}
+.series-entrance .VPHome .VPHero .tagline { color:#f1f6ff; text-shadow:0 1px 8px #0006 }
+.series-entrance .VPHome .VPHero .heading {text-shadow:0 3px 18px #03102655}
+@media(max-width:639px) {
+  .series-entrance .VPHome .VPHero {padding-bottom:84px}
+  .series-entrance .VPHome .VPHero .tagline { font-size:clamp(15px,4.5vw,18px);line-height:1.65 }
 }

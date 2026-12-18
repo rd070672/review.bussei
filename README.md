@@ -13,6 +13,12 @@
 - 論文の選定・生成にはローカルの Python、Codex と [従来の運用手順](AUTOMATION.md) を使用します。`.\Start-Arxiv.cmd --check-source` で取得を確認します。`.\Start-Arxiv.cmd` は定時実行、--now は即時投稿です。原本側のタスクと重ねて動かさないでください。data/ の SQLite、ログ、作業用ファイルは送信しません。
 - ランキングは毎日 05:23 JST と手動実行時に更新します。自動投稿後の Slack 通知には Settings → Secrets and variables → Actions で SLACK_WEBHOOK_URL の登録が必要です。未設定時は通知をスキップします。
 
+## 既存記事の修正と演習の追加
+
+1. `src/topic/YYMM/` で対象の原稿を開き、URLを維持するためファイル名はそのままにします。題名も変える場合は一覧とサイドバーを確認します。
+2. 読者向けの問いを追加するときは、既存の章構成を維持し、関連する節に対象図、比較条件、読み取る量と単位、考察する点を書きます。詳しい演習や計算は Notes や Tools の該当ページにリンクします。
+3. `npm.cmd run docs:dev` で図・数式・引用を確認し、Ctrl+C で停止します。`.\up --check` で対象を確認して `.\up` で公開します。親フォルダの `.\bussei\up-all --check` と `.\bussei\up-all` で4サイトをまとめて確認・送信できます。
+
 ## ビルドと公開
 
 Node.js 24 と npm を使用します。PowerShell で以下を実行します。

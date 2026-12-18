@@ -8,7 +8,7 @@ const sites = ['Bussei','Review','Notes','Tools']
 const current = computed(() => site.value.title.split(' |')[0])
 const address = name => 'https://' + (name === 'Bussei' ? '' : name.toLowerCase()+'.') + 'bussei.jp/'
 const slug = computed(() => frontmatter.value.articleLink || '/' + page.value.relativePath.replace(/^tool-/, 'tools/').replace(/\.md$/, ''))
-const related = computed(() => links[slug.value] || [])
+const related = computed(() => links[slug.value.replace(/\/index$/, '')] || [])
 </script>
 <template>
   <nav v-if="area==='top'" class="bussei-strip" aria-label="Bussei サイト一覧">
