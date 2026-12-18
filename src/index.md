@@ -9,7 +9,7 @@ hero:
   tagline: "物性物理と材料科学の論文紹介\narXiv cond-mat の新着論文から"
   actions:
     - theme: brand
-      text: このサイトについて
+      text: About
       link: /about
     - theme: brand
       text: 最新記事
