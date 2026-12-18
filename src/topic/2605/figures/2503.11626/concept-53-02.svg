@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">格子振動の間で角運動量を受け渡す</title><desc id="desc">Bi₂Se₃ の関連研究では非線形な結合を通じて別の振動モードへ角運動量が移る。主論文が扱う静的変位への整流とは、観測する量が異なる。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">格子振動の間で角運動量を受け渡す</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<ellipse cx="200" cy="95" rx="101" ry="64" fill="none" stroke="#25659a" stroke-width="3"/>
+<circle cx="301" cy="95" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="298.47" cy="91.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="250.5" cy="150.43" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="247.97" cy="147.35" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="149.5" cy="150.43" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="146.97" cy="147.35" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="99" cy="95" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="96.47" cy="91.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="149.5" cy="39.57" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="146.97" cy="36.49" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="250.5" cy="39.57" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="247.97" cy="36.49" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<text x="200" y="103" font-size="25" font-weight="550" fill="#25659a" text-anchor="middle">Eu</text>
+<path d="M178 31 214.8 31" stroke="#25659a" stroke-width="4" fill="none"/>
+<path d="M211.14 36.11 222 31 211.14 25.89Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">赤外活性な振動を駆動</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<ellipse cx="200" cy="95" rx="101" ry="64" fill="none" stroke="#08766e" stroke-width="3"/>
+<circle cx="301" cy="95" r="11" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="298.47" cy="91.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="250.5" cy="150.43" r="11" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="247.97" cy="147.35" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="149.5" cy="150.43" r="11" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="146.97" cy="147.35" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="99" cy="95" r="11" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="96.47" cy="91.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="149.5" cy="39.57" r="11" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="146.97" cy="36.49" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="250.5" cy="39.57" r="11" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="247.97" cy="36.49" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<text x="200" y="103" font-size="25" font-weight="550" fill="#08766e" text-anchor="middle">Eg</text>
+<path d="M178 31 214.8 31" stroke="#08766e" stroke-width="4" fill="none"/>
+<path d="M211.14 36.11 222 31 211.14 25.89Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">ラマン活性な振動が応答</text>
+</g>
+</svg>

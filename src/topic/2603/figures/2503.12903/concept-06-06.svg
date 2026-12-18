@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">Nb の三量体と核磁気共鳴</title><desc id="desc">三量体内の電子のスピンは Nb 核に超微細磁場を及ぼす。⁹³Nb の共鳴周波数のずれから局所的な磁気応答を調べられる。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">Nb の三量体と核磁気共鳴</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<path d="M200 30 263.22 139.5 136.78 139.5Z" stroke="#25659a" stroke-width="4" fill="#daeafa"/>
+<circle cx="200" cy="30" r="24" fill="#25659a" stroke="none" stroke-width="2"/>
+<text x="200" y="36" font-size="18" font-weight="550" fill="#ffffff" text-anchor="middle">Nb</text>
+<circle cx="263.22" cy="139.5" r="24" fill="#25659a" stroke="none" stroke-width="2"/>
+<text x="263.22" y="145.5" font-size="18" font-weight="550" fill="#ffffff" text-anchor="middle">Nb</text>
+<circle cx="136.78" cy="139.5" r="24" fill="#25659a" stroke="none" stroke-width="2"/>
+<text x="136.78" y="145.5" font-size="18" font-weight="550" fill="#ffffff" text-anchor="middle">Nb</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">三つの Nb が作る局所単位</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<circle cx="200" cy="95" r="38" fill="#d4f1e8" stroke="#08766e" stroke-width="2"/>
+<text x="200" y="101" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">⁹³Nb</text>
+<path d="M109 151 109 44.2" stroke="#08766e" stroke-width="4" fill="none"/>
+<path d="M114.11 47.86 109 37 103.89 47.86Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<path d="M291 151 291 44.2" stroke="#08766e" stroke-width="4" fill="none"/>
+<path d="M296.11 47.86 291 37 285.89 47.86Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<text x="108" y="177" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">外部磁場</text>
+<text x="294" y="177" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">超微細磁場</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">核が感じる局所磁場</text>
+</g>
+</svg>

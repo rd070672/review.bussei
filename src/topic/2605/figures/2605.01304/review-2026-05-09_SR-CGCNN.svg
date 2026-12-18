@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 285" font-family="sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="800" height="285" rx="12" fill="#f6f9fc"/>
+<title>原子と近傍のつながり ／ 局所情報の集約</title>
+<polyline fill="none" stroke="#d9e4ee" stroke-width="2" points="400.0,28.0 400.0,256.0"/>
+<g transform="translate(0,0)">
+<text x="200" y="253" text-anchor="middle" font-size="19" font-weight="600" fill="#213957">原子と近傍のつながり</text>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="68.0,46.0 110.0,46.0 152.0,46.0 194.0,46.0 236.0,46.0 278.0,46.0 320.0,46.0"/>
+<circle cx="68.0" cy="46.0" fill="#2268a5" r="10"/>
+<circle cx="110.0" cy="46.0" fill="#2268a5" r="10"/>
+<circle cx="152.0" cy="46.0" fill="#2268a5" r="10"/>
+<circle cx="194.0" cy="46.0" fill="#2268a5" r="10"/>
+<circle cx="236.0" cy="46.0" fill="#2268a5" r="10"/>
+<circle cx="278.0" cy="46.0" fill="#2268a5" r="10"/>
+<circle cx="320.0" cy="46.0" fill="#2268a5" r="10"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="68.0,91.0 110.0,91.0 152.0,91.0 194.0,91.0 236.0,91.0 278.0,91.0 320.0,91.0"/>
+<circle cx="68.0" cy="91.0" fill="#2268a5" r="10"/>
+<circle cx="110.0" cy="91.0" fill="#2268a5" r="10"/>
+<circle cx="152.0" cy="91.0" fill="#2268a5" r="10"/>
+<circle cx="194.0" cy="91.0" fill="#2268a5" r="10"/>
+<circle cx="236.0" cy="91.0" fill="#2268a5" r="10"/>
+<circle cx="278.0" cy="91.0" fill="#2268a5" r="10"/>
+<circle cx="320.0" cy="91.0" fill="#2268a5" r="10"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="68.0,136.0 110.0,136.0 152.0,136.0 194.0,136.0 236.0,136.0 278.0,136.0 320.0,136.0"/>
+<circle cx="68.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="110.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="152.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="194.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="236.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="278.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="320.0" cy="136.0" fill="#2268a5" r="10"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="68.0,181.0 110.0,181.0 152.0,181.0 194.0,181.0 236.0,181.0 278.0,181.0 320.0,181.0"/>
+<circle cx="68.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="110.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="152.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="194.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="236.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="278.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="320.0" cy="181.0" fill="#2268a5" r="10"/>
+</g>
+<g transform="translate(400,0)">
+<text x="200" y="253" text-anchor="middle" font-size="19" font-weight="600" fill="#213957">局所情報の集約</text>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="60.0,190.0 80.0,140.0 100.0,190.0"/>
+<circle cx="60.0" cy="190.0" fill="#2268a5" r="8"/>
+<circle cx="100.0" cy="190.0" fill="#2268a5" r="8"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="140.0,190.0 160.0,140.0 180.0,190.0"/>
+<circle cx="140.0" cy="190.0" fill="#2268a5" r="8"/>
+<circle cx="180.0" cy="190.0" fill="#2268a5" r="8"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="220.0,190.0 240.0,140.0 260.0,190.0"/>
+<circle cx="220.0" cy="190.0" fill="#2268a5" r="8"/>
+<circle cx="260.0" cy="190.0" fill="#2268a5" r="8"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="300.0,190.0 320.0,140.0 340.0,190.0"/>
+<circle cx="300.0" cy="190.0" fill="#2268a5" r="8"/>
+<circle cx="340.0" cy="190.0" fill="#2268a5" r="8"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="80.0,140.0 120.0,90.0 160.0,140.0"/>
+<circle cx="80.0" cy="140.0" fill="#2268a5" r="8"/>
+<circle cx="160.0" cy="140.0" fill="#2268a5" r="8"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="240.0,140.0 280.0,90.0 320.0,140.0"/>
+<circle cx="240.0" cy="140.0" fill="#2268a5" r="8"/>
+<circle cx="320.0" cy="140.0" fill="#2268a5" r="8"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="120.0,90.0 200.0,40.0 280.0,90.0"/>
+<circle cx="120.0" cy="90.0" fill="#2268a5" r="8"/>
+<circle cx="280.0" cy="90.0" fill="#2268a5" r="8"/>
+<circle cx="200.0" cy="40.0" fill="#d16429" r="11"/>
+</g>
+</svg>

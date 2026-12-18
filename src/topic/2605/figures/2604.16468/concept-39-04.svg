@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">相の組み合わせをどう採点するか</title><desc id="desc">完全一致率は、存在する相がすべて正しく、余分な相も含まない点の割合を表す。相ごとに採点する場合より厳しい基準になる。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">相の組み合わせをどう採点するか</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<text x="76" y="64" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">参照</text>
+<circle cx="160" cy="58" r="26" fill="#25659a" stroke="none" stroke-width="2"/>
+<text x="160" y="65" font-size="22" font-weight="550" fill="#ffffff" text-anchor="middle">α</text>
+<circle cx="238" cy="58" r="26" fill="#25659a" stroke="none" stroke-width="2"/>
+<text x="238" y="65" font-size="22" font-weight="550" fill="#ffffff" text-anchor="middle">β</text>
+<circle cx="316" cy="58" r="26" fill="#e5ecf2" stroke="none" stroke-width="2"/>
+<text x="316" y="65" font-size="22" font-weight="550" fill="#203957" text-anchor="middle">γ</text>
+<text x="76" y="140" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">予測</text>
+<circle cx="160" cy="134" r="26" fill="#25659a" stroke="none" stroke-width="2"/>
+<text x="160" y="141" font-size="22" font-weight="550" fill="#ffffff" text-anchor="middle">α</text>
+<circle cx="238" cy="134" r="26" fill="#25659a" stroke="none" stroke-width="2"/>
+<text x="238" y="141" font-size="22" font-weight="550" fill="#ffffff" text-anchor="middle">β</text>
+<circle cx="316" cy="134" r="26" fill="#e5ecf2" stroke="none" stroke-width="2"/>
+<text x="316" y="141" font-size="22" font-weight="550" fill="#203957" text-anchor="middle">γ</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">予測がすべて一致する例</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<text x="76" y="64" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">参照</text>
+<circle cx="160" cy="58" r="26" fill="#08766e" stroke="none" stroke-width="2"/>
+<text x="160" y="65" font-size="22" font-weight="550" fill="#ffffff" text-anchor="middle">α</text>
+<circle cx="238" cy="58" r="26" fill="#08766e" stroke="none" stroke-width="2"/>
+<text x="238" y="65" font-size="22" font-weight="550" fill="#ffffff" text-anchor="middle">β</text>
+<circle cx="316" cy="58" r="26" fill="#e5ecf2" stroke="none" stroke-width="2"/>
+<text x="316" y="65" font-size="22" font-weight="550" fill="#203957" text-anchor="middle">γ</text>
+<text x="76" y="140" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">予測</text>
+<circle cx="160" cy="134" r="26" fill="#08766e" stroke="none" stroke-width="2"/>
+<text x="160" y="141" font-size="22" font-weight="550" fill="#ffffff" text-anchor="middle">α</text>
+<circle cx="238" cy="134" r="26" fill="#e5ecf2" stroke="none" stroke-width="2"/>
+<text x="238" y="141" font-size="22" font-weight="550" fill="#203957" text-anchor="middle">β</text>
+<circle cx="316" cy="134" r="26" fill="#e5ecf2" stroke="none" stroke-width="2"/>
+<text x="316" y="141" font-size="22" font-weight="550" fill="#203957" text-anchor="middle">γ</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">一つの見落としも不一致</text>
+</g>
+</svg>

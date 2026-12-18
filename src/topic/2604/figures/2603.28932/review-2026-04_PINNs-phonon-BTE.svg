@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 285" font-family="sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="800" height="285" rx="12" fill="#f6f9fc"/>
+<title>境界間を直進する熱の担い手 ／ 散乱を繰り返す輸送</title>
+<polyline fill="none" stroke="#d9e4ee" stroke-width="2" points="400.0,28.0 400.0,256.0"/>
+<g transform="translate(0,0)">
+<text x="200" y="253" text-anchor="middle" font-size="19" font-weight="600" fill="#213957">境界間を直進する熱の担い手</text>
+<polyline fill="none" stroke="#2268a5" stroke-width="6" points="45.0,32.0 355.0,32.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="6" points="45.0,194.0 355.0,194.0"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="74.0,177.0 137.0,50.0"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="137.4,60.0 137.0,50.0 128.8,55.7"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="158.0,177.0 221.0,50.0"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="221.4,60.0 221.0,50.0 212.8,55.7"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="242.0,177.0 305.0,50.0"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="305.4,60.0 305.0,50.0 296.8,55.7"/>
+</g>
+<g transform="translate(400,0)">
+<text x="200" y="253" text-anchor="middle" font-size="19" font-weight="600" fill="#213957">散乱を繰り返す輸送</text>
+<polyline fill="none" stroke="#2268a5" stroke-width="6" points="45.0,32.0 355.0,32.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="6" points="45.0,194.0 355.0,194.0"/>
+<polyline fill="none" stroke="#087e80" stroke-width="3" points="58.0,53.0 88.0,51.0 118.0,40.0 148.0,85.0 178.0,78.0 208.0,68.0 238.0,51.0 268.0,51.0 298.0,41.0 328.0,44.0"/>
+<polyline fill="none" stroke="#d16429" stroke-width="3" points="58.0,86.0 88.0,131.0 118.0,106.0 148.0,78.0 178.0,134.0 208.0,82.0 238.0,82.0 268.0,129.0 298.0,125.0 328.0,83.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="3" points="58.0,133.0 88.0,126.0 118.0,155.0 148.0,164.0 178.0,165.0 208.0,152.0 238.0,148.0 268.0,151.0 298.0,117.0 328.0,162.0"/>
+</g>
+</svg>

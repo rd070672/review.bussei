@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">金属島に伝導路を接続する</title><desc id="desc">電子の出入りで変わる金属島の二つの電荷状態を擬スピンとみなす。結合を調整し、複数の伝導路が競合する臨界点に近づける。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">金属島に伝導路を接続する</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<path d="M53 110 200 110" stroke="#25659a" stroke-width="13" fill="none"/>
+<rect x="21" y="96" width="64" height="28" rx="6" fill="#e5ecf2" stroke="#25659a" stroke-width="2"/>
+<path d="M347 110 200 110" stroke="#25659a" stroke-width="13" fill="none"/>
+<rect x="315" y="96" width="64" height="28" rx="6" fill="#e5ecf2" stroke="#25659a" stroke-width="2"/>
+<circle cx="200" cy="110" r="49" fill="#fce6cf" stroke="#b05227" stroke-width="2"/>
+<text x="200" y="116" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">金属島</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">二つのチャネル</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<path d="M53 110 200 110" stroke="#08766e" stroke-width="13" fill="none"/>
+<rect x="21" y="96" width="64" height="28" rx="6" fill="#e5ecf2" stroke="#08766e" stroke-width="2"/>
+<path d="M347 110 200 110" stroke="#08766e" stroke-width="13" fill="none"/>
+<rect x="315" y="96" width="64" height="28" rx="6" fill="#e5ecf2" stroke="#08766e" stroke-width="2"/>
+<path d="M200 16 200 110" stroke="#08766e" stroke-width="13" fill="none"/>
+<rect x="168" y="2" width="64" height="28" rx="6" fill="#e5ecf2" stroke="#08766e" stroke-width="2"/>
+<circle cx="200" cy="110" r="49" fill="#fce6cf" stroke="#b05227" stroke-width="2"/>
+<text x="200" y="116" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">金属島</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">三つのチャネル</text>
+</g>
+</svg>

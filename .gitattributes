@@ -1,0 +1,20 @@
+* text=auto
+
+# Use LF for articles and source code, keeping binary files untouched.
+.gitattributes text eol=lf
+*.md   text=auto eol=lf
+*.py   text eol=lf
+*.json text eol=lf
+*.mts  text eol=lf
+*.mjs  text eol=lf
+*.vue  text eol=lf
+*.svg  text eol=lf
+*.txt  text eol=lf
+
+# Windows command launchers
+*.cmd  text eol=crlf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary

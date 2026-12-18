@@ -1,1 +1,30 @@
-# review.bussei
+# Review
+
+公開先 https://review.bussei.jp/
+
+リポジトリ rd070672/review.bussei
+
+ローカルフォルダ review-bussei
+
+## 記事と定期更新
+
+- 手書きの原稿は src/topic/YYMM/YYYY-MM-DD_slug.md に置き、src/index.md と .vitepress/config.mts に登録します。執筆要領は src/ARTICLE_GUIDE.md です。
+- PowerShell で `.\up --check` により対象確認、`.\up` でサイトを送信します。`.\up 2612` は該当月の追跡済み原稿だけを送信します。運用スクリプト自体の変更は別途 git add と commit が必要です。
+- 論文の選定・生成にはローカルの Python、Codex と [従来の運用手順](AUTOMATION.md) を使用します。`.\Start-Arxiv.cmd --check-source` で取得を確認します。`.\Start-Arxiv.cmd` は定時実行、--now は即時投稿です。原本側のタスクと重ねて動かさないでください。data/ の SQLite、ログ、作業用ファイルは送信しません。
+- ランキングは毎日 05:23 JST と手動実行時に更新します。自動投稿後の Slack 通知には Settings → Secrets and variables → Actions で SLACK_WEBHOOK_URL の登録が必要です。未設定時は通知をスキップします。
+
+## ビルドと公開
+
+Node.js 24 と npm を使用します。PowerShell で以下を実行します。
+
+    npm.cmd ci
+    npm.cmd run docs:dev
+    npm.cmd run docs:build
+    npm.cmd run docs:preview
+
+開発サーバーの停止は Ctrl+C です。公開前に git status で対象を確認し、リポジトリ直下で .\up を実行します。main への通常の push で GitHub Actions が起動します。Actions の Deploy と公開 URL を確認してください。失敗時にはログから原因を確認し、修正して再送します。GitHub Pages の Source は GitHub Actions、Custom domain は review.bussei.jp です。
+
+## 共通設定
+
+.vitepress/theme の Bussei.vue と brand.css が共通部分、accent.css がサイト固有色、connections.json が関連リンクです。公開時に .vitepress/digest.mjs がポータル用の新着・主要項目を生成します。
+計測・広告を追加する前に既存のタグと GTM の配信設定を確認してください。認証情報や個人用の記録はコミットしないでください。

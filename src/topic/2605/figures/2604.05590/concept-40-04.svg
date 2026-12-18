@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">層間距離とスピンの向き</title><desc id="desc">理論で得られた二つのスピン密度波を層間の向きで比較する。この二相の間で符号反転を伴う超伝導が予測された。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">層間距離とスピンの向き</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<path d="M75 85 75 46.8" stroke="#08766e" stroke-width="5" fill="none"/>
+<path d="M80.54 50.76 75 39 69.46 50.76Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<path d="M125 39 125 77.2" stroke="#b05227" stroke-width="5" fill="none"/>
+<path d="M119.46 73.24 125 85 130.54 73.24Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M175 85 175 46.8" stroke="#08766e" stroke-width="5" fill="none"/>
+<path d="M180.54 50.76 175 39 169.46 50.76Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<path d="M225 39 225 77.2" stroke="#b05227" stroke-width="5" fill="none"/>
+<path d="M219.46 73.24 225 85 230.54 73.24Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M275 85 275 46.8" stroke="#08766e" stroke-width="5" fill="none"/>
+<path d="M280.54 50.76 275 39 269.46 50.76Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<path d="M325 39 325 77.2" stroke="#b05227" stroke-width="5" fill="none"/>
+<path d="M319.46 73.24 325 85 330.54 73.24Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M75 151 75 112.8" stroke="#08766e" stroke-width="5" fill="none"/>
+<path d="M80.54 116.76 75 105 69.46 116.76Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<path d="M125 105 125 143.2" stroke="#b05227" stroke-width="5" fill="none"/>
+<path d="M119.46 139.24 125 151 130.54 139.24Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M175 151 175 112.8" stroke="#08766e" stroke-width="5" fill="none"/>
+<path d="M180.54 116.76 175 105 169.46 116.76Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<path d="M225 105 225 143.2" stroke="#b05227" stroke-width="5" fill="none"/>
+<path d="M219.46 139.24 225 151 230.54 139.24Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M275 151 275 112.8" stroke="#08766e" stroke-width="5" fill="none"/>
+<path d="M280.54 116.76 275 105 269.46 116.76Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<path d="M325 105 325 143.2" stroke="#b05227" stroke-width="5" fill="none"/>
+<path d="M319.46 139.24 325 151 330.54 139.24Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">短距離側の C 型</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<path d="M75 70 75 31.8" stroke="#08766e" stroke-width="5" fill="none"/>
+<path d="M80.54 35.76 75 24 69.46 35.76Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<path d="M125 24 125 62.2" stroke="#b05227" stroke-width="5" fill="none"/>
+<path d="M119.46 58.24 125 70 130.54 58.24Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M175 70 175 31.8" stroke="#08766e" stroke-width="5" fill="none"/>
+<path d="M180.54 35.76 175 24 169.46 35.76Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<path d="M225 24 225 62.2" stroke="#b05227" stroke-width="5" fill="none"/>
+<path d="M219.46 58.24 225 70 230.54 58.24Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M275 70 275 31.8" stroke="#08766e" stroke-width="5" fill="none"/>
+<path d="M280.54 35.76 275 24 269.46 35.76Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<path d="M325 24 325 62.2" stroke="#b05227" stroke-width="5" fill="none"/>
+<path d="M319.46 58.24 325 70 330.54 58.24Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M75 120 75 158.2" stroke="#b05227" stroke-width="5" fill="none"/>
+<path d="M69.46 154.24 75 166 80.54 154.24Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M125 166 125 127.8" stroke="#08766e" stroke-width="5" fill="none"/>
+<path d="M130.54 131.76 125 120 119.46 131.76Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<path d="M175 120 175 158.2" stroke="#b05227" stroke-width="5" fill="none"/>
+<path d="M169.46 154.24 175 166 180.54 154.24Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M225 166 225 127.8" stroke="#08766e" stroke-width="5" fill="none"/>
+<path d="M230.54 131.76 225 120 219.46 131.76Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<path d="M275 120 275 158.2" stroke="#b05227" stroke-width="5" fill="none"/>
+<path d="M269.46 154.24 275 166 280.54 154.24Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M325 166 325 127.8" stroke="#08766e" stroke-width="5" fill="none"/>
+<path d="M330.54 131.76 325 120 319.46 131.76Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">長距離側の G 型</text>
+</g>
+</svg>

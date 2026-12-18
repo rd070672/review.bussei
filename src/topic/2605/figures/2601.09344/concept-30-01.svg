@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">空孔を介した拡散の見方</title><desc id="desc">空孔は原子が抜けた格子点を指す。原子が移る前後で空孔の位置を追うと、原子とは逆向きの移動として記述できる。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">空孔を介した拡散の見方</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<path d="M70 40 122 40" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M122 40 174 40" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M174 40 226 40" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M226 40 278 40" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M278 40 330 40" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M70 40 70 95" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M70 95 122 95" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M122 40 122 95" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M122 95 174 95" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M174 40 174 95" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M174 95 226 95" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M226 40 226 95" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M226 95 278 95" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M278 40 278 95" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M278 95 330 95" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M330 40 330 95" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M70 95 70 150" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M70 150 122 150" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M122 95 122 150" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M122 150 174 150" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M174 95 174 150" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M174 150 226 150" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M226 95 226 150" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M226 150 278 150" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M278 95 278 150" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M278 150 330 150" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M330 95 330 150" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<circle cx="70" cy="40" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="67.01" cy="36.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="122" cy="40" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="119.01" cy="36.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="174" cy="40" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="171.01" cy="36.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="226" cy="40" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="223.01" cy="36.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="278" cy="40" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="275.01" cy="36.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="330" cy="40" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="327.01" cy="36.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="70" cy="95" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="67.01" cy="91.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="122" cy="95" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="119.01" cy="91.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="174" cy="95" r="13" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="171.01" cy="91.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="226" cy="95" r="14" fill="#ffffff" stroke="#b05227" stroke-width="3"/>
+<circle cx="278" cy="95" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="275.01" cy="91.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="330" cy="95" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="327.01" cy="91.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="70" cy="150" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="67.01" cy="146.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="122" cy="150" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="119.01" cy="146.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="174" cy="150" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="171.01" cy="146.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="226" cy="150" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="223.01" cy="146.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="278" cy="150" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="275.01" cy="146.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="330" cy="150" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="327.01" cy="146.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M174 70 219.4 70" stroke="#b05227" stroke-width="3" fill="none"/>
+<path d="M216.05 74.69 226 70 216.05 65.31Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">隣の空孔に原子が移る</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<path d="M70 40 122 40" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M122 40 174 40" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M174 40 226 40" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M226 40 278 40" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M278 40 330 40" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M70 40 70 95" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M70 95 122 95" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M122 40 122 95" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M122 95 174 95" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M174 40 174 95" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M174 95 226 95" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M226 40 226 95" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M226 95 278 95" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M278 40 278 95" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M278 95 330 95" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M330 40 330 95" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M70 95 70 150" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M70 150 122 150" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M122 95 122 150" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M122 150 174 150" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M174 95 174 150" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M174 150 226 150" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M226 95 226 150" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M226 150 278 150" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M278 95 278 150" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M278 150 330 150" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<path d="M330 95 330 150" stroke="#e5ecf2" stroke-width="3" fill="none"/>
+<circle cx="70" cy="40" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="67.01" cy="36.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="122" cy="40" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="119.01" cy="36.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="174" cy="40" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="171.01" cy="36.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="226" cy="40" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="223.01" cy="36.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="278" cy="40" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="275.01" cy="36.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="330" cy="40" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="327.01" cy="36.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="70" cy="95" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="67.01" cy="91.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="122" cy="95" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="119.01" cy="91.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="174" cy="95" r="14" fill="#ffffff" stroke="#b05227" stroke-width="3"/>
+<circle cx="226" cy="95" r="13" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="223.01" cy="91.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="278" cy="95" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="275.01" cy="91.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="330" cy="95" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="327.01" cy="91.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="70" cy="150" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="67.01" cy="146.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="122" cy="150" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="119.01" cy="146.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="174" cy="150" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="171.01" cy="146.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="226" cy="150" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="223.01" cy="146.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="278" cy="150" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="275.01" cy="146.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="330" cy="150" r="13" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="327.01" cy="146.36" r="2.99" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M226 70 180.6 70" stroke="#b05227" stroke-width="3" fill="none"/>
+<path d="M183.95 65.31 174 70 183.95 74.69Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">空孔は反対向きに移る</text>
+</g>
+</svg>

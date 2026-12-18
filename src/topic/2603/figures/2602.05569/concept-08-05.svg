@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">電荷の島から格子へ伝わる温度差</title><desc id="desc">電子とフォノンの結合を介して局所的な加熱と冷却が周囲へ伝わる、という著者らのモデルを示す。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">電荷の島から格子へ伝わる温度差</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<circle cx="200" cy="95" r="76" fill="#e5ecf2" stroke="#648099" stroke-width="2"/>
+<ellipse cx="200" cy="59" rx="47" ry="24" fill="#fce6cf" stroke="#b05227" stroke-width="2"/>
+<text x="200" y="65" font-size="18" font-weight="550" fill="#b05227" text-anchor="middle">高温</text>
+<ellipse cx="200" cy="131" rx="47" ry="24" fill="#daeafa" stroke="#25659a" stroke-width="2"/>
+<text x="200" y="137" font-size="18" font-weight="550" fill="#25659a" text-anchor="middle">低温</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">島の内部に温度差が生じる</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<circle cx="200" cy="95" r="76" fill="#e5ecf2" stroke="#648099" stroke-width="2"/>
+<ellipse cx="200" cy="59" rx="47" ry="24" fill="#fce6cf" stroke="#b05227" stroke-width="2"/>
+<text x="200" y="65" font-size="18" font-weight="550" fill="#b05227" text-anchor="middle">高温</text>
+<circle cx="70" cy="59" r="12" fill="#b05227" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="67.24" cy="55.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M147 59 92.6 59" stroke="#b05227" stroke-width="3" fill="none"/>
+<path d="M95.95 54.31 86 59 95.95 63.69Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<circle cx="330" cy="59" r="12" fill="#b05227" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="327.24" cy="55.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M253 59 307.4 59" stroke="#b05227" stroke-width="3" fill="none"/>
+<path d="M304.05 63.69 314 59 304.05 54.31Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<ellipse cx="200" cy="131" rx="47" ry="24" fill="#daeafa" stroke="#25659a" stroke-width="2"/>
+<text x="200" y="137" font-size="18" font-weight="550" fill="#25659a" text-anchor="middle">低温</text>
+<circle cx="70" cy="131" r="12" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="67.24" cy="127.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M86 131 140.4 131" stroke="#25659a" stroke-width="3" fill="none"/>
+<path d="M137.05 135.69 147 131 137.05 126.31Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<circle cx="330" cy="131" r="12" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="327.24" cy="127.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M314 131 259.6 131" stroke="#25659a" stroke-width="3" fill="none"/>
+<path d="M262.95 126.31 253 131 262.95 135.69Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">周囲の格子と熱を交換</text>
+</g>
+</svg>

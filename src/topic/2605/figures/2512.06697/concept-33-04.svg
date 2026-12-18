@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">未知データで誤差を確かめる</title><desc id="desc">十分割交差検証の例。橙色の組を学習から外して評価し、どの組も一度ずつ検証に使う。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">未知データで誤差を確かめる</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<rect x="51" y="38" width="54" height="52" rx="6" fill="#b05227" stroke="none" stroke-width="1"/>
+<text x="78" y="70" font-size="18" font-weight="550" fill="#ffffff" text-anchor="middle">1</text>
+<rect x="112" y="38" width="54" height="52" rx="6" fill="#25659a" stroke="none" stroke-width="1"/>
+<text x="139" y="70" font-size="18" font-weight="550" fill="#ffffff" text-anchor="middle">2</text>
+<rect x="173" y="38" width="54" height="52" rx="6" fill="#25659a" stroke="none" stroke-width="1"/>
+<text x="200" y="70" font-size="18" font-weight="550" fill="#ffffff" text-anchor="middle">3</text>
+<rect x="234" y="38" width="54" height="52" rx="6" fill="#25659a" stroke="none" stroke-width="1"/>
+<text x="261" y="70" font-size="18" font-weight="550" fill="#ffffff" text-anchor="middle">4</text>
+<rect x="295" y="38" width="54" height="52" rx="6" fill="#25659a" stroke="none" stroke-width="1"/>
+<text x="322" y="70" font-size="18" font-weight="550" fill="#ffffff" text-anchor="middle">5</text>
+<rect x="51" y="100" width="54" height="52" rx="6" fill="#25659a" stroke="none" stroke-width="1"/>
+<text x="78" y="132" font-size="18" font-weight="550" fill="#ffffff" text-anchor="middle">6</text>
+<rect x="112" y="100" width="54" height="52" rx="6" fill="#25659a" stroke="none" stroke-width="1"/>
+<text x="139" y="132" font-size="18" font-weight="550" fill="#ffffff" text-anchor="middle">7</text>
+<rect x="173" y="100" width="54" height="52" rx="6" fill="#25659a" stroke="none" stroke-width="1"/>
+<text x="200" y="132" font-size="18" font-weight="550" fill="#ffffff" text-anchor="middle">8</text>
+<rect x="234" y="100" width="54" height="52" rx="6" fill="#25659a" stroke="none" stroke-width="1"/>
+<text x="261" y="132" font-size="18" font-weight="550" fill="#ffffff" text-anchor="middle">9</text>
+<rect x="295" y="100" width="54" height="52" rx="6" fill="#25659a" stroke="none" stroke-width="1"/>
+<text x="322" y="132" font-size="18" font-weight="550" fill="#ffffff" text-anchor="middle">10</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">十組のうち一組を検証に使う</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<rect x="51" y="38" width="54" height="52" rx="6" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="78" y="70" font-size="18" font-weight="550" fill="#ffffff" text-anchor="middle">1</text>
+<rect x="112" y="38" width="54" height="52" rx="6" fill="#b05227" stroke="none" stroke-width="1"/>
+<text x="139" y="70" font-size="18" font-weight="550" fill="#ffffff" text-anchor="middle">2</text>
+<rect x="173" y="38" width="54" height="52" rx="6" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="200" y="70" font-size="18" font-weight="550" fill="#ffffff" text-anchor="middle">3</text>
+<rect x="234" y="38" width="54" height="52" rx="6" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="261" y="70" font-size="18" font-weight="550" fill="#ffffff" text-anchor="middle">4</text>
+<rect x="295" y="38" width="54" height="52" rx="6" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="322" y="70" font-size="18" font-weight="550" fill="#ffffff" text-anchor="middle">5</text>
+<rect x="51" y="100" width="54" height="52" rx="6" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="78" y="132" font-size="18" font-weight="550" fill="#ffffff" text-anchor="middle">6</text>
+<rect x="112" y="100" width="54" height="52" rx="6" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="139" y="132" font-size="18" font-weight="550" fill="#ffffff" text-anchor="middle">7</text>
+<rect x="173" y="100" width="54" height="52" rx="6" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="200" y="132" font-size="18" font-weight="550" fill="#ffffff" text-anchor="middle">8</text>
+<rect x="234" y="100" width="54" height="52" rx="6" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="261" y="132" font-size="18" font-weight="550" fill="#ffffff" text-anchor="middle">9</text>
+<rect x="295" y="100" width="54" height="52" rx="6" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="322" y="132" font-size="18" font-weight="550" fill="#ffffff" text-anchor="middle">10</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">検証に使う組を順に替える</text>
+</g>
+</svg>

@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 285" font-family="sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="800" height="285" rx="12" fill="#f6f9fc"/>
+<title>物性から絞り込む材料候補 ／ 実装時の積層と界面</title>
+<polyline fill="none" stroke="#d9e4ee" stroke-width="2" points="400.0,28.0 400.0,256.0"/>
+<g transform="translate(0,0)">
+<text x="200" y="253" text-anchor="middle" font-size="19" font-weight="600" fill="#213957">物性から絞り込む材料候補</text>
+<circle cx="118.5" cy="102.8" fill="#2268a5" r="5"/>
+<circle cx="85.3" cy="98.4" fill="#2268a5" r="5"/>
+<circle cx="114.4" cy="61.5" fill="#2268a5" r="5"/>
+<circle cx="103.4" cy="77.5" fill="#2268a5" r="5"/>
+<circle cx="131.8" cy="62.4" fill="#2268a5" r="5"/>
+<circle cx="103.6" cy="83.0" fill="#2268a5" r="5"/>
+<circle cx="84.5" cy="87.0" fill="#2268a5" r="5"/>
+<circle cx="113.5" cy="69.6" fill="#2268a5" r="5"/>
+<circle cx="103.6" cy="89.0" fill="#2268a5" r="5"/>
+<circle cx="98.7" cy="83.7" fill="#2268a5" r="5"/>
+<circle cx="116.1" cy="71.2" fill="#2268a5" r="5"/>
+<circle cx="102.0" cy="77.6" fill="#2268a5" r="5"/>
+<circle cx="107.9" cy="72.3" fill="#2268a5" r="5"/>
+<circle cx="127.3" cy="85.8" fill="#2268a5" r="5"/>
+<circle cx="127.8" cy="68.2" fill="#2268a5" r="5"/>
+<circle cx="107.2" cy="63.6" fill="#2268a5" r="5"/>
+<circle cx="120.5" cy="77.6" fill="#2268a5" r="5"/>
+<circle cx="130.3" cy="81.4" fill="#2268a5" r="5"/>
+<circle cx="96.7" cy="78.6" fill="#2268a5" r="5"/>
+<circle cx="108" cy="79" stroke="#213957" stroke-width="2" stroke-dasharray="5 4" fill="none" r="38"/>
+<circle cx="108.0" cy="79.0" fill="#213957" r="9"/>
+<circle cx="214.1" cy="168.0" fill="#087e80" r="5"/>
+<circle cx="194.4" cy="166.7" fill="#087e80" r="5"/>
+<circle cx="240.0" cy="154.1" fill="#087e80" r="5"/>
+<circle cx="195.3" cy="160.6" fill="#087e80" r="5"/>
+<circle cx="192.5" cy="143.2" fill="#087e80" r="5"/>
+<circle cx="193.9" cy="154.6" fill="#087e80" r="5"/>
+<circle cx="218.5" cy="148.3" fill="#087e80" r="5"/>
+<circle cx="197.9" cy="156.2" fill="#087e80" r="5"/>
+<circle cx="162.2" cy="153.8" fill="#087e80" r="5"/>
+<circle cx="218.3" cy="165.2" fill="#087e80" r="5"/>
+<circle cx="172.8" cy="154.6" fill="#087e80" r="5"/>
+<circle cx="177.4" cy="154.7" fill="#087e80" r="5"/>
+<circle cx="197.2" cy="144.1" fill="#087e80" r="5"/>
+<circle cx="172.0" cy="142.7" fill="#087e80" r="5"/>
+<circle cx="182.9" cy="152.2" fill="#087e80" r="5"/>
+<circle cx="230.9" cy="132.9" fill="#087e80" r="5"/>
+<circle cx="194.6" cy="168.0" fill="#087e80" r="5"/>
+<circle cx="188.4" cy="174.9" fill="#087e80" r="5"/>
+<circle cx="139.8" cy="157.6" fill="#087e80" r="5"/>
+<circle cx="194" cy="159" stroke="#213957" stroke-width="2" stroke-dasharray="5 4" fill="none" r="38"/>
+<circle cx="194.0" cy="159.0" fill="#213957" r="9"/>
+<circle cx="276.7" cy="56.7" fill="#d16429" r="5"/>
+<circle cx="288.9" cy="89.6" fill="#d16429" r="5"/>
+<circle cx="299.6" cy="61.8" fill="#d16429" r="5"/>
+<circle cx="298.0" cy="75.5" fill="#d16429" r="5"/>
+<circle cx="304.4" cy="78.3" fill="#d16429" r="5"/>
+<circle cx="313.0" cy="61.0" fill="#d16429" r="5"/>
+<circle cx="317.3" cy="79.6" fill="#d16429" r="5"/>
+<circle cx="279.2" cy="105.2" fill="#d16429" r="5"/>
+<circle cx="264.6" cy="90.3" fill="#d16429" r="5"/>
+<circle cx="274.0" cy="72.8" fill="#d16429" r="5"/>
+<circle cx="249.8" cy="73.4" fill="#d16429" r="5"/>
+<circle cx="264.9" cy="80.2" fill="#d16429" r="5"/>
+<circle cx="246.8" cy="87.2" fill="#d16429" r="5"/>
+<circle cx="290.9" cy="88.7" fill="#d16429" r="5"/>
+<circle cx="290.3" cy="47.9" fill="#d16429" r="5"/>
+<circle cx="273.8" cy="82.3" fill="#d16429" r="5"/>
+<circle cx="292.1" cy="67.9" fill="#d16429" r="5"/>
+<circle cx="314.9" cy="57.5" fill="#d16429" r="5"/>
+<circle cx="297.1" cy="74.1" fill="#d16429" r="5"/>
+<circle cx="284" cy="74" stroke="#213957" stroke-width="2" stroke-dasharray="5 4" fill="none" r="38"/>
+<circle cx="284.0" cy="74.0" fill="#213957" r="9"/>
+</g>
+<g transform="translate(400,0)">
+<text x="200" y="253" text-anchor="middle" font-size="19" font-weight="600" fill="#213957">実装時の積層と界面</text>
+<circle cx="64.0" cy="124.0" fill="#2268a5" r="13"/>
+<circle cx="94.0" cy="124.0" fill="#2268a5" r="13"/>
+<circle cx="124.0" cy="124.0" fill="#2268a5" r="13"/>
+<circle cx="154.0" cy="124.0" fill="#2268a5" r="13"/>
+<circle cx="184.0" cy="124.0" fill="#2268a5" r="13"/>
+<circle cx="214.0" cy="124.0" fill="#2268a5" r="13"/>
+<circle cx="244.0" cy="124.0" fill="#2268a5" r="13"/>
+<circle cx="274.0" cy="124.0" fill="#2268a5" r="13"/>
+<circle cx="304.0" cy="124.0" fill="#2268a5" r="13"/>
+<circle cx="334.0" cy="124.0" fill="#2268a5" r="13"/>
+<circle cx="64.0" cy="155.0" fill="#087e80" r="13"/>
+<circle cx="94.0" cy="155.0" fill="#087e80" r="13"/>
+<circle cx="124.0" cy="155.0" fill="#087e80" r="13"/>
+<circle cx="154.0" cy="155.0" fill="#087e80" r="13"/>
+<circle cx="184.0" cy="155.0" fill="#087e80" r="13"/>
+<circle cx="214.0" cy="155.0" fill="#087e80" r="13"/>
+<circle cx="244.0" cy="155.0" fill="#087e80" r="13"/>
+<circle cx="274.0" cy="155.0" fill="#087e80" r="13"/>
+<circle cx="304.0" cy="155.0" fill="#087e80" r="13"/>
+<circle cx="334.0" cy="155.0" fill="#087e80" r="13"/>
+<circle cx="64.0" cy="186.0" fill="#2268a5" r="13"/>
+<circle cx="94.0" cy="186.0" fill="#2268a5" r="13"/>
+<circle cx="124.0" cy="186.0" fill="#2268a5" r="13"/>
+<circle cx="154.0" cy="186.0" fill="#2268a5" r="13"/>
+<circle cx="184.0" cy="186.0" fill="#2268a5" r="13"/>
+<circle cx="214.0" cy="186.0" fill="#2268a5" r="13"/>
+<circle cx="244.0" cy="186.0" fill="#2268a5" r="13"/>
+<circle cx="274.0" cy="186.0" fill="#2268a5" r="13"/>
+<circle cx="304.0" cy="186.0" fill="#2268a5" r="13"/>
+<circle cx="334.0" cy="186.0" fill="#2268a5" r="13"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="110.0,90.0 110.0,38.0"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="114.8,46.8 110.0,38.0 105.2,46.8"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="171.0,90.0 171.0,38.0"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="175.8,46.8 171.0,38.0 166.2,46.8"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="232.0,90.0 232.0,38.0"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="236.8,46.8 232.0,38.0 227.2,46.8"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="293.0,90.0 293.0,38.0"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="297.8,46.8 293.0,38.0 288.2,46.8"/>
+</g>
+</svg>

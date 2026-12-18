@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">加圧で動く二つの格子定数</title><desc id="desc">基板から離した膜では面内と積層方向の両方が変形できる。圧力ごとの構造から電子状態と格子振動を計算する。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">加圧で動く二つの格子定数</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<circle cx="90" cy="35" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="87.47" cy="31.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="145" cy="35" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="142.47" cy="31.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="200" cy="35" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="197.47" cy="31.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="255" cy="35" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="252.47" cy="31.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="310" cy="35" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="307.47" cy="31.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="90" cy="95" r="11" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="87.47" cy="91.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="145" cy="95" r="11" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="142.47" cy="91.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="200" cy="95" r="11" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="197.47" cy="91.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="255" cy="95" r="11" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="252.47" cy="91.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="310" cy="95" r="11" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="307.47" cy="91.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="90" cy="155" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="87.47" cy="151.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="145" cy="155" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="142.47" cy="151.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="200" cy="155" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="197.47" cy="151.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="255" cy="155" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="252.47" cy="151.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="310" cy="155" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="307.47" cy="151.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M145 13 193.4 13" stroke="#25659a" stroke-width="3" fill="none"/>
+<path d="M190.05 17.69 200 13 190.05 8.31Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<text x="220" y="18" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">a</text>
+<path d="M58 35 58 88.4" stroke="#08766e" stroke-width="3" fill="none"/>
+<path d="M53.31 85.05 58 95 62.69 85.05Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<text x="36" y="70" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">c</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">面内方向 a と積層方向 c</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<circle cx="106" cy="49" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="103.47" cy="45.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="153" cy="49" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="150.47" cy="45.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="200" cy="49" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="197.47" cy="45.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="247" cy="49" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="244.47" cy="45.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="294" cy="49" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="291.47" cy="45.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="106" cy="95" r="11" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="103.47" cy="91.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="153" cy="95" r="11" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="150.47" cy="91.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="200" cy="95" r="11" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="197.47" cy="91.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="247" cy="95" r="11" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="244.47" cy="91.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="294" cy="95" r="11" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="291.47" cy="91.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="106" cy="141" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="103.47" cy="137.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="153" cy="141" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="150.47" cy="137.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="200" cy="141" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="197.47" cy="137.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="247" cy="141" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="244.47" cy="137.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="294" cy="141" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="291.47" cy="137.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M32 95 78.8 95" stroke="#b05227" stroke-width="4" fill="none"/>
+<path d="M75.14 100.11 86 95 75.14 89.89Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M368 95 321.2 95" stroke="#b05227" stroke-width="4" fill="none"/>
+<path d="M324.86 89.89 314 95 324.86 100.11Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M200 3 200 25.4" stroke="#b05227" stroke-width="3" fill="none"/>
+<path d="M195.31 22.05 200 32 204.69 22.05Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M200 187 200 164.6" stroke="#b05227" stroke-width="3" fill="none"/>
+<path d="M204.69 167.95 200 158 195.31 167.95Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">圧力下の構造を計算</text>
+</g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">二元合金の相数を組成に沿って読む</title><desc id="desc">ある温度で単相域の間に二相共存域がある例。相数が合っていても相の種類が合っているとは限らない。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">二元合金の相数を組成に沿って読む</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<rect x="50" y="65" width="83" height="60" rx="0" fill="#daeafa" stroke="none" stroke-width="1"/>
+<text x="91.5" y="102" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">α</text>
+<rect x="133" y="65" width="135" height="60" rx="0" fill="#d4f1e8" stroke="none" stroke-width="1"/>
+<text x="200.5" y="102" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">α + β</text>
+<rect x="268" y="65" width="82" height="60" rx="0" fill="#fce6cf" stroke="none" stroke-width="1"/>
+<text x="309" y="102" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">β</text>
+<path d="M50 144 343.4 144" stroke="#203957" stroke-width="3" fill="none"/>
+<path d="M340.05 148.69 350 144 340.05 139.31Z" stroke="#203957" stroke-width="1.3" fill="#203957"/>
+<text x="200" y="174" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">B の割合</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">一定温度で組成を変える</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<path d="M54 155 359 155" stroke="#203957" stroke-width="2" fill="none"/>
+<path d="M355.95 159.26 365 155 355.95 150.74Z" stroke="#203957" stroke-width="1.3" fill="#203957"/>
+<path d="M54 156 54 29" stroke="#203957" stroke-width="2" fill="none"/>
+<path d="M58.26 32.05 54 23 49.74 32.05Z" stroke="#203957" stroke-width="1.3" fill="#203957"/>
+<text x="203" y="184" font-size="17" font-weight="550" fill="#203957" text-anchor="middle">B の割合</text>
+<text x="104" y="19" font-size="17" font-weight="550" fill="#203957" text-anchor="middle">相数</text>
+<path d="M55 104 137 104 137 53 272 53 272 104 350 104" stroke="#08766e" stroke-width="4" fill="none"/>
+<text x="34" y="59" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">2</text>
+<text x="34" y="110" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">1</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">各組成で相の数を数える</text>
+</g>
+</svg>

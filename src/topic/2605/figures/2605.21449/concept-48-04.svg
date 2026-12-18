@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">格子の向きのずれとモアレ</title><desc id="desc">双晶に伴う方位差が、原子間隔よりも長い周期を作る。図では格子のずれを見やすくするため回転角を強調している。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">格子の向きのずれとモアレ</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<g transform="rotate(0 200 95)">
+<path d="M83 29 83 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M96 29 96 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M109 29 109 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M122 29 122 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M135 29 135 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M148 29 148 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M161 29 161 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M174 29 174 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M187 29 187 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M200 29 200 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M213 29 213 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M226 29 226 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M239 29 239 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M252 29 252 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M265 29 265 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M278 29 278 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M291 29 291 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M304 29 304 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M317 29 317 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M83 30 317 30" stroke="#25659a" stroke-width="1.7" fill="none"/>
+<path d="M83 43 317 43" stroke="#25659a" stroke-width="1.7" fill="none"/>
+<path d="M83 56 317 56" stroke="#25659a" stroke-width="1.7" fill="none"/>
+<path d="M83 69 317 69" stroke="#25659a" stroke-width="1.7" fill="none"/>
+<path d="M83 82 317 82" stroke="#25659a" stroke-width="1.7" fill="none"/>
+<path d="M83 95 317 95" stroke="#25659a" stroke-width="1.7" fill="none"/>
+<path d="M83 108 317 108" stroke="#25659a" stroke-width="1.7" fill="none"/>
+<path d="M83 121 317 121" stroke="#25659a" stroke-width="1.7" fill="none"/>
+<path d="M83 134 317 134" stroke="#25659a" stroke-width="1.7" fill="none"/>
+<path d="M83 147 317 147" stroke="#25659a" stroke-width="1.7" fill="none"/>
+<path d="M83 160 317 160" stroke="#25659a" stroke-width="1.7" fill="none"/>
+</g>
+<g transform="rotate(0 200 95)">
+<path d="M83 29 83 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M96 29 96 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M109 29 109 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M122 29 122 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M135 29 135 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M148 29 148 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M161 29 161 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M174 29 174 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M187 29 187 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M200 29 200 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M213 29 213 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M226 29 226 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M239 29 239 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M252 29 252 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M265 29 265 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M278 29 278 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M291 29 291 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M304 29 304 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M317 29 317 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M83 30 317 30" stroke="#08766e" stroke-width="1.7" fill="none"/>
+<path d="M83 43 317 43" stroke="#08766e" stroke-width="1.7" fill="none"/>
+<path d="M83 56 317 56" stroke="#08766e" stroke-width="1.7" fill="none"/>
+<path d="M83 69 317 69" stroke="#08766e" stroke-width="1.7" fill="none"/>
+<path d="M83 82 317 82" stroke="#08766e" stroke-width="1.7" fill="none"/>
+<path d="M83 95 317 95" stroke="#08766e" stroke-width="1.7" fill="none"/>
+<path d="M83 108 317 108" stroke="#08766e" stroke-width="1.7" fill="none"/>
+<path d="M83 121 317 121" stroke="#08766e" stroke-width="1.7" fill="none"/>
+<path d="M83 134 317 134" stroke="#08766e" stroke-width="1.7" fill="none"/>
+<path d="M83 147 317 147" stroke="#08766e" stroke-width="1.7" fill="none"/>
+<path d="M83 160 317 160" stroke="#08766e" stroke-width="1.7" fill="none"/>
+</g>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">同じ向きに重なる格子</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<g transform="rotate(0 200 95)">
+<path d="M83 29 83 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M96 29 96 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M109 29 109 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M122 29 122 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M135 29 135 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M148 29 148 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M161 29 161 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M174 29 174 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M187 29 187 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M200 29 200 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M213 29 213 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M226 29 226 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M239 29 239 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M252 29 252 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M265 29 265 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M278 29 278 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M291 29 291 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M304 29 304 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M317 29 317 161" stroke="#25659a" stroke-width="2" fill="none"/>
+<path d="M83 30 317 30" stroke="#25659a" stroke-width="1.7" fill="none"/>
+<path d="M83 43 317 43" stroke="#25659a" stroke-width="1.7" fill="none"/>
+<path d="M83 56 317 56" stroke="#25659a" stroke-width="1.7" fill="none"/>
+<path d="M83 69 317 69" stroke="#25659a" stroke-width="1.7" fill="none"/>
+<path d="M83 82 317 82" stroke="#25659a" stroke-width="1.7" fill="none"/>
+<path d="M83 95 317 95" stroke="#25659a" stroke-width="1.7" fill="none"/>
+<path d="M83 108 317 108" stroke="#25659a" stroke-width="1.7" fill="none"/>
+<path d="M83 121 317 121" stroke="#25659a" stroke-width="1.7" fill="none"/>
+<path d="M83 134 317 134" stroke="#25659a" stroke-width="1.7" fill="none"/>
+<path d="M83 147 317 147" stroke="#25659a" stroke-width="1.7" fill="none"/>
+<path d="M83 160 317 160" stroke="#25659a" stroke-width="1.7" fill="none"/>
+</g>
+<g transform="rotate(12 200 95)">
+<path d="M83 29 83 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M96 29 96 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M109 29 109 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M122 29 122 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M135 29 135 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M148 29 148 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M161 29 161 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M174 29 174 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M187 29 187 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M200 29 200 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M213 29 213 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M226 29 226 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M239 29 239 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M252 29 252 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M265 29 265 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M278 29 278 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M291 29 291 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M304 29 304 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M317 29 317 161" stroke="#08766e" stroke-width="2" fill="none"/>
+<path d="M83 30 317 30" stroke="#08766e" stroke-width="1.7" fill="none"/>
+<path d="M83 43 317 43" stroke="#08766e" stroke-width="1.7" fill="none"/>
+<path d="M83 56 317 56" stroke="#08766e" stroke-width="1.7" fill="none"/>
+<path d="M83 69 317 69" stroke="#08766e" stroke-width="1.7" fill="none"/>
+<path d="M83 82 317 82" stroke="#08766e" stroke-width="1.7" fill="none"/>
+<path d="M83 95 317 95" stroke="#08766e" stroke-width="1.7" fill="none"/>
+<path d="M83 108 317 108" stroke="#08766e" stroke-width="1.7" fill="none"/>
+<path d="M83 121 317 121" stroke="#08766e" stroke-width="1.7" fill="none"/>
+<path d="M83 134 317 134" stroke="#08766e" stroke-width="1.7" fill="none"/>
+<path d="M83 147 317 147" stroke="#08766e" stroke-width="1.7" fill="none"/>
+<path d="M83 160 317 160" stroke="#08766e" stroke-width="1.7" fill="none"/>
+</g>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">わずかに回転した格子</text>
+</g>
+</svg>

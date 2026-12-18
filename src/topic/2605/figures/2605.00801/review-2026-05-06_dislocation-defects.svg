@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 285" font-family="sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="800" height="285" rx="12" fill="#f6f9fc"/>
+<title>余分な格子面が終わる転位芯 ／ 欠陥近傍の空孔</title>
+<polyline fill="none" stroke="#d9e4ee" stroke-width="2" points="400.0,28.0 400.0,256.0"/>
+<g transform="translate(0,0)">
+<text x="200" y="253" text-anchor="middle" font-size="19" font-weight="600" fill="#213957">余分な格子面が終わる転位芯</text>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="68.0,46.0 110.0,46.0 152.0,46.0 194.0,46.0 236.0,46.0 278.0,46.0 320.0,46.0"/>
+<circle cx="68.0" cy="46.0" fill="#2268a5" r="10"/>
+<circle cx="110.0" cy="46.0" fill="#2268a5" r="10"/>
+<circle cx="152.0" cy="46.0" fill="#2268a5" r="10"/>
+<circle cx="194.0" cy="46.0" fill="#2268a5" r="10"/>
+<circle cx="236.0" cy="46.0" fill="#2268a5" r="10"/>
+<circle cx="278.0" cy="46.0" fill="#2268a5" r="10"/>
+<circle cx="320.0" cy="46.0" fill="#2268a5" r="10"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="68.0,91.0 110.0,91.0 152.0,91.0 194.0,91.0 236.0,91.0 278.0,91.0 320.0,91.0"/>
+<circle cx="68.0" cy="91.0" fill="#2268a5" r="10"/>
+<circle cx="110.0" cy="91.0" fill="#2268a5" r="10"/>
+<circle cx="152.0" cy="91.0" fill="#2268a5" r="10"/>
+<circle cx="194.0" cy="91.0" fill="#2268a5" r="10"/>
+<circle cx="236.0" cy="91.0" fill="#2268a5" r="10"/>
+<circle cx="278.0" cy="91.0" fill="#2268a5" r="10"/>
+<circle cx="320.0" cy="91.0" fill="#2268a5" r="10"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="89.0,136.0 131.0,136.0 173.0,136.0 215.0,136.0 257.0,136.0 299.0,136.0"/>
+<circle cx="89.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="131.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="173.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="215.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="257.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="299.0" cy="136.0" fill="#2268a5" r="10"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="89.0,181.0 131.0,181.0 173.0,181.0 215.0,181.0 257.0,181.0 299.0,181.0"/>
+<circle cx="89.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="131.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="173.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="215.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="257.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="299.0" cy="181.0" fill="#2268a5" r="10"/>
+<polyline fill="none" stroke="#d16429" stroke-width="5" points="194.0,22.0 194.0,113.0"/>
+</g>
+<g transform="translate(400,0)">
+<text x="200" y="253" text-anchor="middle" font-size="19" font-weight="600" fill="#213957">欠陥近傍の空孔</text>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="68.0,46.0 110.0,46.0 152.0,46.0 194.0,46.0 236.0,46.0 278.0,46.0 320.0,46.0"/>
+<circle cx="68.0" cy="46.0" fill="#2268a5" r="10"/>
+<circle cx="110.0" cy="46.0" fill="#2268a5" r="10"/>
+<circle cx="152.0" cy="46.0" fill="#2268a5" r="10"/>
+<circle cx="194.0" cy="46.0" fill="#2268a5" r="10"/>
+<circle cx="236.0" cy="46.0" fill="#2268a5" r="10"/>
+<circle cx="278.0" cy="46.0" fill="#2268a5" r="10"/>
+<circle cx="320.0" cy="46.0" fill="#2268a5" r="10"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="68.0,91.0 110.0,91.0 152.0,91.0 194.0,91.0 236.0,91.0 278.0,91.0 320.0,91.0"/>
+<circle cx="68.0" cy="91.0" fill="#2268a5" r="10"/>
+<circle cx="110.0" cy="91.0" fill="#2268a5" r="10"/>
+<circle cx="152.0" cy="91.0" fill="#2268a5" r="10"/>
+<circle cx="194.0" cy="91.0" fill="#2268a5" r="10"/>
+<circle cx="236.0" cy="91.0" fill="#2268a5" r="10"/>
+<circle cx="278.0" cy="91.0" fill="#2268a5" r="10"/>
+<circle cx="320.0" cy="91.0" fill="#2268a5" r="10"/>
+<circle cx="194" cy="136" stroke="#d16429" stroke-width="2" stroke-dasharray="5 4" fill="none" r="13"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="68.0,136.0 110.0,136.0 152.0,136.0 236.0,136.0 278.0,136.0 320.0,136.0"/>
+<circle cx="68.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="110.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="152.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="236.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="278.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="320.0" cy="136.0" fill="#2268a5" r="10"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="68.0,181.0 110.0,181.0 152.0,181.0 194.0,181.0 236.0,181.0 278.0,181.0 320.0,181.0"/>
+<circle cx="68.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="110.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="152.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="194.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="236.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="278.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="320.0" cy="181.0" fill="#2268a5" r="10"/>
+</g>
+</svg>

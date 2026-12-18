@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">衝撃に対する試料の応答を調べる</title><desc id="desc">HELIX では衝撃を受けた試料の裏面速度を時間に沿って記録する。速度変化から材料内部で起こる変形や損傷の手掛かりを得る。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">衝撃に対する試料の応答を調べる</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<rect x="156" y="24" width="88" height="142" rx="6" fill="#e5ecf2" stroke="#648099" stroke-width="2"/>
+<text x="200" y="101" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">試料</text>
+<path d="M47 52 140.2 52" stroke="#b05227" stroke-width="5" fill="none"/>
+<path d="M136.24 57.54 148 52 136.24 46.46Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M47 95 140.2 95" stroke="#b05227" stroke-width="5" fill="none"/>
+<path d="M136.24 100.54 148 95 136.24 89.46Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M47 138 140.2 138" stroke="#b05227" stroke-width="5" fill="none"/>
+<path d="M136.24 143.54 148 138 136.24 132.46Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">試料に短い衝撃が加わる</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<rect x="156" y="24" width="88" height="142" rx="6" fill="#e5ecf2" stroke="#648099" stroke-width="2"/>
+<text x="200" y="101" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">試料</text>
+<path d="M359 50 253.72 90.42" stroke="#08766e" stroke-width="4" fill="none"/>
+<path d="M255.3 84.34 247 93 258.97 93.88Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<path d="M247 97 352.28 137.42" stroke="#08766e" stroke-width="4" fill="none"/>
+<path d="M347.03 140.88 359 140 350.7 131.34Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<text x="325" y="102" font-size="18" font-weight="550" fill="#08766e" text-anchor="middle">反射光</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">裏面の速度を光で測る</text>
+</g>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">二本の鎖を結ぶ量子ゲート</title><desc id="desc">はしご状の資源状態を使う提案を簡略化した。制御 Z ゲートでは二つの量子ビットがともに 1 の成分だけ符号が反転する。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">二本の鎖を結ぶ量子ゲート</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<path d="M60 50 340 50" stroke="#648099" stroke-width="4" fill="none"/>
+<path d="M60 140 340 140" stroke="#648099" stroke-width="4" fill="none"/>
+<circle cx="60" cy="50" r="14" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="56.78" cy="46.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="60" cy="140" r="14" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="56.78" cy="136.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="116" cy="50" r="14" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="112.78" cy="46.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="116" cy="140" r="14" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="112.78" cy="136.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="172" cy="50" r="14" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="168.78" cy="46.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="172" cy="140" r="14" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="168.78" cy="136.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="228" cy="50" r="14" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="224.78" cy="46.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="228" cy="140" r="14" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="224.78" cy="136.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="284" cy="50" r="14" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="280.78" cy="46.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="284" cy="140" r="14" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="280.78" cy="136.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="340" cy="50" r="14" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="336.78" cy="46.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="340" cy="140" r="14" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="336.78" cy="136.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">二つの入力を並行して扱う</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<path d="M60 50 340 50" stroke="#648099" stroke-width="4" fill="none"/>
+<path d="M60 140 340 140" stroke="#648099" stroke-width="4" fill="none"/>
+<path d="M60 50 60 140" stroke="#b05227" stroke-width="4" fill="none"/>
+<circle cx="60" cy="50" r="14" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="56.78" cy="46.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="60" cy="140" r="14" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="56.78" cy="136.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M116 50 116 140" stroke="#b05227" stroke-width="4" fill="none"/>
+<circle cx="116" cy="50" r="14" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="112.78" cy="46.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="116" cy="140" r="14" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="112.78" cy="136.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M172 50 172 140" stroke="#b05227" stroke-width="4" fill="none"/>
+<circle cx="172" cy="50" r="14" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="168.78" cy="46.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="172" cy="140" r="14" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="168.78" cy="136.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M228 50 228 140" stroke="#b05227" stroke-width="4" fill="none"/>
+<circle cx="228" cy="50" r="14" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="224.78" cy="46.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="228" cy="140" r="14" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="224.78" cy="136.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M284 50 284 140" stroke="#b05227" stroke-width="4" fill="none"/>
+<circle cx="284" cy="50" r="14" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="280.78" cy="46.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="284" cy="140" r="14" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="280.78" cy="136.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M340 50 340 140" stroke="#b05227" stroke-width="4" fill="none"/>
+<circle cx="340" cy="50" r="14" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="336.78" cy="46.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="340" cy="140" r="14" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="336.78" cy="136.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">鎖の間の相関を利用</text>
+</g>
+</svg>

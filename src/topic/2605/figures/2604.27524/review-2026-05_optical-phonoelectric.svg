@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 285" font-family="sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="800" height="285" rx="12" fill="#f6f9fc"/>
+<title>光による周期的な駆動 ／ 格子の変位</title>
+<polyline fill="none" stroke="#d9e4ee" stroke-width="2" points="400.0,28.0 400.0,256.0"/>
+<g transform="translate(0,0)">
+<text x="200" y="253" text-anchor="middle" font-size="19" font-weight="600" fill="#213957">光による周期的な駆動</text>
+<polyline fill="none" stroke="#2268a5" stroke-width="3" points="65.0,117.0 67.2,108.8 69.4,100.8 71.6,93.2 73.8,86.2 76.1,80.0 78.3,74.7 80.5,70.5 82.7,67.4 84.9,65.5 87.1,65.0 89.3,65.8 91.5,67.8 93.7,71.1 95.9,75.5 98.2,81.0 100.4,87.3 102.6,94.4 104.8,102.1 107.0,110.2 109.2,118.4 111.4,126.6 113.6,134.5 115.8,142.0 118.0,148.9 120.3,155.0 122.5,160.1 124.7,164.1 126.9,167.0 129.1,168.6 131.3,169.0 133.5,168.0 135.7,165.7 137.9,162.3 140.1,157.7 142.4,152.0 144.6,145.5 146.8,138.3 149.0,130.6 151.2,122.5 153.4,114.3 155.6,106.1 157.8,98.2 160.0,90.8 162.2,84.0 164.5,78.1 166.7,73.2 168.9,69.3 171.1,66.6 173.3,65.2 175.5,65.1 177.7,66.3 179.9,68.8 182.1,72.4 184.3,77.2 186.6,83.0 188.8,89.6 191.0,96.9 193.2,104.8 195.4,112.9 197.6,121.1 199.8,129.2 202.0,137.1 204.2,144.4 206.4,151.0 208.7,156.8 210.9,161.6 213.1,165.2 215.3,167.7 217.5,168.9 219.7,168.8 221.9,167.4 224.1,164.7 226.3,160.8 228.5,155.9 230.8,150.0 233.0,143.2 235.2,135.8 237.4,127.9 239.6,119.7 241.8,111.5 244.0,103.4 246.2,95.7 248.4,88.5 250.6,82.0 252.9,76.3 255.1,71.7 257.3,68.3 259.5,66.0 261.7,65.0 263.9,65.4 266.1,67.0 268.3,69.9 270.5,73.9 272.7,79.0 275.0,85.1 277.2,92.0 279.4,99.5 281.6,107.4 283.8,115.6 286.0,123.8 288.2,131.9 290.4,139.6 292.6,146.7 294.8,153.0 297.1,158.5 299.3,162.9 301.5,166.2 303.7,168.2 305.9,169.0 308.1,168.5 310.3,166.6 312.5,163.5 314.7,159.3 316.9,154.0 319.2,147.8 321.4,140.8 323.6,133.2 325.8,125.2 328.0,117.0"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="65.0,190.0 330.0,190.0"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="321.2,194.8 330.0,190.0 321.2,185.2"/>
+</g>
+<g transform="translate(400,0)">
+<text x="200" y="253" text-anchor="middle" font-size="19" font-weight="600" fill="#213957">格子の変位</text>
+<circle cx="68" cy="46" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<circle cx="110" cy="46" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<circle cx="152" cy="46" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<circle cx="194" cy="46" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<circle cx="236" cy="46" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<circle cx="278" cy="46" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<circle cx="320" cy="46" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="66.0,45.0 110.0,43.0 154.0,42.0 194.0,38.0 229.0,42.0 284.0,54.0 324.0,41.0"/>
+<circle cx="66.0" cy="45.0" fill="#2268a5" r="10"/>
+<circle cx="110.0" cy="43.0" fill="#2268a5" r="10"/>
+<circle cx="154.0" cy="42.0" fill="#2268a5" r="10"/>
+<circle cx="194.0" cy="38.0" fill="#2268a5" r="10"/>
+<circle cx="229.0" cy="42.0" fill="#2268a5" r="10"/>
+<circle cx="284.0" cy="54.0" fill="#2268a5" r="10"/>
+<circle cx="324.0" cy="41.0" fill="#2268a5" r="10"/>
+<circle cx="68" cy="91" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<circle cx="110" cy="91" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<circle cx="152" cy="91" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<circle cx="194" cy="91" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<circle cx="236" cy="91" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<circle cx="278" cy="91" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<circle cx="320" cy="91" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="67.0,92.0 106.0,98.0 148.0,98.0 189.0,84.0 235.0,96.0 269.0,88.0 316.0,85.0"/>
+<circle cx="67.0" cy="92.0" fill="#2268a5" r="10"/>
+<circle cx="106.0" cy="98.0" fill="#2268a5" r="10"/>
+<circle cx="148.0" cy="98.0" fill="#2268a5" r="10"/>
+<circle cx="189.0" cy="84.0" fill="#2268a5" r="10"/>
+<circle cx="235.0" cy="96.0" fill="#2268a5" r="10"/>
+<circle cx="269.0" cy="88.0" fill="#2268a5" r="10"/>
+<circle cx="316.0" cy="85.0" fill="#2268a5" r="10"/>
+<circle cx="68" cy="136" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<circle cx="110" cy="136" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<circle cx="152" cy="136" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<circle cx="194" cy="136" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<circle cx="236" cy="136" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<circle cx="278" cy="136" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<circle cx="320" cy="136" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="60.0,141.0 119.0,130.0 155.0,142.0 201.0,129.0 242.0,134.0 272.0,139.0 329.0,141.0"/>
+<circle cx="60.0" cy="141.0" fill="#2268a5" r="10"/>
+<circle cx="119.0" cy="130.0" fill="#2268a5" r="10"/>
+<circle cx="155.0" cy="142.0" fill="#2268a5" r="10"/>
+<circle cx="201.0" cy="129.0" fill="#2268a5" r="10"/>
+<circle cx="242.0" cy="134.0" fill="#2268a5" r="10"/>
+<circle cx="272.0" cy="139.0" fill="#2268a5" r="10"/>
+<circle cx="329.0" cy="141.0" fill="#2268a5" r="10"/>
+<circle cx="68" cy="181" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<circle cx="110" cy="181" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<circle cx="152" cy="181" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<circle cx="194" cy="181" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<circle cx="236" cy="181" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<circle cx="278" cy="181" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<circle cx="320" cy="181" stroke="#a9c0d7" stroke-width="2" stroke-dasharray="5 4" fill="none" r="11"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="66.0,173.0 114.0,180.0 153.0,188.0 203.0,180.0 239.0,189.0 277.0,187.0 327.0,182.0"/>
+<circle cx="66.0" cy="173.0" fill="#2268a5" r="10"/>
+<circle cx="114.0" cy="180.0" fill="#2268a5" r="10"/>
+<circle cx="153.0" cy="188.0" fill="#2268a5" r="10"/>
+<circle cx="203.0" cy="180.0" fill="#2268a5" r="10"/>
+<circle cx="239.0" cy="189.0" fill="#2268a5" r="10"/>
+<circle cx="277.0" cy="187.0" fill="#2268a5" r="10"/>
+<circle cx="327.0" cy="182.0" fill="#2268a5" r="10"/>
+</g>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">高圧で変わる Si の局所配位</title><desc id="desc">コエサイトから高圧相への経路を、Si の近くにある酸素の数で見る。投影図では奥行きを省略した。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">高圧で変わる Si の局所配位</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<path d="M253.74 148.74 146.26 148.74 146.26 41.26 253.74 41.26Z" stroke="#648099" stroke-width="2" fill="#e5ecf2"/>
+<path d="M200 95 253.74 148.74" stroke="#648099" stroke-width="4" fill="none"/>
+<path d="M200 95 146.26 148.74" stroke="#648099" stroke-width="4" fill="none"/>
+<path d="M200 95 146.26 41.26" stroke="#648099" stroke-width="4" fill="none"/>
+<path d="M200 95 253.74 41.26" stroke="#648099" stroke-width="4" fill="none"/>
+<circle cx="200" cy="95" r="15" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="196.55" cy="90.8" r="3.45" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="253.74" cy="148.74" r="15" fill="#b05227" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="250.29" cy="144.54" r="3.45" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="146.26" cy="148.74" r="15" fill="#b05227" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="142.81" cy="144.54" r="3.45" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="146.26" cy="41.26" r="15" fill="#b05227" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="142.81" cy="37.06" r="3.45" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="253.74" cy="41.26" r="15" fill="#b05227" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="250.29" cy="37.06" r="3.45" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<text x="200" y="101" font-size="15" font-weight="550" fill="#ffffff" text-anchor="middle">Si</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">四つの酸素に囲まれた Si</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<path d="M276 95 238 160.82 162 160.82 124 95 162 29.18 238 29.18Z" stroke="#648099" stroke-width="2" fill="#e5ecf2"/>
+<path d="M200 95 276 95" stroke="#648099" stroke-width="4" fill="none"/>
+<path d="M200 95 238 160.82" stroke="#648099" stroke-width="4" fill="none"/>
+<path d="M200 95 162 160.82" stroke="#648099" stroke-width="4" fill="none"/>
+<path d="M200 95 124 95" stroke="#648099" stroke-width="4" fill="none"/>
+<path d="M200 95 162 29.18" stroke="#648099" stroke-width="4" fill="none"/>
+<path d="M200 95 238 29.18" stroke="#648099" stroke-width="4" fill="none"/>
+<circle cx="200" cy="95" r="15" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="196.55" cy="90.8" r="3.45" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="276" cy="95" r="15" fill="#b05227" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="272.55" cy="90.8" r="3.45" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="238" cy="160.82" r="15" fill="#b05227" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="234.55" cy="156.62" r="3.45" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="162" cy="160.82" r="15" fill="#b05227" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="158.55" cy="156.62" r="3.45" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="124" cy="95" r="15" fill="#b05227" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="120.55" cy="90.8" r="3.45" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="162" cy="29.18" r="15" fill="#b05227" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="158.55" cy="24.98" r="3.45" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="238" cy="29.18" r="15" fill="#b05227" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="234.55" cy="24.98" r="3.45" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<text x="200" y="101" font-size="15" font-weight="550" fill="#ffffff" text-anchor="middle">Si</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">六つの酸素に囲まれた Si</text>
+</g>
+</svg>

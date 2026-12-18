@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">単層 WSe₂ の光励起を時間分解する</title><desc id="desc">ポンプ光の到着を時刻の原点とし、プローブ光との時間差をずらして過渡的な光学応答を測る。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">単層 WSe₂ の光励起を時間分解する</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<rect x="60" y="76" width="280" height="32" rx="6" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<text x="200" y="98" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">hBN</text>
+<rect x="60" y="110" width="280" height="32" rx="6" fill="#d4f1e8" stroke="none" stroke-width="1"/>
+<text x="200" y="132" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">WSe₂</text>
+<rect x="60" y="144" width="280" height="32" rx="6" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<text x="200" y="166" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">hBN</text>
+<path d="M100 4 150.43 102.06" stroke="#b05227" stroke-width="5" fill="none"/>
+<path d="M143.7 101.07 154 109 153.54 96.01Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">光パルスで電子と正孔を生成</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<path d="M54 155 359 155" stroke="#203957" stroke-width="2" fill="none"/>
+<path d="M355.95 159.26 365 155 355.95 150.74Z" stroke="#203957" stroke-width="1.3" fill="#203957"/>
+<path d="M54 156 54 29" stroke="#203957" stroke-width="2" fill="none"/>
+<path d="M58.26 32.05 54 23 49.74 32.05Z" stroke="#203957" stroke-width="1.3" fill="#203957"/>
+<text x="203" y="184" font-size="17" font-weight="550" fill="#203957" text-anchor="middle">時間</text>
+<text x="104" y="19" font-size="17" font-weight="550" fill="#203957" text-anchor="middle">光パルス</text>
+<path d="M54 155 57.08 155 60.17 155 63.25 155 66.33 155 69.42 155 72.5 155 75.58 155 78.67 155 81.75 154.98 84.83 154.89 87.92 154.57 91 153.54 94.08 150.78 97.17 144.57 100.25 133.03 103.33 115.51 106.42 94.41 109.5 75.67 112.58 66.36 115.67 70.48 118.75 86.22 121.83 107.23 124.92 126.69 128 140.68 131.08 148.82 134.17 152.72 137.25 154.28 140.33 154.81 143.42 154.96 146.5 154.99 149.58 155 152.67 155 155.75 155 158.83 155 161.92 155 165 155 168.08 155 171.17 155 174.25 155 177.33 155 180.42 155 183.5 155 186.58 155 189.67 155 192.75 155 195.83 155 198.92 155 202 155 205.08 155 208.17 155 211.25 155 214.33 155 217.42 155 220.5 155 223.58 155 226.67 155 229.75 155 232.83 155 235.92 155 239 155 242.08 155 245.17 155 248.25 155 251.33 155 254.42 155 257.5 155 260.58 155 263.67 155 266.75 155 269.83 155 272.92 155 276 155 279.08 155 282.17 155 285.25 155 288.33 155 291.42 155 294.5 155 297.58 155 300.67 155 303.75 155 306.83 155 309.92 155 313 155 316.08 155 319.17 155 322.25 155 325.33 155 328.42 155 331.5 155 334.58 155 337.67 155 340.75 155 343.83 155 346.92 155 350 155" stroke="#b05227" stroke-width="3.6" fill="none"/>
+<text x="113.2" y="47" font-size="18" font-weight="550" fill="#b05227" text-anchor="middle">励起</text>
+<path d="M54 155 57.08 155 60.17 155 63.25 155 66.33 155 69.42 155 72.5 155 75.58 155 78.67 155 81.75 155 84.83 155 87.92 155 91 155 94.08 155 97.17 155 100.25 155 103.33 155 106.42 155 109.5 155 112.58 155 115.67 155 118.75 155 121.83 155 124.92 155 128 155 131.08 155 134.17 155 137.25 155 140.33 155 143.42 155 146.5 155 149.58 155 152.67 155 155.75 155 158.83 155 161.92 155 165 155 168.08 155 171.17 155 174.25 155 177.33 155 180.42 155 183.5 155 186.58 155 189.67 155 192.75 155 195.83 155 198.92 155 202 155 205.08 155 208.17 155 211.25 155 214.33 155 217.42 155 220.5 155 223.58 155 226.67 155 229.75 155 232.83 155 235.92 155 239 155 242.08 155 245.17 154.99 248.25 154.97 251.33 154.85 254.42 154.41 257.5 153.09 260.58 149.68 263.67 142.35 266.75 129.34 269.83 110.6 272.92 89.42 276 72.34 279.08 66.09 282.17 73.39 285.25 91.06 288.33 112.26 291.42 130.61 294.5 143.13 297.58 150.07 300.67 153.25 303.75 154.47 306.83 154.86 309.92 154.97 313 154.99 316.08 155 319.17 155 322.25 155 325.33 155 328.42 155 331.5 155 334.58 155 337.67 155 340.75 155 343.83 155 346.92 155 350 155" stroke="#25659a" stroke-width="3.6" fill="none"/>
+<text x="278.96" y="47" font-size="18" font-weight="550" fill="#25659a" text-anchor="middle">測定</text>
+<path d="M130 91 253.4 91" stroke="#203957" stroke-width="3" fill="none"/>
+<path d="M250.05 95.69 260 91 250.05 86.31Z" stroke="#203957" stroke-width="1.3" fill="#203957"/>
+<text x="195" y="81" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">遅延</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">遅延時間を変えて応答を読む</text>
+</g>
+</svg>

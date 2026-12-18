@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 285" font-family="sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="800" height="285" rx="12" fill="#f6f9fc"/>
+<title>粒子密度を変えた格子 ／ 方向で符号が変わる対振幅</title>
+<polyline fill="none" stroke="#d9e4ee" stroke-width="2" points="400.0,28.0 400.0,256.0"/>
+<g transform="translate(0,0)">
+<text x="200" y="253" text-anchor="middle" font-size="19" font-weight="600" fill="#213957">粒子密度を変えた格子</text>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="68.0,46.0 110.0,46.0 152.0,46.0 194.0,46.0 236.0,46.0 278.0,46.0 320.0,46.0"/>
+<circle cx="68.0" cy="46.0" fill="#2268a5" r="10"/>
+<circle cx="110.0" cy="46.0" fill="#2268a5" r="10"/>
+<circle cx="152.0" cy="46.0" fill="#2268a5" r="10"/>
+<circle cx="194.0" cy="46.0" fill="#2268a5" r="10"/>
+<circle cx="236.0" cy="46.0" fill="#2268a5" r="10"/>
+<circle cx="278.0" cy="46.0" fill="#2268a5" r="10"/>
+<circle cx="320.0" cy="46.0" fill="#2268a5" r="10"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="68.0,91.0 110.0,91.0 152.0,91.0 194.0,91.0 236.0,91.0 278.0,91.0 320.0,91.0"/>
+<circle cx="68.0" cy="91.0" fill="#2268a5" r="10"/>
+<circle cx="110.0" cy="91.0" fill="#2268a5" r="10"/>
+<circle cx="152.0" cy="91.0" fill="#2268a5" r="10"/>
+<circle cx="194.0" cy="91.0" fill="#2268a5" r="10"/>
+<circle cx="236.0" cy="91.0" fill="#2268a5" r="10"/>
+<circle cx="278.0" cy="91.0" fill="#2268a5" r="10"/>
+<circle cx="320.0" cy="91.0" fill="#2268a5" r="10"/>
+<circle cx="194" cy="136" stroke="#d16429" stroke-width="2" stroke-dasharray="5 4" fill="none" r="13"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="68.0,136.0 110.0,136.0 152.0,136.0 236.0,136.0 278.0,136.0 320.0,136.0"/>
+<circle cx="68.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="110.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="152.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="236.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="278.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="320.0" cy="136.0" fill="#2268a5" r="10"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="68.0,181.0 110.0,181.0 152.0,181.0 194.0,181.0 236.0,181.0 278.0,181.0 320.0,181.0"/>
+<circle cx="68.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="110.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="152.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="194.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="236.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="278.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="320.0" cy="181.0" fill="#2268a5" r="10"/>
+</g>
+<g transform="translate(400,0)">
+<text x="200" y="253" text-anchor="middle" font-size="19" font-weight="600" fill="#213957">方向で符号が変わる対振幅</text>
+<polyline fill="none" stroke="#2268a5" stroke-width="6" points="200.0,115.0 200.0,185.0"/>
+<text x="200.0" y="206.0" text-anchor="middle" font-size="25" font-weight="600" fill="#213957">−</text>
+<polyline fill="none" stroke="#2268a5" stroke-width="6" points="200.0,115.0 200.0,45.0"/>
+<text x="200.0" y="38.0" text-anchor="middle" font-size="25" font-weight="600" fill="#213957">−</text>
+<polyline fill="none" stroke="#d16429" stroke-width="6" points="200.0,115.0 270.0,115.0"/>
+<text x="291.0" y="122.0" text-anchor="middle" font-size="25" font-weight="600" fill="#213957">+</text>
+<polyline fill="none" stroke="#d16429" stroke-width="6" points="200.0,115.0 130.0,115.0"/>
+<text x="109.0" y="122.0" text-anchor="middle" font-size="25" font-weight="600" fill="#213957">+</text>
+<circle cx="200.0" cy="115.0" fill="#213957" r="8"/>
+</g>
+</svg>

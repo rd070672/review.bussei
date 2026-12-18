@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">準周期構造を投影で考える</title><desc id="desc">高次元の格子を切り出す考え方を二次元から一次元への例で示す。帯の傾きと幅が、投影後に現れる間隔の並びを決める。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">準周期構造を投影で考える</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<path d="M55 161 342 1 342 29 55 190Z" stroke="none" stroke-width="0" fill="#daeafa"/>
+<circle cx="65" cy="14" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="92" cy="14" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="119" cy="14" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="146" cy="14" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="173" cy="14" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="200" cy="14" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="227" cy="14" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="254" cy="14" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="281" cy="14" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="308" cy="14" r="6" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="335" cy="14" r="6" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="65" cy="41" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="92" cy="41" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="119" cy="41" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="146" cy="41" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="173" cy="41" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="200" cy="41" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="227" cy="41" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="254" cy="41" r="6" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="281" cy="41" r="6" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="308" cy="41" r="6" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="335" cy="41" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="65" cy="68" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="92" cy="68" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="119" cy="68" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="146" cy="68" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="173" cy="68" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="200" cy="68" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="227" cy="68" r="6" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="254" cy="68" r="6" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="281" cy="68" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="308" cy="68" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="335" cy="68" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="65" cy="95" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="92" cy="95" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="119" cy="95" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="146" cy="95" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="173" cy="95" r="6" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="200" cy="95" r="6" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="227" cy="95" r="6" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="254" cy="95" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="281" cy="95" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="308" cy="95" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="335" cy="95" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="65" cy="122" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="92" cy="122" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="119" cy="122" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="146" cy="122" r="6" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="173" cy="122" r="6" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="200" cy="122" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="227" cy="122" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="254" cy="122" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="281" cy="122" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="308" cy="122" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="335" cy="122" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="65" cy="149" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="92" cy="149" r="6" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="119" cy="149" r="6" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="146" cy="149" r="6" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="173" cy="149" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="200" cy="149" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="227" cy="149" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="254" cy="149" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="281" cy="149" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="308" cy="149" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="335" cy="149" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="65" cy="176" r="6" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="92" cy="176" r="6" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="119" cy="176" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="146" cy="176" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="173" cy="176" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="200" cy="176" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="227" cy="176" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="254" cy="176" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="281" cy="176" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="308" cy="176" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="335" cy="176" r="3" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">格子点のうち帯の内側を選ぶ</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<path d="M20 95 380 95" stroke="#648099" stroke-width="2" fill="none"/>
+<circle cx="334.45" cy="95" r="7" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="357.42" cy="95" r="7" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="274.32" cy="95" r="7" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="297.29" cy="95" r="7" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="320.26" cy="95" r="7" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="237.16" cy="95" r="7" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="260.13" cy="95" r="7" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="177.03" cy="95" r="7" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="200" cy="95" r="7" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="222.97" cy="95" r="7" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="139.87" cy="95" r="7" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="162.84" cy="95" r="7" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="79.74" cy="95" r="7" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="102.71" cy="95" r="7" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="125.68" cy="95" r="7" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="42.58" cy="95" r="7" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="65.55" cy="95" r="7" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">投影点の間隔は一様でない</text>
+</g>
+</svg>

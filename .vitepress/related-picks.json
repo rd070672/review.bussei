@@ -1,0 +1,19 @@
+{
+  "links": {
+    "topic/2612/2026-12-17_carbon-nanotube-chirality-and-transport": "topic/2605/2026-05_bandgap-GNN-benchmark",
+    "topic/2612/2026-12-16_chiral-boron-phosphide-nonlinear-optics": "topic/2603/2026-03_nonlinear-photocurrent-Bi2Se3",
+    "topic/2612/2026-12-16_hidden-acetate-overflow-in-cell-populations": "topic/2605/2026-05_vicsek-ml-phase",
+    "topic/2612/2026-12-14_NiCu-hydrogen-excess-heat": "topic/2604/2026-04_H-diffusion-kMC-Ni"
+  },
+  "summaries": {
+    "topic/2612/2026-12-16_altermagnetic-multipoles-charge-and-pairing": "スピンの向きによって電子の動きやすい方向が変わると、電荷の分布や電子対にどんな特徴が現れるのか。二次元の格子模型で対称性のつながりをたどります。",
+    "topic/2605/2026-05_EIS-RL-AutoREC": "測定した応答から、回路の形をどこまで決められるでしょうか。電気化学インピーダンスから等価回路を組み立てる強化学習の手法を紹介します。",
+    "topic/2612/2026-12-16_benchmarking-new-crystal-prototype-discovery": "元素を入れ替えた結晶と、新しい原子配列をどう区別するのか。12の生成モデルと元素置換法を同じ条件で比較した研究を読み解きます。",
+    "focus/magnon/2026-05-26_magnon-polaron-spin-coupling": "格子振動とスピン波が結びつくと、音波から磁区の向きを読み取れるのはなぜか。二つの波が角運動量をやり取りする仕組みを解説します。",
+    "topic/2603/2026-03_CrSBr-trARPES-exciton": "光を当てた直後、電子と正孔はどう結びついて励起子になるのか。時間分解光電子分光でその過程を追った研究を紹介します。",
+    "topic/2605/2026-05_bandgap-GNN-benchmark": "計算で求めたバンドギャップを、どこまで実測値と比べられるでしょうか。第一原理計算を学習したモデルの精度を、実験データで検証します。",
+    "topic/2603/2026-03_nonlinear-photocurrent-Bi2Se3": "結晶の対称性を変えると、光を当てたときにどの方向に電流が流れるのか。Bi₂Se₃を例に、反転対称性と光電流の関係をたどります。",
+    "topic/2605/2026-05_vicsek-ml-phase": "集団の平均を取ると、個々の振る舞いはどこまで見えなくなるのでしょうか。自走する粒子の運動から、集団の秩序を見分ける方法を紹介します。",
+    "topic/2604/2026-04_H-diffusion-kMC-Ni": "ニッケル中の水素はどの経路を通って移動するのか。原子の跳躍から多結晶の拡散係数を求めるまでを追います。"
+  }
+}

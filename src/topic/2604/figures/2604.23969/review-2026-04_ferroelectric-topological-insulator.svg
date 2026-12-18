@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 285" font-family="sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="800" height="285" rx="12" fill="#f6f9fc"/>
+<title>層の相対変位と分極 ／ 境界の電子状態</title>
+<polyline fill="none" stroke="#d9e4ee" stroke-width="2" points="400.0,28.0 400.0,256.0"/>
+<g transform="translate(0,0)">
+<text x="200" y="253" text-anchor="middle" font-size="19" font-weight="600" fill="#213957">層の相対変位と分極</text>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="86.0,46.0 128.0,46.0 170.0,46.0 212.0,46.0 254.0,46.0 296.0,46.0 338.0,46.0"/>
+<circle cx="86.0" cy="46.0" fill="#d16429" r="10"/>
+<circle cx="128.0" cy="46.0" fill="#d16429" r="10"/>
+<circle cx="170.0" cy="46.0" fill="#d16429" r="10"/>
+<circle cx="212.0" cy="46.0" fill="#d16429" r="10"/>
+<circle cx="254.0" cy="46.0" fill="#d16429" r="10"/>
+<circle cx="296.0" cy="46.0" fill="#d16429" r="10"/>
+<circle cx="338.0" cy="46.0" fill="#d16429" r="10"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="86.0,91.0 128.0,91.0 170.0,91.0 212.0,91.0 254.0,91.0 296.0,91.0 338.0,91.0"/>
+<circle cx="86.0" cy="91.0" fill="#d16429" r="10"/>
+<circle cx="128.0" cy="91.0" fill="#d16429" r="10"/>
+<circle cx="170.0" cy="91.0" fill="#d16429" r="10"/>
+<circle cx="212.0" cy="91.0" fill="#d16429" r="10"/>
+<circle cx="254.0" cy="91.0" fill="#d16429" r="10"/>
+<circle cx="296.0" cy="91.0" fill="#d16429" r="10"/>
+<circle cx="338.0" cy="91.0" fill="#d16429" r="10"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="68.0,136.0 110.0,136.0 152.0,136.0 194.0,136.0 236.0,136.0 278.0,136.0 320.0,136.0"/>
+<circle cx="68.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="110.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="152.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="194.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="236.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="278.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="320.0" cy="136.0" fill="#2268a5" r="10"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="68.0,181.0 110.0,181.0 152.0,181.0 194.0,181.0 236.0,181.0 278.0,181.0 320.0,181.0"/>
+<circle cx="68.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="110.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="152.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="194.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="236.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="278.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="320.0" cy="181.0" fill="#2268a5" r="10"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="136.0,112.0 260.0,112.0"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="251.2,116.8 260.0,112.0 251.2,107.2"/>
+</g>
+<g transform="translate(400,0)">
+<text x="200" y="253" text-anchor="middle" font-size="19" font-weight="600" fill="#213957">境界の電子状態</text>
+<polyline fill="none" stroke="#2268a5" stroke-width="6" points="45.0,32.0 355.0,32.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="6" points="45.0,194.0 355.0,194.0"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="61.0,53.0 335.0,53.0"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="326.2,57.8 335.0,53.0 326.2,48.2"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="335.0,172.0 61.0,172.0"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="69.8,167.2 61.0,172.0 69.8,176.8"/>
+</g>
+</svg>

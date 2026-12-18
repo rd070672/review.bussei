@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 285" font-family="sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="800" height="285" rx="12" fill="#f6f9fc"/>
+<title>規則的に接合した界面 ／ 原子配置が乱れた界面</title>
+<polyline fill="none" stroke="#d9e4ee" stroke-width="2" points="400.0,28.0 400.0,256.0"/>
+<g transform="translate(0,0)">
+<text x="200" y="253" text-anchor="middle" font-size="19" font-weight="600" fill="#213957">規則的に接合した界面</text>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="68.0,46.0 110.0,46.0 152.0,46.0 194.0,46.0 236.0,46.0 278.0,46.0 320.0,46.0"/>
+<circle cx="68.0" cy="46.0" fill="#d16429" r="10"/>
+<circle cx="110.0" cy="46.0" fill="#d16429" r="10"/>
+<circle cx="152.0" cy="46.0" fill="#d16429" r="10"/>
+<circle cx="194.0" cy="46.0" fill="#d16429" r="10"/>
+<circle cx="236.0" cy="46.0" fill="#d16429" r="10"/>
+<circle cx="278.0" cy="46.0" fill="#d16429" r="10"/>
+<circle cx="320.0" cy="46.0" fill="#d16429" r="10"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="68.0,91.0 110.0,91.0 152.0,91.0 194.0,91.0 236.0,91.0 278.0,91.0 320.0,91.0"/>
+<circle cx="68.0" cy="91.0" fill="#d16429" r="10"/>
+<circle cx="110.0" cy="91.0" fill="#d16429" r="10"/>
+<circle cx="152.0" cy="91.0" fill="#d16429" r="10"/>
+<circle cx="194.0" cy="91.0" fill="#d16429" r="10"/>
+<circle cx="236.0" cy="91.0" fill="#d16429" r="10"/>
+<circle cx="278.0" cy="91.0" fill="#d16429" r="10"/>
+<circle cx="320.0" cy="91.0" fill="#d16429" r="10"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="68.0,136.0 110.0,136.0 152.0,136.0 194.0,136.0 236.0,136.0 278.0,136.0 320.0,136.0"/>
+<circle cx="68.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="110.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="152.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="194.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="236.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="278.0" cy="136.0" fill="#2268a5" r="10"/>
+<circle cx="320.0" cy="136.0" fill="#2268a5" r="10"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="68.0,181.0 110.0,181.0 152.0,181.0 194.0,181.0 236.0,181.0 278.0,181.0 320.0,181.0"/>
+<circle cx="68.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="110.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="152.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="194.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="236.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="278.0" cy="181.0" fill="#2268a5" r="10"/>
+<circle cx="320.0" cy="181.0" fill="#2268a5" r="10"/>
+</g>
+<g transform="translate(400,0)">
+<text x="200" y="253" text-anchor="middle" font-size="19" font-weight="600" fill="#213957">原子配置が乱れた界面</text>
+<circle cx="169.0" cy="138.0" fill="#a9c0d7" r="5"/>
+<circle cx="207.0" cy="118.0" fill="#a9c0d7" r="5"/>
+<circle cx="76.0" cy="133.0" fill="#a9c0d7" r="5"/>
+<circle cx="172.0" cy="132.0" fill="#a9c0d7" r="5"/>
+<circle cx="135.0" cy="120.0" fill="#a9c0d7" r="5"/>
+<circle cx="115.0" cy="95.0" fill="#a9c0d7" r="5"/>
+<circle cx="149.0" cy="118.0" fill="#a9c0d7" r="5"/>
+<circle cx="289.0" cy="125.0" fill="#a9c0d7" r="5"/>
+<circle cx="274.0" cy="116.0" fill="#a9c0d7" r="5"/>
+<circle cx="284.0" cy="101.0" fill="#087e80" r="5"/>
+<circle cx="84.0" cy="107.0" fill="#a9c0d7" r="5"/>
+<circle cx="239.0" cy="99.0" fill="#a9c0d7" r="5"/>
+<circle cx="166.0" cy="96.0" fill="#087e80" r="5"/>
+<circle cx="145.0" cy="118.0" fill="#a9c0d7" r="5"/>
+<circle cx="140.0" cy="115.0" fill="#087e80" r="5"/>
+<circle cx="305.0" cy="138.0" fill="#a9c0d7" r="5"/>
+<circle cx="121.0" cy="112.0" fill="#a9c0d7" r="5"/>
+<circle cx="179.0" cy="136.0" fill="#087e80" r="5"/>
+<circle cx="89.0" cy="134.0" fill="#087e80" r="5"/>
+<circle cx="173.0" cy="130.0" fill="#a9c0d7" r="5"/>
+<circle cx="217.0" cy="108.0" fill="#087e80" r="5"/>
+<circle cx="326.0" cy="110.0" fill="#a9c0d7" r="5"/>
+<circle cx="282.0" cy="99.0" fill="#a9c0d7" r="5"/>
+<circle cx="306.0" cy="134.0" fill="#087e80" r="5"/>
+<circle cx="266.0" cy="129.0" fill="#a9c0d7" r="5"/>
+<circle cx="100.0" cy="101.0" fill="#087e80" r="5"/>
+<circle cx="230.0" cy="117.0" fill="#a9c0d7" r="5"/>
+<circle cx="62.0" cy="44.0" fill="#2268a5" r="8"/>
+<circle cx="89.0" cy="44.0" fill="#2268a5" r="8"/>
+<circle cx="116.0" cy="44.0" fill="#2268a5" r="8"/>
+<circle cx="143.0" cy="44.0" fill="#2268a5" r="8"/>
+<circle cx="170.0" cy="44.0" fill="#2268a5" r="8"/>
+<circle cx="197.0" cy="44.0" fill="#2268a5" r="8"/>
+<circle cx="224.0" cy="44.0" fill="#2268a5" r="8"/>
+<circle cx="251.0" cy="44.0" fill="#2268a5" r="8"/>
+<circle cx="278.0" cy="44.0" fill="#2268a5" r="8"/>
+<circle cx="305.0" cy="44.0" fill="#2268a5" r="8"/>
+<circle cx="332.0" cy="44.0" fill="#2268a5" r="8"/>
+<circle cx="64.0" cy="72.0" fill="#2268a5" r="8"/>
+<circle cx="91.0" cy="72.0" fill="#2268a5" r="8"/>
+<circle cx="118.0" cy="72.0" fill="#2268a5" r="8"/>
+<circle cx="145.0" cy="72.0" fill="#2268a5" r="8"/>
+<circle cx="172.0" cy="72.0" fill="#2268a5" r="8"/>
+<circle cx="199.0" cy="72.0" fill="#2268a5" r="8"/>
+<circle cx="226.0" cy="72.0" fill="#2268a5" r="8"/>
+<circle cx="253.0" cy="72.0" fill="#2268a5" r="8"/>
+<circle cx="280.0" cy="72.0" fill="#2268a5" r="8"/>
+<circle cx="307.0" cy="72.0" fill="#2268a5" r="8"/>
+<circle cx="334.0" cy="72.0" fill="#2268a5" r="8"/>
+<circle cx="70.0" cy="156.0" fill="#2268a5" r="8"/>
+<circle cx="97.0" cy="156.0" fill="#2268a5" r="8"/>
+<circle cx="124.0" cy="156.0" fill="#2268a5" r="8"/>
+<circle cx="151.0" cy="156.0" fill="#2268a5" r="8"/>
+<circle cx="178.0" cy="156.0" fill="#2268a5" r="8"/>
+<circle cx="205.0" cy="156.0" fill="#2268a5" r="8"/>
+<circle cx="232.0" cy="156.0" fill="#2268a5" r="8"/>
+<circle cx="259.0" cy="156.0" fill="#2268a5" r="8"/>
+<circle cx="286.0" cy="156.0" fill="#2268a5" r="8"/>
+<circle cx="313.0" cy="156.0" fill="#2268a5" r="8"/>
+<circle cx="340.0" cy="156.0" fill="#2268a5" r="8"/>
+<circle cx="72.0" cy="184.0" fill="#2268a5" r="8"/>
+<circle cx="99.0" cy="184.0" fill="#2268a5" r="8"/>
+<circle cx="126.0" cy="184.0" fill="#2268a5" r="8"/>
+<circle cx="153.0" cy="184.0" fill="#2268a5" r="8"/>
+<circle cx="180.0" cy="184.0" fill="#2268a5" r="8"/>
+<circle cx="207.0" cy="184.0" fill="#2268a5" r="8"/>
+<circle cx="234.0" cy="184.0" fill="#2268a5" r="8"/>
+<circle cx="261.0" cy="184.0" fill="#2268a5" r="8"/>
+<circle cx="288.0" cy="184.0" fill="#2268a5" r="8"/>
+<circle cx="315.0" cy="184.0" fill="#2268a5" r="8"/>
+<circle cx="342.0" cy="184.0" fill="#2268a5" r="8"/>
+</g>
+</svg>

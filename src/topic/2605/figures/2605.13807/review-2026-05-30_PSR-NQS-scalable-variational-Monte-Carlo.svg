@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 285" font-family="sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="800" height="285" rx="12" fill="#f6f9fc"/>
+<title>量子多体系の配置 ／ 区間ごとの情報を統合</title>
+<polyline fill="none" stroke="#d9e4ee" stroke-width="2" points="400.0,28.0 400.0,256.0"/>
+<g transform="translate(0,0)">
+<text x="200" y="253" text-anchor="middle" font-size="19" font-weight="600" fill="#213957">量子多体系の配置</text>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="57.0,55.0 343.0,55.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="65.0,70.0 65.0,38.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="69.8,46.8 65.0,38.0 60.2,46.8"/>
+<circle cx="65.0" cy="55.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="110.0,40.0 110.0,72.0"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="105.2,63.2 110.0,72.0 114.8,63.2"/>
+<circle cx="110.0" cy="55.0" fill="#d16429" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="155.0,70.0 155.0,38.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="159.8,46.8 155.0,38.0 150.2,46.8"/>
+<circle cx="155.0" cy="55.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="200.0,40.0 200.0,72.0"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="195.2,63.2 200.0,72.0 204.8,63.2"/>
+<circle cx="200.0" cy="55.0" fill="#d16429" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="245.0,70.0 245.0,38.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="249.8,46.8 245.0,38.0 240.2,46.8"/>
+<circle cx="245.0" cy="55.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="290.0,40.0 290.0,72.0"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="285.2,63.2 290.0,72.0 294.8,63.2"/>
+<circle cx="290.0" cy="55.0" fill="#d16429" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="335.0,70.0 335.0,38.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="339.8,46.8 335.0,38.0 330.2,46.8"/>
+<circle cx="335.0" cy="55.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="57.0,115.0 343.0,115.0"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="65.0,100.0 65.0,132.0"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="60.2,123.2 65.0,132.0 69.8,123.2"/>
+<circle cx="65.0" cy="115.0" fill="#d16429" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="110.0,130.0 110.0,98.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="114.8,106.8 110.0,98.0 105.2,106.8"/>
+<circle cx="110.0" cy="115.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="155.0,100.0 155.0,132.0"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="150.2,123.2 155.0,132.0 159.8,123.2"/>
+<circle cx="155.0" cy="115.0" fill="#d16429" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="200.0,130.0 200.0,98.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="204.8,106.8 200.0,98.0 195.2,106.8"/>
+<circle cx="200.0" cy="115.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="245.0,100.0 245.0,132.0"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="240.2,123.2 245.0,132.0 249.8,123.2"/>
+<circle cx="245.0" cy="115.0" fill="#d16429" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="290.0,130.0 290.0,98.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="294.8,106.8 290.0,98.0 285.2,106.8"/>
+<circle cx="290.0" cy="115.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="335.0,100.0 335.0,132.0"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="330.2,123.2 335.0,132.0 339.8,123.2"/>
+<circle cx="335.0" cy="115.0" fill="#d16429" r="5"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="57.0,175.0 343.0,175.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="65.0,190.0 65.0,158.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="69.8,166.8 65.0,158.0 60.2,166.8"/>
+<circle cx="65.0" cy="175.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="110.0,160.0 110.0,192.0"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="105.2,183.2 110.0,192.0 114.8,183.2"/>
+<circle cx="110.0" cy="175.0" fill="#d16429" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="155.0,190.0 155.0,158.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="159.8,166.8 155.0,158.0 150.2,166.8"/>
+<circle cx="155.0" cy="175.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="200.0,160.0 200.0,192.0"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="195.2,183.2 200.0,192.0 204.8,183.2"/>
+<circle cx="200.0" cy="175.0" fill="#d16429" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="245.0,190.0 245.0,158.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="249.8,166.8 245.0,158.0 240.2,166.8"/>
+<circle cx="245.0" cy="175.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="290.0,160.0 290.0,192.0"/>
+<polyline fill="none" stroke="#d16429" stroke-width="4" points="285.2,183.2 290.0,192.0 294.8,183.2"/>
+<circle cx="290.0" cy="175.0" fill="#d16429" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="335.0,190.0 335.0,158.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="339.8,166.8 335.0,158.0 330.2,166.8"/>
+<circle cx="335.0" cy="175.0" fill="#2268a5" r="5"/>
+</g>
+<g transform="translate(400,0)">
+<text x="200" y="253" text-anchor="middle" font-size="19" font-weight="600" fill="#213957">区間ごとの情報を統合</text>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="60.0,190.0 80.0,140.0 100.0,190.0"/>
+<circle cx="60.0" cy="190.0" fill="#2268a5" r="8"/>
+<circle cx="100.0" cy="190.0" fill="#2268a5" r="8"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="140.0,190.0 160.0,140.0 180.0,190.0"/>
+<circle cx="140.0" cy="190.0" fill="#2268a5" r="8"/>
+<circle cx="180.0" cy="190.0" fill="#2268a5" r="8"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="220.0,190.0 240.0,140.0 260.0,190.0"/>
+<circle cx="220.0" cy="190.0" fill="#2268a5" r="8"/>
+<circle cx="260.0" cy="190.0" fill="#2268a5" r="8"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="300.0,190.0 320.0,140.0 340.0,190.0"/>
+<circle cx="300.0" cy="190.0" fill="#2268a5" r="8"/>
+<circle cx="340.0" cy="190.0" fill="#2268a5" r="8"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="80.0,140.0 120.0,90.0 160.0,140.0"/>
+<circle cx="80.0" cy="140.0" fill="#2268a5" r="8"/>
+<circle cx="160.0" cy="140.0" fill="#2268a5" r="8"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="240.0,140.0 280.0,90.0 320.0,140.0"/>
+<circle cx="240.0" cy="140.0" fill="#2268a5" r="8"/>
+<circle cx="320.0" cy="140.0" fill="#2268a5" r="8"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="120.0,90.0 200.0,40.0 280.0,90.0"/>
+<circle cx="120.0" cy="90.0" fill="#2268a5" r="8"/>
+<circle cx="280.0" cy="90.0" fill="#2268a5" r="8"/>
+<circle cx="200.0" cy="40.0" fill="#d16429" r="11"/>
+</g>
+</svg>

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 285" font-family="sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="800" height="285" rx="12" fill="#f6f9fc"/>
+<title>向きの異なる局所軌道 ／ 外場に対するスピン応答</title>
+<polyline fill="none" stroke="#d9e4ee" stroke-width="2" points="400.0,28.0 400.0,256.0"/>
+<g transform="translate(0,0)">
+<text x="200" y="253" text-anchor="middle" font-size="19" font-weight="600" fill="#213957">向きの異なる局所軌道</text>
+<ellipse cx="76" cy="78" rx="17" ry="9" transform="rotate(0 92 78)" fill="#2268a5"/>
+<ellipse cx="108" cy="78" rx="17" ry="9" transform="rotate(0 92 78)" fill="#2268a5"/>
+<ellipse cx="148" cy="78" rx="17" ry="9" transform="rotate(90 164 78)" fill="#d16429"/>
+<ellipse cx="180" cy="78" rx="17" ry="9" transform="rotate(90 164 78)" fill="#d16429"/>
+<ellipse cx="220" cy="78" rx="17" ry="9" transform="rotate(0 236 78)" fill="#2268a5"/>
+<ellipse cx="252" cy="78" rx="17" ry="9" transform="rotate(0 236 78)" fill="#2268a5"/>
+<ellipse cx="292" cy="78" rx="17" ry="9" transform="rotate(90 308 78)" fill="#d16429"/>
+<ellipse cx="324" cy="78" rx="17" ry="9" transform="rotate(90 308 78)" fill="#d16429"/>
+<ellipse cx="76" cy="154" rx="17" ry="9" transform="rotate(90 92 154)" fill="#d16429"/>
+<ellipse cx="108" cy="154" rx="17" ry="9" transform="rotate(90 92 154)" fill="#d16429"/>
+<ellipse cx="148" cy="154" rx="17" ry="9" transform="rotate(0 164 154)" fill="#2268a5"/>
+<ellipse cx="180" cy="154" rx="17" ry="9" transform="rotate(0 164 154)" fill="#2268a5"/>
+<ellipse cx="220" cy="154" rx="17" ry="9" transform="rotate(90 236 154)" fill="#d16429"/>
+<ellipse cx="252" cy="154" rx="17" ry="9" transform="rotate(90 236 154)" fill="#d16429"/>
+<ellipse cx="292" cy="154" rx="17" ry="9" transform="rotate(0 308 154)" fill="#2268a5"/>
+<ellipse cx="324" cy="154" rx="17" ry="9" transform="rotate(0 308 154)" fill="#2268a5"/>
+</g>
+<g transform="translate(400,0)">
+<text x="200" y="253" text-anchor="middle" font-size="19" font-weight="600" fill="#213957">外場に対するスピン応答</text>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="57.0,55.0 343.0,55.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="65.0,70.0 65.0,38.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="69.8,46.8 65.0,38.0 60.2,46.8"/>
+<circle cx="65.0" cy="55.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="108.0,69.9 112.3,38.2"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="115.9,47.5 112.3,38.2 106.4,46.2"/>
+<circle cx="110.0" cy="55.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="152.8,69.8 157.5,38.2"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="160.9,47.6 157.5,38.2 151.4,46.2"/>
+<circle cx="155.0" cy="55.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="199.7,70.0 200.4,38.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="205.0,46.9 200.4,38.0 195.4,46.7"/>
+<circle cx="200.0" cy="55.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="246.8,69.9 242.9,38.1"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="248.8,46.3 242.9,38.1 239.2,47.4"/>
+<circle cx="245.0" cy="55.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="292.3,69.8 287.4,38.2"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="293.5,46.1 287.4,38.2 284.0,47.6"/>
+<circle cx="290.0" cy="55.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="335.7,70.0 334.2,38.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="339.4,46.6 334.2,38.0 329.8,47.0"/>
+<circle cx="335.0" cy="55.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="57.0,115.0 343.0,115.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="63.0,129.9 67.3,98.2"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="70.9,107.5 67.3,98.2 61.4,106.2"/>
+<circle cx="65.0" cy="115.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="107.8,129.8 112.5,98.2"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="115.9,107.6 112.5,98.2 106.4,106.2"/>
+<circle cx="110.0" cy="115.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="154.7,130.0 155.4,98.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="160.0,106.9 155.4,98.0 150.4,106.7"/>
+<circle cx="155.0" cy="115.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="201.8,129.9 197.9,98.1"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="203.8,106.3 197.9,98.1 194.2,107.4"/>
+<circle cx="200.0" cy="115.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="247.3,129.8 242.4,98.2"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="248.5,106.1 242.4,98.2 239.0,107.6"/>
+<circle cx="245.0" cy="115.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="290.7,130.0 289.2,98.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="294.4,106.6 289.2,98.0 284.8,107.0"/>
+<circle cx="290.0" cy="115.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="333.4,129.9 336.8,98.1"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="340.6,107.3 336.8,98.1 331.1,106.3"/>
+<circle cx="335.0" cy="115.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="57.0,175.0 343.0,175.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="62.8,189.8 67.5,158.2"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="70.9,167.6 67.5,158.2 61.4,166.2"/>
+<circle cx="65.0" cy="175.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="109.7,190.0 110.4,158.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="115.0,166.9 110.4,158.0 105.4,166.7"/>
+<circle cx="110.0" cy="175.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="156.8,189.9 152.9,158.1"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="158.8,166.3 152.9,158.1 149.2,167.4"/>
+<circle cx="155.0" cy="175.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="202.3,189.8 197.4,158.2"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="203.5,166.1 197.4,158.2 194.0,167.6"/>
+<circle cx="200.0" cy="175.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="245.7,190.0 244.2,158.0"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="249.4,166.6 244.2,158.0 239.8,167.0"/>
+<circle cx="245.0" cy="175.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="288.4,189.9 291.8,158.1"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="295.6,167.3 291.8,158.1 286.1,166.3"/>
+<circle cx="290.0" cy="175.0" fill="#2268a5" r="5"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="332.6,189.8 337.7,158.2"/>
+<polyline fill="none" stroke="#2268a5" stroke-width="4" points="341.0,167.6 337.7,158.2 331.6,166.1"/>
+<circle cx="335.0" cy="175.0" fill="#2268a5" r="5"/>
+</g>
+</svg>

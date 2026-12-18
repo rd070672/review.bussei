@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">反強磁性体に局所磁場が加わると</title><desc id="desc">交換相互作用とランダム場が競合すると、同じ外部磁場でも各スピンの反転条件が異なる。履歴依存性を考える手掛かりになる。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">反強磁性体に局所磁場が加わると</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<circle cx="62.5" cy="95" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M62.5 137 62.5 60.8" stroke="#25659a" stroke-width="5" fill="none"/>
+<path d="M68.04 64.76 62.5 53 56.96 64.76Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<circle cx="117.5" cy="95" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M117.5 53 117.5 129.2" stroke="#b05227" stroke-width="5" fill="none"/>
+<path d="M111.96 125.24 117.5 137 123.04 125.24Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<circle cx="172.5" cy="95" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M172.5 137 172.5 60.8" stroke="#25659a" stroke-width="5" fill="none"/>
+<path d="M178.04 64.76 172.5 53 166.96 64.76Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<circle cx="227.5" cy="95" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M227.5 53 227.5 129.2" stroke="#b05227" stroke-width="5" fill="none"/>
+<path d="M221.96 125.24 227.5 137 233.04 125.24Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<circle cx="282.5" cy="95" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M282.5 137 282.5 60.8" stroke="#25659a" stroke-width="5" fill="none"/>
+<path d="M288.04 64.76 282.5 53 276.96 64.76Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<circle cx="337.5" cy="95" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M337.5 53 337.5 129.2" stroke="#b05227" stroke-width="5" fill="none"/>
+<path d="M331.96 125.24 337.5 137 343.04 125.24Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">隣同士は逆向きを好む</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<circle cx="62.5" cy="95" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M62.5 137 62.5 60.8" stroke="#25659a" stroke-width="5" fill="none"/>
+<path d="M68.04 64.76 62.5 53 56.96 64.76Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<circle cx="117.5" cy="95" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M117.5 53 117.5 129.2" stroke="#b05227" stroke-width="5" fill="none"/>
+<path d="M111.96 125.24 117.5 137 123.04 125.24Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<circle cx="172.5" cy="95" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M172.5 137 172.5 60.8" stroke="#25659a" stroke-width="5" fill="none"/>
+<path d="M178.04 64.76 172.5 53 166.96 64.76Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<circle cx="227.5" cy="95" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M227.5 137 227.5 60.8" stroke="#25659a" stroke-width="5" fill="none"/>
+<path d="M233.04 64.76 227.5 53 221.96 64.76Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<circle cx="282.5" cy="95" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M282.5 53 282.5 129.2" stroke="#b05227" stroke-width="5" fill="none"/>
+<path d="M276.96 125.24 282.5 137 288.04 125.24Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<circle cx="337.5" cy="95" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M337.5 137 337.5 60.8" stroke="#25659a" stroke-width="5" fill="none"/>
+<path d="M343.04 64.76 337.5 53 331.96 64.76Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<path d="M62.5 27 62.5 13.32" stroke="#b05227" stroke-width="2" fill="none"/>
+<path d="M65.57 15.51 62.5 9 59.43 15.51Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M117.5 27 117.5 40.68" stroke="#b05227" stroke-width="2" fill="none"/>
+<path d="M114.43 38.49 117.5 45 120.57 38.49Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M172.5 27 172.5 40.68" stroke="#b05227" stroke-width="2" fill="none"/>
+<path d="M169.43 38.49 172.5 45 175.57 38.49Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M227.5 27 227.5 13.32" stroke="#b05227" stroke-width="2" fill="none"/>
+<path d="M230.57 15.51 227.5 9 224.43 15.51Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M282.5 27 282.5 40.68" stroke="#b05227" stroke-width="2" fill="none"/>
+<path d="M279.43 38.49 282.5 45 285.57 38.49Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M337.5 27 337.5 13.32" stroke="#b05227" stroke-width="2" fill="none"/>
+<path d="M340.57 15.51 337.5 9 334.43 15.51Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">場所ごとに異なる磁場が競合</text>
+</g>
+</svg>

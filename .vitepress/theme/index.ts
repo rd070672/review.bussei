@@ -1,0 +1,48 @@
+// https://vitepress.dev/guide/custom-theme
+import { h } from 'vue'
+import { useData, type Theme } from 'vitepress'
+import DefaultTheme from 'vitepress/theme'
+import ArticleHeart from './components/ArticleHeart.vue'
+import PageScroll from './components/PageScroll.vue'
+import './style.css'
+
+import Bussei from './Bussei.vue'
+import './accent.css'
+import './brand.css'
+
+export default {
+  extends: DefaultTheme,
+  Layout: () => {
+    const { page } = useData()
+    return h(DefaultTheme.Layout, null, {
+      'layout-top': () => h(Bussei, {area:'top'}),
+      'not-found': () => h(Bussei, {area:'404'}),
+      'doc-before': () => h(Bussei, {area:'trail'}),
+      'doc-after': () => h(Bussei, {area:'related'}),
+      'page-bottom': () => h(Bussei, {area:'related'}),
+      'doc-footer-before': () => {
+        const path = page.value.relativePath
+        return /^(topic|focus)\//.test(path)
+          ? h(ArticleHeart, { key: path, bottom: true })
+          : null
+      },
+      'layout-bottom': () => {
+        const path = page.value.relativePath
+        return path === 'index.md' || /^(topic|focus)\//.test(path)
+          ? h(PageScroll, { key: path })
+          : null
+      }
+    })
+  },
+  enhanceApp({ app }) {
+    app.component('ArticleHeart', ArticleHeart)
+    if (typeof document !== 'undefined') {
+      document.addEventListener('click', event => {
+        const link = (event.target as Element)?.closest?.('a')
+        if (link?.hash === '#recent') {
+          document.querySelector<HTMLDetailsElement>('details#recent')?.setAttribute('open', '')
+        }
+      }, true)
+    }
+  }
+} satisfies Theme

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">EuCo₂Al₉ の磁気転移を追う</title><desc id="desc">比熱の異常は熱力学的な転移の手掛かりになる。輸送測定では磁気秩序の変化が電子の散乱にどう現れるかを調べる。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">EuCo₂Al₉ の磁気転移を追う</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<rect x="103" y="43" width="194" height="70" rx="6" fill="#fce6cf" stroke="#b05227" stroke-width="2"/>
+<text x="200" y="85" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">試料  ΔT</text>
+<path d="M200 175 200 125.8" stroke="#b05227" stroke-width="5" fill="none"/>
+<path d="M205.54 129.76 200 118 194.46 129.76Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<text x="265" y="156" font-size="18" font-weight="550" fill="#b05227" text-anchor="middle">熱量 Q</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">温度を変えて比熱を測る</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<rect x="60" y="66" width="280" height="58" rx="6" fill="#daeafa" stroke="none" stroke-width="1"/>
+<path d="M16 95 373.4 95" stroke="#25659a" stroke-width="3" fill="none"/>
+<path d="M370.05 99.69 380 95 370.05 90.31Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<text x="190" y="116" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">電流</text>
+<path d="M120 67 120 27" stroke="#648099" stroke-width="3" fill="none"/>
+<path d="M280 67 280 27" stroke="#648099" stroke-width="3" fill="none"/>
+<path d="M120 27 280 27" stroke="#648099" stroke-width="3" fill="none"/>
+<rect x="173" y="11" width="54" height="32" rx="16" fill="#25659a" stroke="none" stroke-width="1"/>
+<text x="200" y="33" font-size="17" font-weight="650" fill="#ffffff" text-anchor="middle">電圧</text>
+<text x="200" y="166" font-size="18" font-weight="550" fill="#08766e" text-anchor="middle">磁場を掃引</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">磁場を変えて抵抗を測る</text>
+</g>
+</svg>

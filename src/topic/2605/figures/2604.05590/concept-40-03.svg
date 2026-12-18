@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">二層膜の電子構造を変える距離</title><desc id="desc">基板で面内の格子定数が決まっても、二層間の距離には変化の余地がある。理論研究ではこの距離を変えて電子構造を計算した。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">二層膜の電子構造を変える距離</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<path d="M52 72 348 72" stroke="#e5ecf2" stroke-width="17" fill="none"/>
+<circle cx="68" cy="72" r="12" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="65.24" cy="68.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="112" cy="72" r="12" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="109.24" cy="68.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="156" cy="72" r="12" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="153.24" cy="68.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="200" cy="72" r="12" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="197.24" cy="68.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="244" cy="72" r="12" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="241.24" cy="68.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="288" cy="72" r="12" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="285.24" cy="68.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="332" cy="72" r="12" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="329.24" cy="68.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M52 118 348 118" stroke="#e5ecf2" stroke-width="17" fill="none"/>
+<circle cx="68" cy="118" r="12" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="65.24" cy="114.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="112" cy="118" r="12" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="109.24" cy="114.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="156" cy="118" r="12" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="153.24" cy="114.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="200" cy="118" r="12" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="197.24" cy="114.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="244" cy="118" r="12" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="241.24" cy="114.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="288" cy="118" r="12" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="285.24" cy="114.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="332" cy="118" r="12" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="329.24" cy="114.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M156 37 193.4 37" stroke="#25659a" stroke-width="3" fill="none"/>
+<path d="M190.05 41.69 200 37 190.05 32.31Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<text x="178" y="23" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">面内</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">面内の格子間隔</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<path d="M52 72 348 72" stroke="#e5ecf2" stroke-width="17" fill="none"/>
+<circle cx="68" cy="72" r="12" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="65.24" cy="68.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="112" cy="72" r="12" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="109.24" cy="68.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="156" cy="72" r="12" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="153.24" cy="68.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="200" cy="72" r="12" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="197.24" cy="68.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="244" cy="72" r="12" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="241.24" cy="68.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="288" cy="72" r="12" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="285.24" cy="68.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="332" cy="72" r="12" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="329.24" cy="68.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M52 118 348 118" stroke="#e5ecf2" stroke-width="17" fill="none"/>
+<circle cx="68" cy="118" r="12" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="65.24" cy="114.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="112" cy="118" r="12" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="109.24" cy="114.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="156" cy="118" r="12" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="153.24" cy="114.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="200" cy="118" r="12" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="197.24" cy="114.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="244" cy="118" r="12" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="241.24" cy="114.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="288" cy="118" r="12" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="285.24" cy="114.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="332" cy="118" r="12" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="329.24" cy="114.64" r="2.76" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M355 72 355 111.4" stroke="#08766e" stroke-width="3" fill="none"/>
+<path d="M350.31 108.05 355 118 359.69 108.05Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<text x="200" y="170" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">層間の結合</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">二層間の Ni–Ni 距離</text>
+</g>
+</svg>

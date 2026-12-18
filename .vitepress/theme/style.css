@@ -1,0 +1,437 @@
+/**
+ * Customize default theme styling by overriding CSS variables:
+ * https://github.com/vuejs/vitepress/blob/main/src/client/theme-default/styles/vars.css
+ */
+
+/**
+ * Colors
+ *
+ * Each colors have exact same color scale system with 3 levels of solid
+ * colors with different brightness, and 1 soft color.
+ *
+ * - `XXX-1`: The most solid color used mainly for colored text. It must
+ *   satisfy the contrast ratio against when used on top of `XXX-soft`.
+ *
+ * - `XXX-2`: The color used mainly for hover state of the button.
+ *
+ * - `XXX-3`: The color for solid background, such as bg color of the button.
+ *   It must satisfy the contrast ratio with pure white (#ffffff) text on
+ *   top of it.
+ *
+ * - `XXX-soft`: The color used for subtle background such as custom container
+ *   or badges. It must satisfy the contrast ratio when putting `XXX-1` colors
+ *   on top of it.
+ *
+ * - `default`: The color used purely for subtle indication without any
+ *   special meanings attached to it such as bg color for menu hover state.
+ *
+ * - `brand`: Used for primary brand colors, such as link text, button with
+ *   brand theme, etc.
+ *
+ * - `tip`: Used to indicate useful information. The default theme uses the
+ *   brand color for this by default.
+ *
+ * - `warning`: Used to indicate warning to the users. Used in custom
+ *   container, badges, etc.
+ *
+ * - `danger`: Used to show error, or dangerous message to the users. Used
+ *   in custom container, badges, etc.
+ * -------------------------------------------------------------------------- */
+
+:root {
+  --vp-c-default-1: var(--vp-c-gray-1);
+  --vp-c-default-2: var(--vp-c-gray-2);
+  --vp-c-default-3: var(--vp-c-gray-3);
+  --vp-c-default-soft: var(--vp-c-gray-soft);
+
+  /* The hero always has a dark background, including in light mode. */
+  --bussei-teal: #70ced5;
+  --bussei-teal-light: #9de5eb;
+  --bussei-teal-deep: #126672;
+  --vp-c-brand-1: var(--bussei-teal-deep);
+  --vp-c-brand-2: #094c58;
+  --vp-c-brand-3: var(--bussei-teal-deep);
+  --vp-c-brand-soft: color-mix(in srgb, var(--vp-c-brand-1) 10%, transparent);
+
+  --vp-c-tip-1: var(--vp-c-brand-1);
+  --vp-c-tip-2: var(--vp-c-brand-2);
+  --vp-c-tip-3: var(--vp-c-brand-3);
+  --vp-c-tip-soft: var(--vp-c-brand-soft);
+
+  --vp-c-warning-1: var(--vp-c-yellow-1);
+  --vp-c-warning-2: var(--vp-c-yellow-2);
+  --vp-c-warning-3: var(--vp-c-yellow-3);
+  --vp-c-warning-soft: var(--vp-c-yellow-soft);
+
+  --vp-c-danger-1: var(--vp-c-red-1);
+  --vp-c-danger-2: var(--vp-c-red-2);
+  --vp-c-danger-3: var(--vp-c-red-3);
+  --vp-c-danger-soft: var(--vp-c-red-soft);
+}
+
+/**
+ * Component: Button
+ * -------------------------------------------------------------------------- */
+
+:root {
+  --vp-button-brand-border: transparent;
+  --vp-button-brand-text: var(--vp-c-white);
+  --vp-button-brand-bg: var(--vp-c-brand-3);
+  --vp-button-brand-hover-border: transparent;
+  --vp-button-brand-hover-text: var(--vp-c-white);
+  --vp-button-brand-hover-bg: var(--vp-c-brand-2);
+  --vp-button-brand-active-border: transparent;
+  --vp-button-brand-active-text: var(--vp-c-white);
+  --vp-button-brand-active-bg: var(--vp-c-brand-1);
+}
+
+/**
+ * Component: Custom Block
+ * -------------------------------------------------------------------------- */
+
+:root {
+  --vp-custom-block-tip-border: transparent;
+  --vp-custom-block-tip-text: var(--vp-c-text-1);
+  --vp-custom-block-tip-bg: var(--vp-c-brand-soft);
+  --vp-custom-block-tip-code-bg: var(--vp-c-brand-soft);
+}
+
+/**
+ * Component: Algolia
+ * -------------------------------------------------------------------------- */
+
+.DocSearch {
+  --docsearch-primary-color: var(--vp-c-brand-1) !important;
+}
+
+.dark {
+  --vp-c-brand-1: var(--bussei-teal);
+  --vp-c-brand-2: var(--bussei-teal-light);
+  --vp-c-brand-soft: color-mix(in srgb, var(--vp-c-brand-1) 16%, transparent);
+  --vp-button-brand-hover-text: var(--vp-c-black);
+  --vp-button-brand-active-text: var(--vp-c-black);
+}
+
+:root, .dark {
+  --vp-c-green-1: var(--vp-c-brand-1);
+  --vp-c-green-2: var(--vp-c-brand-2);
+  --vp-c-green-3: var(--vp-c-brand-3);
+  --vp-c-green-soft: var(--vp-c-brand-soft);
+}
+
+.vp-doc {
+  line-break: strict;
+}
+
+.vp-doc .related-card {
+  margin: 28px 0;
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--vp-c-text-2);
+}
+.vp-doc .related-card + h2 { margin-top: 32px; }
+.vp-doc .related-card a {
+  display: grid;
+  position: relative;
+  gap: 7px;
+  padding: 18px 44px 18px 20px;
+  background: var(--vp-c-bg-soft);
+  line-height: 1.7;
+  border: 1px solid var(--vp-c-divider);
+  border-left: 3px solid var(--vp-c-brand-1);
+  border-radius: 8px;
+  color: var(--vp-c-text-2);
+  font-weight: 400;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.vp-doc .related-card a:is(:hover, :focus-visible) { border-color: var(--vp-c-brand-1); }
+.vp-doc .related-card a:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 3px;
+}
+.related-caption { font-size: 13px; font-weight: 600; }
+@media (max-width: 540px) {
+  .vp-doc .related-card a {
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding: 14px;
+  }
+  .related-title, .related-description { grid-column: 1 / -1; }
+  .vp-doc .related-arrow {
+    grid-area: 1 / 2;
+    position: static;
+    transform: none;
+    line-height: 1;
+  }
+}
+.related-title {
+  color: var(--vp-c-brand-1);
+  font-size: 16px;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.related-arrow {
+  position: absolute;
+  top: 50%;
+  right: 16px;
+  transform: translateY(-50%);
+  font-size: 20px;
+  color: var(--vp-c-brand-1);
+}
+
+.vp-doc .article-byline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  margin-top: 8px;
+}
+.vp-doc .article-written {
+  color: var(--vp-c-text-2);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+@media (min-width: 640px) {
+  .vp-doc .article-written { line-height: 32px; }
+}
+
+.vp-doc a.article-share-x {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: auto;
+  padding: 0 12px;
+  min-height: 30px;
+  border: 1px solid #42454a;
+  border-radius: 22px;
+  background: #101113;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.article-share-x .vpi-social-x { font-size: 13px; }
+.vp-doc a.article-share-x:hover { background: #323437; }
+.vp-doc a.article-share-x:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 3px;
+}
+@media (pointer: coarse) {
+  /* Keep a 44px touch target around the smaller button. */
+  .vp-doc a.article-share-x { position: relative; }
+  .vp-doc a.article-share-x::before {
+    content: '';
+    position: absolute;
+    inset: -8px 0;
+  }
+}
+@media print {
+  .vp-doc a.article-share-x { display: none; }
+}
+
+/* Leave two lines of body text after the normal reference-list margin. */
+.VPDocFooter:has(> .article-heart-bottom) {
+  margin-top: 0;
+  padding-top: calc(2 * 1.75rem);
+}
+
+/* Only reviews contain an ArticleHeart. Keep the image behind the text. */
+@media screen {
+  .Layout:has(.article-heart) {
+    --article-image-opacity: .05;
+  }
+  .dark .Layout:has(.article-heart) {
+    --article-image-opacity: .065;
+  }
+  .VPDoc:has(.article-heart) { isolation: isolate; }
+  .VPDoc:has(.article-heart)::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: url('./images/blue-ring.png') 64% center / cover no-repeat;
+    opacity: var(--article-image-opacity);
+  }
+}
+@media (prefers-contrast: more), (forced-colors: active) {
+  .VPDoc:has(.article-heart)::before { content: none; }
+}
+
+/* Keep transparent paper figures legible without editing the original files. */
+.vp-doc img:not(.book-ad img) {
+  background-color: #fff;
+}
+
+/* Article fields */
+.vp-doc .field-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 .6em;
+  min-height: 1.95em;
+  font-size: .77rem;
+  font-weight: 650;
+  letter-spacing: .025em;
+  line-height: 1.35;
+  border-radius: 6px;
+  white-space: nowrap;
+  vertical-align: middle;
+  color: var(--vp-c-brand-1);
+  background: color-mix(in srgb, var(--vp-c-brand-1) 13%, transparent);
+  border: 1px solid color-mix(in srgb, var(--vp-c-brand-1) 30%, transparent);
+}
+.vp-doc .field-badge.secondary {
+  border-color: var(--vp-c-divider);
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-2);
+  font-weight: 500;
+}
+.vp-doc a:has(> .field-badge) { text-decoration: none; }
+.vp-doc a:is(:hover,:focus-visible) > .field-badge {
+  border-color: var(--vp-c-brand-1);
+  color: var(--vp-c-brand-1);
+}
+.vp-doc li > a:has(> .field-badge + span) {
+  display: grid;
+  grid-template-columns: 5.65em minmax(0, 1fr);
+  gap: .8em;
+  align-items: start;
+  color: var(--vp-c-text-1);
+  line-height: 1.8;
+  text-decoration: none;
+}
+.vp-doc li > a > .field-badge:has(+ span) { margin-top: .2em; }
+.vp-doc li > a:is(:hover,:focus-visible) > .field-badge + span {
+  color: var(--vp-c-brand-1);
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+#recent, #articles { scroll-margin-top: calc(var(--vp-nav-height) + 12px); }
+.field-page .vp-doc h1 { margin-bottom: 12px; }
+.field-page .vp-doc h1 + p { color: var(--vp-c-text-2); font-size: .9rem; }
+.field-page .vp-doc p:has(> .field-badge) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--vp-c-divider);
+}
+.field-page .vp-doc h3 { font-size: .9rem; color: var(--vp-c-text-2); }
+.field-page .vp-doc ul { list-style: none; padding: 0; }
+.field-page .vp-doc li { margin: 0; padding: 8px 0; }
+@media (max-width: 600px) {
+  .vp-doc li > a:has(> .field-badge + span) { grid-template-columns: 4.85em minmax(0, 1fr); gap: .6em; }
+  .vp-doc .field-badge { font-size: .72rem; }
+}
+/* Keep the last menu's accessible name and show its full label on mobile. */
+.VPNavBarMenu .VPNavBarMenuGroup:last-child .button .text {
+  font-size: 0;
+}
+.VPNavBarMenu .VPNavBarMenuGroup:last-child .button .text-icon {
+  display: none;
+}
+.VPNavBarMenu .VPNavBarMenuGroup:last-child .button .text::before {
+  content: '';
+  width: 4px;
+  height: 4px;
+  margin-inline: 8px;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: -7px 0, 7px 0;
+}
+/* Keep one overflow menu at tablet widths. */
+@media (min-width: 768px) and (max-width: 1279px) {
+  .VPNavBar .VPNavBarExtra { display: none; }
+  .VPNavBar :is(.VPNavBarAppearance, .VPNavBarSocialLinks) { display: flex; }
+  .VPNavBar .VPNavBarMenu :is(.VPNavBarMenuLink,.VPFlyout > button) {
+    font-size: 13px;
+    padding-inline: 6px;
+    white-space: nowrap;
+  }
+  .VPNavBar .VPNavBarSearch .DocSearch-Button { width: 36px; padding: 0; justify-content: center; }
+  .VPNavBar .VPNavBarSearch :is(.DocSearch-Button-Placeholder,.DocSearch-Button-Keys) { display: none; }
+}
+@media (min-width: 768px) and (max-width: 899px) {
+  .VPNavBar .wrapper { padding-inline: 16px; }
+  /* Keep the full site title and navigation together on narrow tablets. */
+  .VPNavBar .content-body :is(.appearance, .social-links)::before {
+    margin-inline: 4px;
+  }
+  .VPNavBar .VPNavBarMenu :is(.VPNavBarMenuLink,.VPFlyout > button) {
+    font-size: 12px;
+  }
+}
+@media (min-width: 960px) and (max-width: 1023px) {
+  .VPNavBar.has-sidebar .container .content { padding-right: 16px; }
+}
+@media (min-width: 768px) and (max-width: 899px), (min-width: 960px) and (max-width: 1023px) {
+  .VPNavBar .VPNavBarSearch { padding-left: 8px; }
+  .VPNavBar .VPNavBarMenu :is(.VPNavBarMenuLink,.VPFlyout > button) {
+    padding-inline: 4px;
+  }
+}
+
+.vp-doc .book-ad {
+  margin-top: 40px;
+  padding: clamp(16px, 3vw, 24px);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  background: var(--vp-c-bg-soft);
+}
+.vp-doc .book-ad .book-ad-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 16px;
+  font-weight: 600;
+}
+.book-ad-label strong {
+  padding: 0 8px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  font-size: .875rem;
+}
+.vp-doc .book-ad-link {
+  display: grid;
+  grid-template-columns: clamp(72px, 17vw, 104px) minmax(0, 1fr);
+  gap: clamp(12px, 3vw, 22px);
+  align-items: center;
+  color: var(--vp-c-text-1);
+  text-decoration: none;
+}
+.vp-doc .book-ad-link img { width: 100%; height: auto; margin: 0; }
+.book-ad-info {
+  display: grid;
+  gap: 4px;
+  text-wrap: balance;
+  font-size: .9rem;
+  line-height: 1.6;
+}
+.book-ad-info strong { font-size: 1.15rem; }
+.book-ad-action {
+  margin-top: 6px;
+  font-weight: 600;
+  color: var(--vp-c-brand-1);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.vp-doc .book-ad-link:is(:hover, :focus-visible) .book-ad-action {
+  text-decoration-thickness: 2px;
+}
+
+/* 記事でもサイドバーを除く本文領域の中央にフッターを表示する。 */
+.Layout .VPFooter.has-sidebar {
+  display: block;
+}
+
+@media (min-width: 960px) {
+  .Layout .VPFooter.has-sidebar {
+    margin-left: var(--vp-sidebar-width);
+  }
+}

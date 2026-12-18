@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 285" font-family="sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="800" height="285" rx="12" fill="#f6f9fc"/>
+<title>二つの金属中心と配位原子 ／ 表面の反応中間体</title>
+<polyline fill="none" stroke="#d9e4ee" stroke-width="2" points="400.0,28.0 400.0,256.0"/>
+<g transform="translate(0,0)">
+<text x="200" y="253" text-anchor="middle" font-size="19" font-weight="600" fill="#213957">二つの金属中心と配位原子</text>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="300.0,116.0 250.0,187.0 150.0,187.0 100.0,116.0 150.0,45.0 250.0,45.0 300.0,116.0"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="300.0,116.0 234.0,116.0"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="250.0,187.0 234.0,116.0"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="150.0,187.0 166.0,116.0"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="100.0,116.0 166.0,116.0"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="150.0,45.0 166.0,116.0"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="250.0,45.0 234.0,116.0"/>
+<circle cx="166.0" cy="116.0" fill="#d16429" r="20"/>
+<circle cx="234.0" cy="116.0" fill="#087e80" r="20"/>
+<circle cx="300.0" cy="116.0" fill="#2268a5" r="13"/>
+<circle cx="250.0" cy="187.0" fill="#2268a5" r="13"/>
+<circle cx="150.0" cy="187.0" fill="#2268a5" r="13"/>
+<circle cx="100.0" cy="116.0" fill="#2268a5" r="13"/>
+<circle cx="150.0" cy="45.0" fill="#2268a5" r="13"/>
+<circle cx="250.0" cy="45.0" fill="#2268a5" r="13"/>
+</g>
+<g transform="translate(400,0)">
+<text x="200" y="253" text-anchor="middle" font-size="19" font-weight="600" fill="#213957">表面の反応中間体</text>
+<circle cx="64.0" cy="124.0" fill="#2268a5" r="13"/>
+<circle cx="94.0" cy="124.0" fill="#2268a5" r="13"/>
+<circle cx="124.0" cy="124.0" fill="#2268a5" r="13"/>
+<circle cx="154.0" cy="124.0" fill="#2268a5" r="13"/>
+<circle cx="184.0" cy="124.0" fill="#2268a5" r="13"/>
+<circle cx="214.0" cy="124.0" fill="#2268a5" r="13"/>
+<circle cx="244.0" cy="124.0" fill="#2268a5" r="13"/>
+<circle cx="274.0" cy="124.0" fill="#2268a5" r="13"/>
+<circle cx="304.0" cy="124.0" fill="#2268a5" r="13"/>
+<circle cx="334.0" cy="124.0" fill="#2268a5" r="13"/>
+<circle cx="64.0" cy="155.0" fill="#087e80" r="13"/>
+<circle cx="94.0" cy="155.0" fill="#087e80" r="13"/>
+<circle cx="124.0" cy="155.0" fill="#087e80" r="13"/>
+<circle cx="154.0" cy="155.0" fill="#087e80" r="13"/>
+<circle cx="184.0" cy="155.0" fill="#087e80" r="13"/>
+<circle cx="214.0" cy="155.0" fill="#087e80" r="13"/>
+<circle cx="244.0" cy="155.0" fill="#087e80" r="13"/>
+<circle cx="274.0" cy="155.0" fill="#087e80" r="13"/>
+<circle cx="304.0" cy="155.0" fill="#087e80" r="13"/>
+<circle cx="334.0" cy="155.0" fill="#087e80" r="13"/>
+<circle cx="64.0" cy="186.0" fill="#2268a5" r="13"/>
+<circle cx="94.0" cy="186.0" fill="#2268a5" r="13"/>
+<circle cx="124.0" cy="186.0" fill="#2268a5" r="13"/>
+<circle cx="154.0" cy="186.0" fill="#2268a5" r="13"/>
+<circle cx="184.0" cy="186.0" fill="#2268a5" r="13"/>
+<circle cx="214.0" cy="186.0" fill="#2268a5" r="13"/>
+<circle cx="244.0" cy="186.0" fill="#2268a5" r="13"/>
+<circle cx="274.0" cy="186.0" fill="#2268a5" r="13"/>
+<circle cx="304.0" cy="186.0" fill="#2268a5" r="13"/>
+<circle cx="334.0" cy="186.0" fill="#2268a5" r="13"/>
+<polyline fill="none" stroke="#213957" stroke-width="4" points="168.0,119.0 196.0,72.0 235.0,51.0"/>
+<circle cx="196.0" cy="72.0" fill="#d16429" r="18"/>
+<circle cx="235.0" cy="51.0" fill="#087e80" r="12"/>
+</g>
+</svg>

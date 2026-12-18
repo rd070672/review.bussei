@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">セラミックスを層状に組み合わせる</title><desc id="desc">板状のアルミナとジルコニア系の相を組み合わせる。組織を変えた試料で、曲げに耐える強さと亀裂の進みにくさを測る。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">セラミックスを層状に組み合わせる</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<rect x="24" y="14" width="352" height="162" rx="6" fill="#fce6cf" stroke="none" stroke-width="1"/>
+<rect x="72" y="20" width="94" height="30" rx="6" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="174" y="20" width="94" height="30" rx="6" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="276" y="20" width="94" height="30" rx="6" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="30" y="60" width="94" height="30" rx="6" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="132" y="60" width="94" height="30" rx="6" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="234" y="60" width="94" height="30" rx="6" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="72" y="100" width="94" height="30" rx="6" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="174" y="100" width="94" height="30" rx="6" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="276" y="100" width="94" height="30" rx="6" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="30" y="140" width="94" height="30" rx="6" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="132" y="140" width="94" height="30" rx="6" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="234" y="140" width="94" height="30" rx="6" fill="#25659a" stroke="none" stroke-width="1"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">板状粒子とその間を埋める相</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<rect x="55" y="29" width="88" height="32" rx="16" fill="#25659a" stroke="none" stroke-width="1"/>
+<text x="99" y="51" font-size="17" font-weight="650" fill="#ffffff" text-anchor="middle">曲げ強度</text>
+<path d="M161 45 217.86 90.86" stroke="#648099" stroke-width="3" fill="none"/>
+<path d="M212.31 92.4 223 95 218.19 85.11Z" stroke="#648099" stroke-width="1.3" fill="#648099"/>
+<rect x="55" y="129" width="88" height="32" rx="16" fill="#704d99" stroke="none" stroke-width="1"/>
+<text x="99" y="151" font-size="17" font-weight="650" fill="#ffffff" text-anchor="middle">破壊靭性</text>
+<path d="M161 145 217.86 99.14" stroke="#648099" stroke-width="3" fill="none"/>
+<path d="M218.19 104.89 223 95 212.31 97.6Z" stroke="#648099" stroke-width="1.3" fill="#648099"/>
+<rect x="241" y="79" width="88" height="32" rx="16" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="285" y="101" font-size="17" font-weight="650" fill="#ffffff" text-anchor="middle">材料選択</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">強度と靭性を併せて評価</text>
+</g>
+</svg>

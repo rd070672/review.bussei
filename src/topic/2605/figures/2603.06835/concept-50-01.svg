@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">微細組織の測定で何を優先するか</title><desc id="desc">平均的な情報を多数の試料で得る方法と、個別の結晶粒を詳しく調べる方法には、それぞれ適した問いがある。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">微細組織の測定で何を優先するか</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<rect x="60.5" y="25.5" width="34" height="34" rx="1" fill="#daeafa" stroke="none" stroke-width="1"/>
+<rect x="95.5" y="25.5" width="34" height="34" rx="1" fill="#fce6cf" stroke="none" stroke-width="1"/>
+<rect x="130.5" y="25.5" width="34" height="34" rx="1" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="165.5" y="25.5" width="34" height="34" rx="1" fill="#d4f1e8" stroke="none" stroke-width="1"/>
+<rect x="200.5" y="25.5" width="34" height="34" rx="1" fill="#daeafa" stroke="none" stroke-width="1"/>
+<rect x="235.5" y="25.5" width="34" height="34" rx="1" fill="#fce6cf" stroke="none" stroke-width="1"/>
+<rect x="270.5" y="25.5" width="34" height="34" rx="1" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="305.5" y="25.5" width="34" height="34" rx="1" fill="#d4f1e8" stroke="none" stroke-width="1"/>
+<rect x="60.5" y="60.5" width="34" height="34" rx="1" fill="#d4f1e8" stroke="none" stroke-width="1"/>
+<rect x="95.5" y="60.5" width="34" height="34" rx="1" fill="#daeafa" stroke="none" stroke-width="1"/>
+<rect x="130.5" y="60.5" width="34" height="34" rx="1" fill="#fce6cf" stroke="none" stroke-width="1"/>
+<rect x="165.5" y="60.5" width="34" height="34" rx="1" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="200.5" y="60.5" width="34" height="34" rx="1" fill="#d4f1e8" stroke="none" stroke-width="1"/>
+<rect x="235.5" y="60.5" width="34" height="34" rx="1" fill="#daeafa" stroke="none" stroke-width="1"/>
+<rect x="270.5" y="60.5" width="34" height="34" rx="1" fill="#fce6cf" stroke="none" stroke-width="1"/>
+<rect x="305.5" y="60.5" width="34" height="34" rx="1" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="60.5" y="95.5" width="34" height="34" rx="1" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="95.5" y="95.5" width="34" height="34" rx="1" fill="#d4f1e8" stroke="none" stroke-width="1"/>
+<rect x="130.5" y="95.5" width="34" height="34" rx="1" fill="#daeafa" stroke="none" stroke-width="1"/>
+<rect x="165.5" y="95.5" width="34" height="34" rx="1" fill="#fce6cf" stroke="none" stroke-width="1"/>
+<rect x="200.5" y="95.5" width="34" height="34" rx="1" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="235.5" y="95.5" width="34" height="34" rx="1" fill="#d4f1e8" stroke="none" stroke-width="1"/>
+<rect x="270.5" y="95.5" width="34" height="34" rx="1" fill="#daeafa" stroke="none" stroke-width="1"/>
+<rect x="305.5" y="95.5" width="34" height="34" rx="1" fill="#fce6cf" stroke="none" stroke-width="1"/>
+<rect x="60.5" y="130.5" width="34" height="34" rx="1" fill="#fce6cf" stroke="none" stroke-width="1"/>
+<rect x="95.5" y="130.5" width="34" height="34" rx="1" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="130.5" y="130.5" width="34" height="34" rx="1" fill="#d4f1e8" stroke="none" stroke-width="1"/>
+<rect x="165.5" y="130.5" width="34" height="34" rx="1" fill="#daeafa" stroke="none" stroke-width="1"/>
+<rect x="200.5" y="130.5" width="34" height="34" rx="1" fill="#fce6cf" stroke="none" stroke-width="1"/>
+<rect x="235.5" y="130.5" width="34" height="34" rx="1" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="270.5" y="130.5" width="34" height="34" rx="1" fill="#d4f1e8" stroke="none" stroke-width="1"/>
+<rect x="305.5" y="130.5" width="34" height="34" rx="1" fill="#daeafa" stroke="none" stroke-width="1"/>
+<rect x="50" y="16" width="300" height="157" rx="6" fill="none" stroke="#b05227" stroke-width="4"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">広い領域をまとめて測る</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<rect x="60.5" y="25.5" width="34" height="34" rx="1" fill="#daeafa" stroke="none" stroke-width="1"/>
+<rect x="95.5" y="25.5" width="34" height="34" rx="1" fill="#fce6cf" stroke="none" stroke-width="1"/>
+<rect x="130.5" y="25.5" width="34" height="34" rx="1" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="165.5" y="25.5" width="34" height="34" rx="1" fill="#d4f1e8" stroke="none" stroke-width="1"/>
+<rect x="200.5" y="25.5" width="34" height="34" rx="1" fill="#daeafa" stroke="none" stroke-width="1"/>
+<rect x="235.5" y="25.5" width="34" height="34" rx="1" fill="#fce6cf" stroke="none" stroke-width="1"/>
+<rect x="270.5" y="25.5" width="34" height="34" rx="1" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="305.5" y="25.5" width="34" height="34" rx="1" fill="#d4f1e8" stroke="none" stroke-width="1"/>
+<rect x="60.5" y="60.5" width="34" height="34" rx="1" fill="#d4f1e8" stroke="none" stroke-width="1"/>
+<rect x="95.5" y="60.5" width="34" height="34" rx="1" fill="#daeafa" stroke="none" stroke-width="1"/>
+<rect x="130.5" y="60.5" width="34" height="34" rx="1" fill="#fce6cf" stroke="none" stroke-width="1"/>
+<rect x="165.5" y="60.5" width="34" height="34" rx="1" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="200.5" y="60.5" width="34" height="34" rx="1" fill="#d4f1e8" stroke="none" stroke-width="1"/>
+<rect x="235.5" y="60.5" width="34" height="34" rx="1" fill="#daeafa" stroke="none" stroke-width="1"/>
+<rect x="270.5" y="60.5" width="34" height="34" rx="1" fill="#fce6cf" stroke="none" stroke-width="1"/>
+<rect x="305.5" y="60.5" width="34" height="34" rx="1" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="60.5" y="95.5" width="34" height="34" rx="1" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="95.5" y="95.5" width="34" height="34" rx="1" fill="#d4f1e8" stroke="none" stroke-width="1"/>
+<rect x="130.5" y="95.5" width="34" height="34" rx="1" fill="#daeafa" stroke="none" stroke-width="1"/>
+<rect x="165.5" y="95.5" width="34" height="34" rx="1" fill="#fce6cf" stroke="none" stroke-width="1"/>
+<rect x="200.5" y="95.5" width="34" height="34" rx="1" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="235.5" y="95.5" width="34" height="34" rx="1" fill="#d4f1e8" stroke="none" stroke-width="1"/>
+<rect x="270.5" y="95.5" width="34" height="34" rx="1" fill="#daeafa" stroke="none" stroke-width="1"/>
+<rect x="305.5" y="95.5" width="34" height="34" rx="1" fill="#fce6cf" stroke="none" stroke-width="1"/>
+<rect x="60.5" y="130.5" width="34" height="34" rx="1" fill="#fce6cf" stroke="none" stroke-width="1"/>
+<rect x="95.5" y="130.5" width="34" height="34" rx="1" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="130.5" y="130.5" width="34" height="34" rx="1" fill="#d4f1e8" stroke="none" stroke-width="1"/>
+<rect x="165.5" y="130.5" width="34" height="34" rx="1" fill="#daeafa" stroke="none" stroke-width="1"/>
+<rect x="200.5" y="130.5" width="34" height="34" rx="1" fill="#fce6cf" stroke="none" stroke-width="1"/>
+<rect x="235.5" y="130.5" width="34" height="34" rx="1" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="270.5" y="130.5" width="34" height="34" rx="1" fill="#d4f1e8" stroke="none" stroke-width="1"/>
+<rect x="305.5" y="130.5" width="34" height="34" rx="1" fill="#daeafa" stroke="none" stroke-width="1"/>
+<rect x="124" y="51" width="51" height="51" rx="6" fill="none" stroke="#b05227" stroke-width="4"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">局所の違いを細かく調べる</text>
+</g>
+</svg>

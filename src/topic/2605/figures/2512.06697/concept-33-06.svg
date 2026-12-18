@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">モデルの重要度と電子状態を照らす</title><desc id="desc">重要度はモデルが予測に用いた情報を表し、電子局在化関数は電子状態から求める。両者の対応は機構を考える手掛かりになる。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">モデルの重要度と電子状態を照らす</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<circle cx="60" cy="130" r="19" fill="#b05227" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="55.63" cy="124.68" r="4.37" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M60 130 106.67 60" stroke="#648099" stroke-width="3" fill="none"/>
+<circle cx="106.67" cy="60" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="104.14" cy="56.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M106.67 60 153.33 130" stroke="#648099" stroke-width="3" fill="none"/>
+<circle cx="153.33" cy="130" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="150.8" cy="126.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M153.33 130 200 60" stroke="#648099" stroke-width="3" fill="none"/>
+<circle cx="200" cy="60" r="19" fill="#b05227" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="195.63" cy="54.68" r="4.37" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M200 60 246.67 130" stroke="#648099" stroke-width="3" fill="none"/>
+<circle cx="246.67" cy="130" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="244.14" cy="126.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M246.67 130 293.33 60" stroke="#648099" stroke-width="3" fill="none"/>
+<circle cx="293.33" cy="60" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="290.8" cy="56.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M293.33 60 340 130" stroke="#648099" stroke-width="3" fill="none"/>
+<circle cx="340" cy="130" r="19" fill="#b05227" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="335.63" cy="124.68" r="4.37" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">予測に寄与する原子を探す</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<ellipse cx="60" cy="130" rx="21" ry="35" fill="#d4f1e8" stroke="#08766e" stroke-width="2"/>
+<circle cx="60" cy="130" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="57.47" cy="126.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M60 130 106.67 60" stroke="#648099" stroke-width="3" fill="none"/>
+<ellipse cx="106.67" cy="60" rx="21" ry="35" fill="#d4f1e8" stroke="#08766e" stroke-width="2"/>
+<circle cx="106.67" cy="60" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="104.14" cy="56.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M106.67 60 153.33 130" stroke="#648099" stroke-width="3" fill="none"/>
+<ellipse cx="153.33" cy="130" rx="21" ry="35" fill="#d4f1e8" stroke="#08766e" stroke-width="2"/>
+<circle cx="153.33" cy="130" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="150.8" cy="126.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M153.33 130 200 60" stroke="#648099" stroke-width="3" fill="none"/>
+<ellipse cx="200" cy="60" rx="21" ry="35" fill="#d4f1e8" stroke="#08766e" stroke-width="2"/>
+<circle cx="200" cy="60" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="197.47" cy="56.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M200 60 246.67 130" stroke="#648099" stroke-width="3" fill="none"/>
+<ellipse cx="246.67" cy="130" rx="21" ry="35" fill="#d4f1e8" stroke="#08766e" stroke-width="2"/>
+<circle cx="246.67" cy="130" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="244.14" cy="126.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M246.67 130 293.33 60" stroke="#648099" stroke-width="3" fill="none"/>
+<ellipse cx="293.33" cy="60" rx="21" ry="35" fill="#d4f1e8" stroke="#08766e" stroke-width="2"/>
+<circle cx="293.33" cy="60" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="290.8" cy="56.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M293.33 60 340 130" stroke="#648099" stroke-width="3" fill="none"/>
+<ellipse cx="340" cy="130" rx="21" ry="35" fill="#d4f1e8" stroke="#08766e" stroke-width="2"/>
+<circle cx="340" cy="130" r="11" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="337.47" cy="126.92" r="2.53" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">電子が局在する領域を調べる</text>
+</g>
+</svg>

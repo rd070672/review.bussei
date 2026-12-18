@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 285" font-family="sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="800" height="285" rx="12" fill="#f6f9fc"/>
+<title>イジング変数の二状態 ／ ポッツ変数の多状態</title>
+<polyline fill="none" stroke="#d9e4ee" stroke-width="2" points="400.0,28.0 400.0,256.0"/>
+<g transform="translate(0,0)">
+<text x="200" y="253" text-anchor="middle" font-size="19" font-weight="600" fill="#213957">イジング変数の二状態</text>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="300.0,116.0 250.0,187.0 150.0,187.0 100.0,116.0 150.0,45.0 250.0,45.0 300.0,116.0"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="300.0,116.0 100.0,116.0"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="250.0,187.0 150.0,45.0"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="150.0,187.0 250.0,45.0"/>
+<circle cx="300.0" cy="116.0" fill="#2268a5" r="13"/>
+<circle cx="250.0" cy="187.0" fill="#d16429" r="13"/>
+<circle cx="150.0" cy="187.0" fill="#2268a5" r="13"/>
+<circle cx="100.0" cy="116.0" fill="#d16429" r="13"/>
+<circle cx="150.0" cy="45.0" fill="#2268a5" r="13"/>
+<circle cx="250.0" cy="45.0" fill="#d16429" r="13"/>
+</g>
+<g transform="translate(400,0)">
+<text x="200" y="253" text-anchor="middle" font-size="19" font-weight="600" fill="#213957">ポッツ変数の多状態</text>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="300.0,116.0 250.0,187.0 150.0,187.0 100.0,116.0 150.0,45.0 250.0,45.0 300.0,116.0"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="300.0,116.0 100.0,116.0"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="250.0,187.0 150.0,45.0"/>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="150.0,187.0 250.0,45.0"/>
+<circle cx="300.0" cy="116.0" fill="#2268a5" r="13"/>
+<circle cx="250.0" cy="187.0" fill="#d16429" r="13"/>
+<circle cx="150.0" cy="187.0" fill="#087e80" r="13"/>
+<circle cx="100.0" cy="116.0" fill="#2268a5" r="13"/>
+<circle cx="150.0" cy="45.0" fill="#d16429" r="13"/>
+<circle cx="250.0" cy="45.0" fill="#087e80" r="13"/>
+</g>
+</svg>

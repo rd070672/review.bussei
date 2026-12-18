@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">結晶の反転対称性と分極</title><desc id="desc">複数の格子変形が結合して極性変位が生じる仕組みを、中心原子のずれに注目して示した。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">結晶の反転対称性と分極</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<circle cx="253.03" cy="148.03" r="17" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="249.12" cy="143.27" r="3.91" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="146.97" cy="148.03" r="17" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="143.06" cy="143.27" r="3.91" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="146.97" cy="41.97" r="17" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="143.06" cy="37.21" r="3.91" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="253.03" cy="41.97" r="17" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="249.12" cy="37.21" r="3.91" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M200 13 200 177" stroke="#648099" stroke-width="2" fill="none" stroke-dasharray="6 7"/>
+<path d="M103 95 297 95" stroke="#648099" stroke-width="2" fill="none" stroke-dasharray="6 7"/>
+<circle cx="200" cy="95" r="17" fill="#b05227" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="196.09" cy="90.24" r="3.91" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">中心で反転すると重なる</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<circle cx="253.03" cy="148.03" r="17" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="249.12" cy="143.27" r="3.91" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="146.97" cy="148.03" r="17" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="143.06" cy="143.27" r="3.91" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="146.97" cy="41.97" r="17" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="143.06" cy="37.21" r="3.91" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="253.03" cy="41.97" r="17" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="249.12" cy="37.21" r="3.91" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M200 13 200 177" stroke="#648099" stroke-width="2" fill="none" stroke-dasharray="6 7"/>
+<path d="M103 95 297 95" stroke="#648099" stroke-width="2" fill="none" stroke-dasharray="6 7"/>
+<circle cx="230" cy="95" r="17" fill="#b05227" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="226.09" cy="90.24" r="3.91" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M200 63 242.4 63" stroke="#b05227" stroke-width="3" fill="none"/>
+<path d="M239.05 67.69 249 63 239.05 58.31Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">相対変位で対称性が破れる</text>
+</g>
+</svg>

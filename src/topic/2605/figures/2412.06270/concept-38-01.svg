@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">格子定数から熱膨張を考える</title><desc id="desc">Ti–Nb–Zr 系の関連研究で扱う線熱膨張係数は、単位温度変化あたりの格子定数の相対変化である。図では膨張を強調した。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">格子定数から熱膨張を考える</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<circle cx="90" cy="83" r="14" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="86.78" cy="79.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="145" cy="83" r="14" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="141.78" cy="79.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="200" cy="83" r="14" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="196.78" cy="79.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="255" cy="83" r="14" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="251.78" cy="79.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="310" cy="83" r="14" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="306.78" cy="79.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="90" cy="139" r="14" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="86.78" cy="135.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="145" cy="139" r="14" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="141.78" cy="135.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="200" cy="139" r="14" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="196.78" cy="135.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="255" cy="139" r="14" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="251.78" cy="135.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="310" cy="139" r="14" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="306.78" cy="135.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M200 34 200 60" stroke="#648099" stroke-width="2" fill="none"/>
+<path d="M255 34 255 60" stroke="#648099" stroke-width="2" fill="none"/>
+<path d="M200 47 248.4 47" stroke="#25659a" stroke-width="3" fill="none"/>
+<path d="M245.05 51.69 255 47 245.05 42.31Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<text x="227.5" y="26" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">a</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">基準温度での間隔 a</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<circle cx="56" cy="83" r="14" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="52.78" cy="79.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="128" cy="83" r="14" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="124.78" cy="79.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="200" cy="83" r="14" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="196.78" cy="79.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="272" cy="83" r="14" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="268.78" cy="79.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="344" cy="83" r="14" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="340.78" cy="79.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="56" cy="139" r="14" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="52.78" cy="135.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="128" cy="139" r="14" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="124.78" cy="135.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="200" cy="139" r="14" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="196.78" cy="135.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="272" cy="139" r="14" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="268.78" cy="135.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="344" cy="139" r="14" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="340.78" cy="135.08" r="3.22" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M200 34 200 60" stroke="#648099" stroke-width="2" fill="none"/>
+<path d="M272 34 272 60" stroke="#648099" stroke-width="2" fill="none"/>
+<path d="M200 47 265.4 47" stroke="#08766e" stroke-width="3" fill="none"/>
+<path d="M262.05 51.69 272 47 262.05 42.31Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<text x="236" y="26" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">a + Δa</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">温度変化後の間隔 a + Δa</text>
+</g>
+</svg>

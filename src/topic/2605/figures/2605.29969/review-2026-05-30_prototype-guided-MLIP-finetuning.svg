@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 285" font-family="sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect width="800" height="285" rx="12" fill="#f6f9fc"/>
+<title>分子構造の違い ／ 潜在空間と代表点</title>
+<polyline fill="none" stroke="#d9e4ee" stroke-width="2" points="400.0,28.0 400.0,256.0"/>
+<g transform="translate(0,0)">
+<text x="200" y="253" text-anchor="middle" font-size="19" font-weight="600" fill="#213957">分子構造の違い</text>
+<polyline fill="none" stroke="#a9c0d7" stroke-width="3" points="300.0,116.0 250.0,187.0 150.0,187.0 100.0,116.0 150.0,45.0 250.0,45.0 300.0,116.0"/>
+<circle cx="300.0" cy="116.0" fill="#2268a5" r="13"/>
+<circle cx="250.0" cy="187.0" fill="#d16429" r="13"/>
+<circle cx="150.0" cy="187.0" fill="#2268a5" r="13"/>
+<circle cx="100.0" cy="116.0" fill="#d16429" r="13"/>
+<circle cx="150.0" cy="45.0" fill="#2268a5" r="13"/>
+<circle cx="250.0" cy="45.0" fill="#d16429" r="13"/>
+</g>
+<g transform="translate(400,0)">
+<text x="200" y="253" text-anchor="middle" font-size="19" font-weight="600" fill="#213957">潜在空間と代表点</text>
+<circle cx="114.8" cy="83.8" fill="#2268a5" r="5"/>
+<circle cx="99.3" cy="74.0" fill="#2268a5" r="5"/>
+<circle cx="120.8" cy="90.6" fill="#2268a5" r="5"/>
+<circle cx="97.8" cy="83.8" fill="#2268a5" r="5"/>
+<circle cx="82.6" cy="95.9" fill="#2268a5" r="5"/>
+<circle cx="115.4" cy="85.6" fill="#2268a5" r="5"/>
+<circle cx="120.4" cy="80.8" fill="#2268a5" r="5"/>
+<circle cx="148.7" cy="101.8" fill="#2268a5" r="5"/>
+<circle cx="87.9" cy="117.6" fill="#2268a5" r="5"/>
+<circle cx="133.3" cy="101.0" fill="#2268a5" r="5"/>
+<circle cx="82.0" cy="78.1" fill="#2268a5" r="5"/>
+<circle cx="100.9" cy="69.5" fill="#2268a5" r="5"/>
+<circle cx="110.8" cy="100.0" fill="#2268a5" r="5"/>
+<circle cx="109.9" cy="80.7" fill="#2268a5" r="5"/>
+<circle cx="111.2" cy="59.3" fill="#2268a5" r="5"/>
+<circle cx="106.7" cy="95.9" fill="#2268a5" r="5"/>
+<circle cx="119.6" cy="72.9" fill="#2268a5" r="5"/>
+<circle cx="120.6" cy="89.2" fill="#2268a5" r="5"/>
+<circle cx="116.1" cy="90.7" fill="#2268a5" r="5"/>
+<circle cx="108" cy="79" stroke="#213957" stroke-width="2" stroke-dasharray="5 4" fill="none" r="38"/>
+<circle cx="108.0" cy="79.0" fill="#213957" r="9"/>
+<circle cx="222.3" cy="163.8" fill="#087e80" r="5"/>
+<circle cx="199.7" cy="146.3" fill="#087e80" r="5"/>
+<circle cx="184.6" cy="166.5" fill="#087e80" r="5"/>
+<circle cx="227.4" cy="150.8" fill="#087e80" r="5"/>
+<circle cx="188.5" cy="151.6" fill="#087e80" r="5"/>
+<circle cx="207.6" cy="180.1" fill="#087e80" r="5"/>
+<circle cx="203.6" cy="178.9" fill="#087e80" r="5"/>
+<circle cx="190.2" cy="160.7" fill="#087e80" r="5"/>
+<circle cx="206.1" cy="188.3" fill="#087e80" r="5"/>
+<circle cx="182.8" cy="177.8" fill="#087e80" r="5"/>
+<circle cx="195.3" cy="144.9" fill="#087e80" r="5"/>
+<circle cx="160.3" cy="159.2" fill="#087e80" r="5"/>
+<circle cx="191.0" cy="142.2" fill="#087e80" r="5"/>
+<circle cx="176.2" cy="154.8" fill="#087e80" r="5"/>
+<circle cx="171.3" cy="168.3" fill="#087e80" r="5"/>
+<circle cx="195.4" cy="187.0" fill="#087e80" r="5"/>
+<circle cx="190.6" cy="168.8" fill="#087e80" r="5"/>
+<circle cx="196.9" cy="158.4" fill="#087e80" r="5"/>
+<circle cx="176.0" cy="168.8" fill="#087e80" r="5"/>
+<circle cx="194" cy="159" stroke="#213957" stroke-width="2" stroke-dasharray="5 4" fill="none" r="38"/>
+<circle cx="194.0" cy="159.0" fill="#213957" r="9"/>
+<circle cx="254.3" cy="83.7" fill="#d16429" r="5"/>
+<circle cx="274.7" cy="59.3" fill="#d16429" r="5"/>
+<circle cx="333.1" cy="74.9" fill="#d16429" r="5"/>
+<circle cx="273.3" cy="83.9" fill="#d16429" r="5"/>
+<circle cx="286.1" cy="83.1" fill="#d16429" r="5"/>
+<circle cx="291.2" cy="78.5" fill="#d16429" r="5"/>
+<circle cx="277.3" cy="63.6" fill="#d16429" r="5"/>
+<circle cx="259.3" cy="72.6" fill="#d16429" r="5"/>
+<circle cx="309.8" cy="84.4" fill="#d16429" r="5"/>
+<circle cx="294.5" cy="97.8" fill="#d16429" r="5"/>
+<circle cx="298.2" cy="64.1" fill="#d16429" r="5"/>
+<circle cx="275.5" cy="89.1" fill="#d16429" r="5"/>
+<circle cx="322.2" cy="51.2" fill="#d16429" r="5"/>
+<circle cx="280.3" cy="60.2" fill="#d16429" r="5"/>
+<circle cx="262.7" cy="86.7" fill="#d16429" r="5"/>
+<circle cx="269.6" cy="95.7" fill="#d16429" r="5"/>
+<circle cx="271.8" cy="89.4" fill="#d16429" r="5"/>
+<circle cx="263.4" cy="71.9" fill="#d16429" r="5"/>
+<circle cx="303.5" cy="49.3" fill="#d16429" r="5"/>
+<circle cx="284" cy="74" stroke="#213957" stroke-width="2" stroke-dasharray="5 4" fill="none" r="38"/>
+<circle cx="284.0" cy="74.0" fill="#213957" r="9"/>
+</g>
+</svg>

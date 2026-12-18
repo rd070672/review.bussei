@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">量子埋め込みに波動関数の学習を使う</title><desc id="desc">ニューラル量子状態を最適化しても、埋め込み計算には精度の高い観測量が要る。サンプリングが大きな計算負荷になる。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">量子埋め込みに波動関数の学習を使う</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<circle cx="80" cy="65" r="9" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="77.93" cy="62.48" r="2.07" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="80" cy="95" r="9" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="77.93" cy="92.48" r="2.07" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="80" cy="125" r="9" fill="#25659a" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="77.93" cy="122.48" r="2.07" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M80 65 160 35" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M80 65 160 65" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M80 65 160 95" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M80 65 160 125" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M80 65 160 155" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M80 95 160 35" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M80 95 160 65" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M80 95 160 95" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M80 95 160 125" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M80 95 160 155" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M80 125 160 35" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M80 125 160 65" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M80 125 160 95" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M80 125 160 125" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M80 125 160 155" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<circle cx="160" cy="35" r="9" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="157.93" cy="32.48" r="2.07" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="160" cy="65" r="9" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="157.93" cy="62.48" r="2.07" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="160" cy="95" r="9" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="157.93" cy="92.48" r="2.07" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="160" cy="125" r="9" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="157.93" cy="122.48" r="2.07" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="160" cy="155" r="9" fill="#08766e" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="157.93" cy="152.48" r="2.07" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M160 35 240 50" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M160 35 240 80" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M160 35 240 110" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M160 35 240 140" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M160 65 240 50" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M160 65 240 80" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M160 65 240 110" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M160 65 240 140" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M160 95 240 50" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M160 95 240 80" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M160 95 240 110" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M160 95 240 140" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M160 125 240 50" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M160 125 240 80" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M160 125 240 110" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M160 125 240 140" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M160 155 240 50" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M160 155 240 80" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M160 155 240 110" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M160 155 240 140" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<circle cx="240" cy="50" r="9" fill="#704d99" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="237.93" cy="47.48" r="2.07" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="240" cy="80" r="9" fill="#704d99" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="237.93" cy="77.48" r="2.07" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="240" cy="110" r="9" fill="#704d99" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="237.93" cy="107.48" r="2.07" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="240" cy="140" r="9" fill="#704d99" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="237.93" cy="137.48" r="2.07" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<path d="M240 50 320 80" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M240 50 320 110" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M240 80 320 80" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M240 80 320 110" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M240 110 320 80" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M240 110 320 110" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M240 140 320 80" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<path d="M240 140 320 110" stroke="#b6c9db" stroke-width="1.4" fill="none"/>
+<circle cx="320" cy="80" r="9" fill="#b05227" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="317.93" cy="77.48" r="2.07" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<circle cx="320" cy="110" r="9" fill="#b05227" stroke="#ffffff" stroke-width="1.3"/>
+<circle cx="317.93" cy="107.48" r="2.07" fill="#ffffff66" stroke="none" stroke-width="2"/>
+<text x="200" y="186" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">電子配置 → 波動関数の振幅</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">局所問題の量子状態を近似</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<rect x="113.5" y="16" width="173" height="32" rx="16" fill="#25659a" stroke="none" stroke-width="1"/>
+<text x="200" y="38" font-size="17" font-weight="650" fill="#ffffff" text-anchor="middle">状態から標本を抽出</text>
+<path d="M200 52 200 69.48" stroke="#648099" stroke-width="2.5" fill="none"/>
+<path d="M196.08 66.68 200 75 203.92 66.68Z" stroke="#648099" stroke-width="1.3" fill="#648099"/>
+<rect x="139" y="79" width="122" height="32" rx="16" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="200" y="101" font-size="17" font-weight="650" fill="#ffffff" text-anchor="middle">観測量を平均</text>
+<path d="M200 115 200 132.48" stroke="#648099" stroke-width="2.5" fill="none"/>
+<path d="M196.08 129.68 200 138 203.92 129.68Z" stroke="#648099" stroke-width="1.3" fill="#648099"/>
+<rect x="113.5" y="142" width="173" height="32" rx="16" fill="#704d99" stroke="none" stroke-width="1"/>
+<text x="200" y="164" font-size="17" font-weight="650" fill="#ffffff" text-anchor="middle">埋め込み条件を更新</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">観測量を計算して環境を更新</text>
+</g>
+</svg>

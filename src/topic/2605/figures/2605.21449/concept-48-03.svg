@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">探針の下で圧電応答を測る</title><desc id="desc">圧電応答力顕微鏡では、電圧に同期して振動する表面を探針で追う。応答の振幅と位相から局所的な電気機械応答を調べる。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">探針の下で圧電応答を測る</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<rect x="49" y="124" width="302" height="42" rx="6" fill="#d4f1e8" stroke="none" stroke-width="1"/>
+<path d="M175 44 225 44 200 124Z" stroke="#203957" stroke-width="2" fill="#e5ecf2"/>
+<path d="M200 42 348 42" stroke="#648099" stroke-width="8" fill="none"/>
+<path d="M40 66 41.12 68.01 42.24 69.98 43.36 71.89 44.48 73.71 45.6 75.4 46.72 76.95 47.84 78.33 48.96 79.51 50.08 80.48 51.2 81.22 52.32 81.72 53.44 81.97 54.56 81.97 55.68 81.72 56.8 81.22 57.92 80.48 59.04 79.51 60.16 78.33 61.28 76.95 62.4 75.4 63.52 73.71 64.64 71.89 65.76 69.98 66.88 68.01 68 66 69.12 63.99 70.24 62.02 71.36 60.11 72.48 58.29 73.6 56.6 74.72 55.05 75.84 53.67 76.96 52.49 78.08 51.52 79.2 50.78 80.32 50.28 81.44 50.03 82.56 50.03 83.68 50.28 84.8 50.78 85.92 51.52 87.04 52.49 88.16 53.67 89.28 55.05 90.4 56.6 91.52 58.29 92.64 60.11 93.76 62.02 94.88 63.99 96 66 97.12 68.01 98.24 69.98 99.36 71.89 100.48 73.71 101.6 75.4 102.72 76.95 103.84 78.33 104.96 79.51 106.08 80.48 107.2 81.22 108.32 81.72 109.44 81.97 110.56 81.97 111.68 81.72 112.8 81.22 113.92 80.48 115.04 79.51 116.16 78.33 117.28 76.95 118.4 75.4 119.52 73.71 120.64 71.89 121.76 69.98 122.88 68.01 124 66 125.12 63.99 126.24 62.02 127.36 60.11 128.48 58.29 129.6 56.6 130.72 55.05 131.84 53.67 132.96 52.49 134.08 51.52 135.2 50.78 136.32 50.28 137.44 50.03 138.56 50.03 139.68 50.28 140.8 50.78 141.92 51.52 143.04 52.49 144.16 53.67 145.28 55.05 146.4 56.6 147.52 58.29 148.64 60.11 149.76 62.02 150.88 63.99 152 66" stroke="#25659a" stroke-width="3" fill="none"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">探針から交流電圧を印加</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<rect x="49" y="124" width="302" height="42" rx="6" fill="#d4f1e8" stroke="none" stroke-width="1"/>
+<path d="M175 44 225 44 200 124Z" stroke="#203957" stroke-width="2" fill="#e5ecf2"/>
+<path d="M200 42 348 42" stroke="#648099" stroke-width="8" fill="none"/>
+<path d="M150 124 150 73.2" stroke="#08766e" stroke-width="4" fill="none"/>
+<path d="M155.11 76.86 150 66 144.89 76.86Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<path d="M117 66 117 116.8" stroke="#08766e" stroke-width="4" fill="none"/>
+<path d="M111.89 113.14 117 124 122.11 113.14Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">表面の変位を読み取る</text>
+</g>
+</svg>

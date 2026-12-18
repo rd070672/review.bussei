@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">光誘起相から初期状態に戻れるか</title><desc id="desc">計算上の可逆性を判定するには、相を作る経路と元に戻す経路の両方が必要になる。実際の記憶素子の耐久性は別途検証が要る。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">光誘起相から初期状態に戻れるか</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<circle cx="70" cy="55" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M70 31 70 71.8" stroke="#25659a" stroke-width="4" fill="none"/>
+<path d="M64.89 68.14 70 79 75.11 68.14Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<circle cx="122" cy="55" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M122 79 122 38.2" stroke="#25659a" stroke-width="4" fill="none"/>
+<path d="M127.11 41.86 122 31 116.89 41.86Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<circle cx="174" cy="55" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M174 31 174 71.8" stroke="#25659a" stroke-width="4" fill="none"/>
+<path d="M168.89 68.14 174 79 179.11 68.14Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<circle cx="226" cy="55" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M226 79 226 38.2" stroke="#25659a" stroke-width="4" fill="none"/>
+<path d="M231.11 41.86 226 31 220.89 41.86Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<circle cx="278" cy="55" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M278 31 278 71.8" stroke="#25659a" stroke-width="4" fill="none"/>
+<path d="M272.89 68.14 278 79 283.11 68.14Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<circle cx="330" cy="55" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M330 79 330 38.2" stroke="#25659a" stroke-width="4" fill="none"/>
+<path d="M335.11 41.86 330 31 324.89 41.86Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<circle cx="70" cy="135" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M70 159 70 118.2" stroke="#25659a" stroke-width="4" fill="none"/>
+<path d="M75.11 121.86 70 111 64.89 121.86Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<circle cx="122" cy="135" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M122 111 122 151.8" stroke="#25659a" stroke-width="4" fill="none"/>
+<path d="M116.89 148.14 122 159 127.11 148.14Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<circle cx="174" cy="135" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M174 159 174 118.2" stroke="#25659a" stroke-width="4" fill="none"/>
+<path d="M179.11 121.86 174 111 168.89 121.86Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<circle cx="226" cy="135" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M226 111 226 151.8" stroke="#25659a" stroke-width="4" fill="none"/>
+<path d="M220.89 148.14 226 159 231.11 148.14Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<circle cx="278" cy="135" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M278 159 278 118.2" stroke="#25659a" stroke-width="4" fill="none"/>
+<path d="M283.11 121.86 278 111 272.89 121.86Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<circle cx="330" cy="135" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M330 111 330 151.8" stroke="#25659a" stroke-width="4" fill="none"/>
+<path d="M324.89 148.14 330 159 335.11 148.14Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">異なる分極配列を準備</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<circle cx="70" cy="55" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M70 79 70 38.2" stroke="#08766e" stroke-width="4" fill="none"/>
+<path d="M75.11 41.86 70 31 64.89 41.86Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<circle cx="122" cy="55" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M122 79 122 38.2" stroke="#08766e" stroke-width="4" fill="none"/>
+<path d="M127.11 41.86 122 31 116.89 41.86Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<circle cx="174" cy="55" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M174 79 174 38.2" stroke="#08766e" stroke-width="4" fill="none"/>
+<path d="M179.11 41.86 174 31 168.89 41.86Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<circle cx="226" cy="55" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M226 79 226 38.2" stroke="#08766e" stroke-width="4" fill="none"/>
+<path d="M231.11 41.86 226 31 220.89 41.86Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<circle cx="278" cy="55" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M278 79 278 38.2" stroke="#08766e" stroke-width="4" fill="none"/>
+<path d="M283.11 41.86 278 31 272.89 41.86Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<circle cx="330" cy="55" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M330 79 330 38.2" stroke="#08766e" stroke-width="4" fill="none"/>
+<path d="M335.11 41.86 330 31 324.89 41.86Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<circle cx="70" cy="135" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M70 159 70 118.2" stroke="#08766e" stroke-width="4" fill="none"/>
+<path d="M75.11 121.86 70 111 64.89 121.86Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<circle cx="122" cy="135" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M122 159 122 118.2" stroke="#08766e" stroke-width="4" fill="none"/>
+<path d="M127.11 121.86 122 111 116.89 121.86Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<circle cx="174" cy="135" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M174 159 174 118.2" stroke="#08766e" stroke-width="4" fill="none"/>
+<path d="M179.11 121.86 174 111 168.89 121.86Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<circle cx="226" cy="135" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M226 159 226 118.2" stroke="#08766e" stroke-width="4" fill="none"/>
+<path d="M231.11 121.86 226 111 220.89 121.86Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<circle cx="278" cy="135" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M278 159 278 118.2" stroke="#08766e" stroke-width="4" fill="none"/>
+<path d="M283.11 121.86 278 111 272.89 121.86Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<circle cx="330" cy="135" r="5" fill="#648099" stroke="#ffffff" stroke-width="1.3"/>
+<path d="M330 159 330 118.2" stroke="#08766e" stroke-width="4" fill="none"/>
+<path d="M335.11 121.86 330 111 324.89 121.86Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">初期の強誘電相へ回復</text>
+</g>
+</svg>

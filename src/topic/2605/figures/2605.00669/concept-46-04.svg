@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">分数エントロピーの基準を比べる</title><desc id="desc">独立な二状態が等確率ならエントロピーは kB ln 2 になる。近藤回路で推定した残留値はこれより小さく、量子次元から計算した値と比較できる。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">分数エントロピーの基準を比べる</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<path d="M84 152 318 152" stroke="#648099" stroke-width="3" fill="none"/>
+<rect x="167" y="26" width="66" height="126" rx="6" fill="#25659a" stroke="none" stroke-width="1"/>
+<text x="200" y="179" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">ln 2</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">通常の二状態系</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<path d="M84 152 318 152" stroke="#648099" stroke-width="3" fill="none"/>
+<rect x="110" y="89" width="66" height="63" rx="6" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="143" y="179" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">ln √2</text>
+<rect x="225" y="64.5" width="66" height="87.5" rx="6" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="258" y="179" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">ln φ</text>
+<text x="200" y="32" font-size="18" font-weight="550" fill="#203957" text-anchor="middle">φ は黄金比</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">近藤臨界点での理論値</text>
+</g>
+</svg>

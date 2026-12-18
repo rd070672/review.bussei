@@ -1,0 +1,205 @@
+name: Deploy VitePress site to Pages
+
+on:
+  push:
+    branches: [main]
+  # Recount likes at 05:23 JST or on manual dispatch.
+  schedule:
+    - cron: '23 20 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out site and commit dates
+        uses: actions/checkout@v6
+        with:
+          # VitePress needs the original commit dates for lastUpdated.
+          # Sparse checkout uses a blobless fetch, retaining commit history.
+          fetch-depth: 0
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/src/topic/260[3-6]/figures/**
+            !/src/focus/**/*.pdf
+            /src/**/figures/**/*.md
+            !/src/review/
+            !/src/summary/
+            !/src/survey/
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - name: Fetch referenced figures from older articles
+        run: node .github/restore-figures.mjs
+      - uses: actions/configure-pages@v6
+      - run: npm ci --no-audit --no-fund
+      - run: node --test tests/*.test.mjs
+      - name: Restore rendered MathJax formulas
+        uses: actions/cache@v5
+        with:
+          path: .cache/mathjax.json
+          key: mathjax-${{ runner.os }}-${{ hashFiles('package-lock.json', '.vitepress/math-cache.mjs') }}-${{ hashFiles('src/**/*.md') }}
+          restore-keys: |
+            mathjax-${{ runner.os }}-${{ hashFiles('package-lock.json', '.vitepress/math-cache.mjs') }}-
+      - name: Load recent ranking on push, recount on schedule or manual dispatch
+        timeout-minutes: 8
+        continue-on-error: true
+        run: node .vitepress/update-ranking.mjs ${{ github.event_name == 'push' && '--reuse' || '' }}
+      - name: Refresh arXiv submission dates for article headers
+        timeout-minutes: 2
+        continue-on-error: true
+        run: python3 .github/update-arxiv-dates.py
+      - name: Build with VitePress
+        env:
+          MATH_CACHE: disk
+        run: npm run docs:build
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: .vitepress/dist
+
+  deploy:
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    needs: build
+    runs-on: ubuntu-latest
+    name: Deploy
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
+
+  # Slack notification job
+  notify:
+    needs: deploy
+    if: >-
+      needs.deploy.result == 'success' &&
+      github.event_name == 'push' &&
+      startsWith(github.event.head_commit.message, 'Auto-publish arXiv topic ')
+    runs-on: ubuntu-latest
+    name: Notify Slack
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 5
+          sparse-checkout-cone-mode: false
+          sparse-checkout: /src/topic/**/*.md
+          persist-credentials: false
+
+      - name: Detect newly added topic markdown files
+        id: detect
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          # Only include the automatic commit, even if the push also contains manual edits.
+          FILES=$(git diff-tree --no-renames --no-commit-id --name-only --diff-filter=A -r "$GITHUB_SHA" -- ':(glob)src/topic/**/*.md')
+
+          if [ -z "$FILES" ]; then
+            echo "has_new=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          {
+            echo "has_new=true"
+            echo "files<<EOF"
+            echo "$FILES"
+            echo "EOF"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Build Slack payload
+        if: steps.detect.outputs.has_new == 'true'
+        env:
+          BASE_URL: ${{ needs.deploy.outputs.page_url }}
+          NEW_FILES: ${{ steps.detect.outputs.files }}
+        run: |
+          python - <<'PY' > payload.json
+          import json
+          import os
+          import re
+          from pathlib import Path
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+
+          base = os.environ["BASE_URL"].rstrip("/")
+          files = [f.strip() for f in os.environ["NEW_FILES"].splitlines() if f.strip()]
+          notify_time = datetime.now(ZoneInfo("Asia/Tokyo")).strftime("%Y-%m-%d")
+
+          def extract_title(text: str, path: str) -> str:
+              # 1) front matter の title を優先
+              if text.startswith("---\n"):
+                  parts = text.split("\n---\n", 1)
+                  if len(parts) == 2:
+                      frontmatter = parts[0][4:]
+                      m = re.search(r'^title\s*:\s*["\']?(.*?)["\']?\s*$', frontmatter, re.MULTILINE)
+                      if m and m.group(1).strip():
+                          return m.group(1).strip()
+
+              # 2) 最初の H1 を使う
+              m = re.search(r'^\#\s+(.+?)\s*$', text, re.MULTILINE)
+              if m and m.group(1).strip():
+                  return m.group(1).strip()
+
+              # 3) 最後の保険としてファイル名
+              return Path(path).stem
+
+          article_blocks = []
+
+          for i, path_str in enumerate(files, start=1):
+              path = Path(path_str)
+              text = path.read_text(encoding="utf-8")
+
+              slug = path_str[len("src/topic/"):]
+              if slug.endswith(".md"):
+                  slug = slug[:-3]
+
+              title = extract_title(text, path_str)
+              url = f"{base}/topic/{slug}"
+
+              block = (
+                  f"論文-{i}\n"
+                  f"タイトル：{title}\n"
+                  f"リンク：{url}"
+              )
+              article_blocks.append(block)
+
+          payload_text = (
+              "新しいレビュー記事を公開しました。\n"
+              f"日時：{notify_time}\n\n"
+              + "\n\n".join(article_blocks)
+          )
+
+          payload = {"text": payload_text}
+          print(json.dumps(payload, ensure_ascii=False))
+          PY
+
+      - name: Post to Slack
+        if: steps.detect.outputs.has_new == 'true'
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: |
+          if [ -z "$SLACK_WEBHOOK_URL" ]; then
+            echo "::warning::SLACK_WEBHOOK_URL is not configured"
+            exit 0
+          fi
+          curl --fail-with-body -sS -X POST \
+            -H 'Content-type: application/json' \
+            --data @payload.json \
+            "$SLACK_WEBHOOK_URL"

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">熱力学の条件をどこで使うか</title><desc id="desc">損失に罰則を足す方法では違反の可能性が残る。予測後の処理では、指定した制約を満たすように相の組み合わせを選び直す。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">熱力学の条件をどこで使うか</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<rect x="46.5" y="29" width="105" height="32" rx="16" fill="#25659a" stroke="none" stroke-width="1"/>
+<text x="99" y="51" font-size="17" font-weight="650" fill="#ffffff" text-anchor="middle">予測の誤差</text>
+<path d="M161 45 217.86 90.86" stroke="#648099" stroke-width="3" fill="none"/>
+<path d="M212.31 92.4 223 95 218.19 85.11Z" stroke="#648099" stroke-width="1.3" fill="#648099"/>
+<rect x="55" y="129" width="88" height="32" rx="16" fill="#704d99" stroke="none" stroke-width="1"/>
+<text x="99" y="151" font-size="17" font-weight="650" fill="#ffffff" text-anchor="middle">制約違反</text>
+<path d="M161 145 217.86 99.14" stroke="#648099" stroke-width="3" fill="none"/>
+<path d="M218.19 104.89 223 95 212.31 97.6Z" stroke="#648099" stroke-width="1.3" fill="#648099"/>
+<rect x="258" y="79" width="54" height="32" rx="16" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="285" y="101" font-size="17" font-weight="650" fill="#ffffff" text-anchor="middle">損失</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">学習時に違反を減らす</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<rect x="164.5" y="16" width="71" height="32" rx="16" fill="#25659a" stroke="none" stroke-width="1"/>
+<text x="200" y="38" font-size="17" font-weight="650" fill="#ffffff" text-anchor="middle">予測値</text>
+<path d="M200 52 200 69.48" stroke="#648099" stroke-width="2.5" fill="none"/>
+<path d="M196.08 66.68 200 75 203.92 66.68Z" stroke="#648099" stroke-width="1.3" fill="#648099"/>
+<rect x="130.5" y="79" width="139" height="32" rx="16" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="200" y="101" font-size="17" font-weight="650" fill="#ffffff" text-anchor="middle">制約による選別</text>
+<path d="M200 115 200 132.48" stroke="#648099" stroke-width="2.5" fill="none"/>
+<path d="M196.08 129.68 200 138 203.92 129.68Z" stroke="#648099" stroke-width="1.3" fill="#648099"/>
+<rect x="122" y="142" width="156" height="32" rx="16" fill="#704d99" stroke="none" stroke-width="1"/>
+<text x="200" y="164" font-size="17" font-weight="650" fill="#ffffff" text-anchor="middle">許容される相集合</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">予測後に許される集合へ写す</text>
+</g>
+</svg>

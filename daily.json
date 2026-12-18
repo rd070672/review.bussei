@@ -1,0 +1,9 @@
+{
+  "daily_source": "https://arxiv.org/list/cond-mat/recent?skip=0&show=50",
+  "generator": "codex",
+  "visual_review": true,
+  "prepare_jst": "10:30",
+  "push_jst": "10:54",
+  "stop_jst": "24:00",
+  "auto_limit": 1
+}

@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">周囲の画素から信号を推定する</title><desc id="desc">Noise2Void では注目画素自身のノイズを学ばないよう入力を工夫する。ここでは粒子の縁を横切る領域を例にした。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">周囲の画素から信号を推定する</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<rect x="48" y="11" width="32" height="32" rx="2" fill="#ffffff" stroke="none" stroke-width="1"/>
+<rect x="82" y="11" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="116" y="11" width="32" height="32" rx="2" fill="#203957" stroke="none" stroke-width="1"/>
+<rect x="150" y="11" width="32" height="32" rx="2" fill="#203957" stroke="none" stroke-width="1"/>
+<rect x="184" y="11" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="218" y="11" width="32" height="32" rx="2" fill="#648099" stroke="none" stroke-width="1"/>
+<rect x="252" y="11" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="286" y="11" width="32" height="32" rx="2" fill="#648099" stroke="none" stroke-width="1"/>
+<rect x="320" y="11" width="32" height="32" rx="2" fill="#203957" stroke="none" stroke-width="1"/>
+<rect x="48" y="45" width="32" height="32" rx="2" fill="#daeafa" stroke="none" stroke-width="1"/>
+<rect x="82" y="45" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="116" y="45" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="150" y="45" width="32" height="32" rx="2" fill="#648099" stroke="none" stroke-width="1"/>
+<rect x="184" y="45" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="218" y="45" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="252" y="45" width="32" height="32" rx="2" fill="#648099" stroke="none" stroke-width="1"/>
+<rect x="286" y="45" width="32" height="32" rx="2" fill="#203957" stroke="none" stroke-width="1"/>
+<rect x="320" y="45" width="32" height="32" rx="2" fill="#648099" stroke="none" stroke-width="1"/>
+<rect x="48" y="79" width="32" height="32" rx="2" fill="#ffffff" stroke="none" stroke-width="1"/>
+<rect x="82" y="79" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="116" y="79" width="32" height="32" rx="2" fill="#ffffff" stroke="none" stroke-width="1"/>
+<rect x="150" y="79" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="184" y="79" width="32" height="32" rx="2" fill="#648099" stroke="none" stroke-width="1"/>
+<rect x="218" y="79" width="32" height="32" rx="2" fill="#648099" stroke="none" stroke-width="1"/>
+<rect x="252" y="79" width="32" height="32" rx="2" fill="#203957" stroke="none" stroke-width="1"/>
+<rect x="286" y="79" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="320" y="79" width="32" height="32" rx="2" fill="#203957" stroke="none" stroke-width="1"/>
+<rect x="48" y="113" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="82" y="113" width="32" height="32" rx="2" fill="#daeafa" stroke="none" stroke-width="1"/>
+<rect x="116" y="113" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="150" y="113" width="32" height="32" rx="2" fill="#ffffff" stroke="none" stroke-width="1"/>
+<rect x="184" y="113" width="32" height="32" rx="2" fill="#ffffff" stroke="none" stroke-width="1"/>
+<rect x="218" y="113" width="32" height="32" rx="2" fill="#203957" stroke="none" stroke-width="1"/>
+<rect x="252" y="113" width="32" height="32" rx="2" fill="#648099" stroke="none" stroke-width="1"/>
+<rect x="286" y="113" width="32" height="32" rx="2" fill="#203957" stroke="none" stroke-width="1"/>
+<rect x="320" y="113" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="48" y="147" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="82" y="147" width="32" height="32" rx="2" fill="#ffffff" stroke="none" stroke-width="1"/>
+<rect x="116" y="147" width="32" height="32" rx="2" fill="#daeafa" stroke="none" stroke-width="1"/>
+<rect x="150" y="147" width="32" height="32" rx="2" fill="#ffffff" stroke="none" stroke-width="1"/>
+<rect x="184" y="147" width="32" height="32" rx="2" fill="#daeafa" stroke="none" stroke-width="1"/>
+<rect x="218" y="147" width="32" height="32" rx="2" fill="#ffffff" stroke="none" stroke-width="1"/>
+<rect x="252" y="147" width="32" height="32" rx="2" fill="#648099" stroke="none" stroke-width="1"/>
+<rect x="286" y="147" width="32" height="32" rx="2" fill="#648099" stroke="none" stroke-width="1"/>
+<rect x="320" y="147" width="32" height="32" rx="2" fill="#648099" stroke="none" stroke-width="1"/>
+<rect x="183" y="78" width="34" height="34" rx="2" fill="#fce6cf" stroke="#b05227" stroke-width="3"/>
+<text x="200" y="101" font-size="21" font-weight="550" fill="#b05227" text-anchor="middle">?</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">中央の値を伏せて学習</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<rect x="48" y="11" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="82" y="11" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="116" y="11" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="150" y="11" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="184" y="11" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="218" y="11" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="252" y="11" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="286" y="11" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="320" y="11" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="48" y="45" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="82" y="45" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="116" y="45" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="150" y="45" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="184" y="45" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="218" y="45" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="252" y="45" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="286" y="45" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="320" y="45" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="48" y="79" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="82" y="79" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="116" y="79" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="150" y="79" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="184" y="79" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="218" y="79" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="252" y="79" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="286" y="79" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="320" y="79" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="48" y="113" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="82" y="113" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="116" y="113" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="150" y="113" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="184" y="113" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="218" y="113" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="252" y="113" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="286" y="113" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="320" y="113" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="48" y="147" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="82" y="147" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="116" y="147" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="150" y="147" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="184" y="147" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="218" y="147" width="32" height="32" rx="2" fill="#e5ecf2" stroke="none" stroke-width="1"/>
+<rect x="252" y="147" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="286" y="147" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="320" y="147" width="32" height="32" rx="2" fill="#25659a" stroke="none" stroke-width="1"/>
+<rect x="183" y="78" width="34" height="34" rx="2" fill="none" stroke="#b05227" stroke-width="3"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">周囲の情報で欠損を埋める</text>
+</g>
+</svg>

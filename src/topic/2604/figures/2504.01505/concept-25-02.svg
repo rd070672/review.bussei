@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">形状記憶と亀裂の修復を区別する</title><desc id="desc">370 °C に加熱する試験では微小柱の形状回復を調べた。亀裂面の再結合や破壊強度の回復には別の評価が必要になる。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">形状記憶と亀裂の修復を区別する</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<rect x="70" y="155" width="260" height="20" rx="6" fill="#648099" stroke="none" stroke-width="1"/>
+<rect x="144" y="79" width="112" height="76" rx="6" fill="#daeafa" stroke="#25659a" stroke-width="2"/>
+<path d="M104 42 296 42" stroke="#648099" stroke-width="2" fill="none" stroke-dasharray="6 7"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">圧縮後に残った変形</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<rect x="70" y="155" width="260" height="20" rx="6" fill="#648099" stroke="none" stroke-width="1"/>
+<rect x="144" y="42" width="112" height="113" rx="6" fill="#d4f1e8" stroke="#08766e" stroke-width="2"/>
+<path d="M98 150 98 129.48" stroke="#b05227" stroke-width="3" fill="none"/>
+<path d="M102.6 132.77 98 123 93.4 132.77Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M98 111 98 90.48" stroke="#b05227" stroke-width="3" fill="none"/>
+<path d="M102.6 93.77 98 84 93.4 93.77Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M98 72 98 51.48" stroke="#b05227" stroke-width="3" fill="none"/>
+<path d="M102.6 54.77 98 45 93.4 54.77Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M300 150 300 129.48" stroke="#b05227" stroke-width="3" fill="none"/>
+<path d="M304.6 132.77 300 123 295.4 132.77Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M300 111 300 90.48" stroke="#b05227" stroke-width="3" fill="none"/>
+<path d="M304.6 93.77 300 84 295.4 93.77Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M300 72 300 51.48" stroke="#b05227" stroke-width="3" fill="none"/>
+<path d="M304.6 54.77 300 45 295.4 54.77Z" stroke="#b05227" stroke-width="1.3" fill="#b05227"/>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">加熱による形状回復</text>
+</g>
+</svg>

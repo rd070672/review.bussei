@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 368" width="880" height="368" role="img" aria-labelledby="title desc" font-family="Yu Gothic UI,Meiryo,Noto Sans JP,sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">熱流の向きのずれを比で表す</title><desc id="desc">縦の熱伝導率を基準にすると、横成分の大きさは2% を超えた。矢印の角度は読みやすいよう強調した。</desc>
+<rect x="1" y="1" width="878" height="366" rx="16" fill="#f0f4f8" stroke="#cedbe7" stroke-width="1"/>
+<rect x="22" y="21" width="6" height="27" rx="3" fill="#08766e" stroke="none" stroke-width="1"/>
+<text x="391" y="44" font-size="26" font-weight="700" fill="#203957" text-anchor="middle">熱流の向きのずれを比で表す</text>
+<text x="797" y="41" font-size="17" font-weight="650" fill="#648099" text-anchor="middle">模式図</text>
+<rect x="16" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(24 82)">
+<path d="M45 138 334.8 138" stroke="#25659a" stroke-width="4" fill="none"/>
+<path d="M331.14 143.11 342 138 331.14 132.89Z" stroke="#25659a" stroke-width="1.3" fill="#25659a"/>
+<path d="M342 138 342 52.2" stroke="#08766e" stroke-width="4" fill="none"/>
+<path d="M347.11 55.86 342 45 336.89 55.86Z" stroke="#08766e" stroke-width="1.3" fill="#08766e"/>
+<path d="M45 138 330.15 46.21" stroke="#203957" stroke-width="4" fill="none"/>
+<path d="M328.23 52.19 337 44 325.1 42.46Z" stroke="#203957" stroke-width="1.3" fill="#203957"/>
+<text x="210" y="168" font-size="18" font-weight="550" fill="#25659a" text-anchor="middle">縦成分</text>
+<text x="288" y="110" font-size="18" font-weight="550" fill="#08766e" text-anchor="middle">横成分</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#25659a" text-anchor="middle">縦成分と横成分を分ける</text>
+</g>
+<rect x="447" y="69" width="417" height="281" rx="12" fill="#ffffff" stroke="#d3e0ea" stroke-width="1"/>
+<g transform="translate(455 82)">
+<text x="200" y="63" font-size="31" font-weight="550" fill="#08766e" text-anchor="middle">|κₓᵧ / κₓₓ|</text>
+<text x="200" y="133" font-size="43" font-weight="700" fill="#203957" text-anchor="middle">2% 超</text>
+<path d="M20 205 380 205" stroke="#e5ecf2" stroke-width="2" fill="none"/>
+<text x="200" y="242" font-size="21" font-weight="700" fill="#08766e" text-anchor="middle">熱ホール比の大きさ</text>
+</g>
+</svg>
