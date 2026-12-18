@@ -4,7 +4,7 @@ import { computed } from 'vue'
 import links from './connections.json'
 const props = defineProps({ area: String })
 const { site, page, frontmatter } = useData()
-const sites = ['Bussei','Review','Notes','Tools']
+const sites = ['Bussei','Review','Notes','Tools','AI']
 const current = computed(() => site.value.title.split(' |')[0])
 const address = name => 'https://' + (name === 'Bussei' ? '' : name.toLowerCase()+'.') + 'bussei.jp/'
 const slug = computed(() => frontmatter.value.articleLink || '/' + page.value.relativePath.replace(/^tool-/, 'tools/').replace(/\.md$/, ''))
