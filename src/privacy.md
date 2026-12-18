@@ -36,7 +36,9 @@ Amazonのアソシエイトとして、Bussei Reviewは適格販売により収�
 
 当サイトの配信には GitHub Pages を利用しています。GitHub はセキュリティのために閲覧者の IP アドレスを記録します。詳しくは [GitHub のプライバシーに関する声明](https://docs.github.com/ja/site-policy/privacy-policies/github-general-privacy-statement)をご覧ください。
 
-アクセス状況を把握し、記事やサイトの構成を改善するため、Google タグ マネージャーで計測用のタグを管理しています。タグの設定に応じて、閲覧したページ、参照元、端末やブラウザーに関する情報などが送信され、Cookie が使われることがあります。詳しくは [Google のプライバシーポリシー](https://policies.google.com/privacy?hl=ja)をご覧ください。
+Bussei.jp、Review、Notes、Tools、AI では、記事や機能の改善とサイト間の移動の把握に Google アナリティクスを共同で利用しています。Google タグ マネージャーを通じて、閲覧したページの URL、参照元、端末・ブラウザの情報、スクロールやリンクのクリックなどの操作に関する情報が Google に送信されます。集計には Cookie が使われることがあります。
+
+詳しくは [Google による情報の利用方法](https://policies.google.com/technologies/partner-sites?hl=ja)をご覧ください。対応ブラウザでは [Google アナリティクス オプトアウト アドオン](https://tools.google.com/dlpage/gaoptout?hl=ja)を利用できます。
 
 数式の表示に必要なファイルの一部は [jsDelivr](https://www.jsdelivr.com/terms/privacy-policy) から読み込みます。その際、配信先に IP アドレスやブラウザーに関する情報が伝わります。
 

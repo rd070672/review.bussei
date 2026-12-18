@@ -1,3 +1,4 @@
+import { analyticsScript } from './theme/analytics.mjs'
 import { execFileSync } from 'node:child_process'
 // 移行コミットの日付で旧記事の更新日が上書きされるのを防ぐ。
 const first = new Set(execFileSync('git', ['log','--format=%ct','--grep=^Migrate Bussei ','-1'], {encoding:'utf8'}).trim().split('\n').map(s => Number(s)*1000))
@@ -67,18 +68,12 @@ export default defineConfig({
   buildEnd: math.buildEnd,
 
   head: [
+    ['script', {}, analyticsScript(siteOrigin)],
     ['script', {
       async: '',
       src: 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7426633673243107',
       crossorigin: 'anonymous'
     }],
-    
-    ['script', {}, `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-      })(window,document,'script','dataLayer','GTM-M9BP5Z66');`
-    ],
 
     ["link", { rel: "icon", type: "image/svg+xml", href: "/bussei.svg" }],
     ['link', { 
