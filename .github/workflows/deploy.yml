@@ -63,6 +63,8 @@ jobs:
         env:
           MATH_CACHE: disk
         run: npm run docs:build
+      - name: Record the deployed commit
+        run: printf '%s\n' "$GITHUB_SHA" > .vitepress/dist/revision.txt
       - uses: actions/upload-pages-artifact@v5
         with:
           path: .vitepress/dist
