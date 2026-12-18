@@ -1,5 +1,19 @@
 <script setup lang="ts">
 import { VPHomeHero } from 'vitepress/theme'
+import { ref } from 'vue'
+
+const articles = ref<HTMLElement>()
+const changed = ref(false)
+function checkSections() {
+  changed.value = !!articles.value?.querySelector('details#recent:not([open]), details[open]:not(#recent)')
+}
+function restore() {
+  const root = articles.value
+  if (!root) return
+  root.querySelectorAll('details').forEach(item => { item.open = item.id === 'recent' })
+  root.querySelector<HTMLElement>('#recent > summary')?.focus({ preventScroll: true })
+  checkSections()
+}
 </script>
 
 <template>
@@ -7,13 +21,28 @@ import { VPHomeHero } from 'vitepress/theme'
     <div class="home-hero-background">
       <VPHomeHero />
     </div>
-    <div class="home-articles vp-doc">
+    <div class="home-articles vp-doc" ref="articles" @toggle.capture="checkSections">
+      <div class="article-options">
+        <span>見出しを押すと、最新記事や月別の記事を開閉できます。</span>
+        <button v-show="changed" type="button" @click="restore">初期表示に戻す</button>
+      </div>
       <Content />
     </div>
   </main>
 </template>
 
 <style scoped>
+.article-options {
+  display:flex; align-items:center; flex-wrap:wrap; justify-content:space-between;
+  gap:4px 12px; min-height:42px; margin-top:8px; font-size:14px; color:var(--vp-c-text-2)
+}
+.article-options button {
+  color:var(--vp-c-brand-1); background:var(--vp-c-brand-soft); min-height:40px;
+  border-radius:8px; padding:6px 12px; font-weight:600
+}
+.article-options button:hover {text-decoration:underline;text-underline-offset:4px}
+.article-options button:focus-visible {outline:2px solid currentColor}
+
 .home-hero-background {
   /* ボタン下の余白だけを調整。1で元の広さに戻る。 */
   --space-scale: 0.7;
