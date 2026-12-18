@@ -2,14 +2,14 @@
 layout: home
 title: "Review | Bussei.jp"
 titleTemplate: false
-description: 物性物理・材料科学の最前線を、arXivの最新論文から読み解く。
+description: arXiv の新着論文から、物性物理と材料科学の研究を取り上げ、手法と主な結果を日本語で紹介します。
 
 hero:
   text: "Review | Bussei.jp"
-  tagline: "物性物理・材料科学の最前線を、\narXivの最新論文から読み解く。"
+  tagline: "物性物理と材料科学の論文紹介\narXiv の新着論文から"
   actions:
     - theme: brand
-      text: About
+      text: このサイトについて
       link: /about
     - theme: brand
       text: 最新記事

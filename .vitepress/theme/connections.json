@@ -7,7 +7,7 @@
     ],
     [
       "Tools",
-      "磁壁幅・交換長計算",
+      "磁壁幅と交換長の計算",
       "https://tools.bussei.jp/tools/domain-wall"
     ]
   ],
@@ -19,7 +19,7 @@
     ],
     [
       "Tools",
-      "磁壁幅・交換長計算",
+      "磁壁幅と交換長の計算",
       "https://tools.bussei.jp/tools/domain-wall"
     ]
   ],
@@ -31,7 +31,7 @@
     ],
     [
       "Tools",
-      "磁歪・磁気弾性定数変換",
+      "磁歪と磁気弾性定数の換算",
       "https://tools.bussei.jp/tools/magnetostriction"
     ]
   ],
@@ -43,7 +43,7 @@
     ],
     [
       "Tools",
-      "TEM像・電子回折",
+      "TEM像と電子回折図形",
       "https://tools.bussei.jp/tools/tem"
     ]
   ],
@@ -55,7 +55,7 @@
     ],
     [
       "Tools",
-      "結晶界面設計",
+      "結晶界面のモデリング",
       "https://tools.bussei.jp/tools/interface"
     ]
   ],
@@ -67,7 +67,7 @@
     ],
     [
       "Tools",
-      "TEM像・電子回折",
+      "TEM像と電子回折図形",
       "https://tools.bussei.jp/tools/tem"
     ]
   ],
@@ -79,7 +79,7 @@
     ],
     [
       "Tools",
-      "FMR・ダンピング定数解析",
+      "強磁性共鳴（FMR）の解析",
       "https://tools.bussei.jp/tools/fmr"
     ]
   ],
@@ -91,7 +91,7 @@
     ],
     [
       "Tools",
-      "薄膜応力・反り計算",
+      "薄膜応力と基板の反り",
       "https://tools.bussei.jp/tools/film-stress"
     ]
   ],
@@ -103,7 +103,7 @@
     ],
     [
       "Tools",
-      "結晶界面設計",
+      "結晶界面のモデリング",
       "https://tools.bussei.jp/tools/interface"
     ]
   ],
@@ -115,7 +115,7 @@
     ],
     [
       "Tools",
-      "結晶界面設計",
+      "結晶界面のモデリング",
       "https://tools.bussei.jp/tools/interface"
     ]
   ],
@@ -139,7 +139,7 @@
     ],
     [
       "Tools",
-      "薄膜応力・反り計算",
+      "薄膜応力と基板の反り",
       "https://tools.bussei.jp/tools/film-stress"
     ]
   ],
@@ -151,7 +151,7 @@
     ],
     [
       "Tools",
-      "粉末XRDシミュレーション",
+      "粉末X線回折（XRD）",
       "https://tools.bussei.jp/tools/xrd"
     ]
   ],
@@ -163,7 +163,7 @@
     ],
     [
       "Tools",
-      "磁化・磁場単位変換",
+      "磁化・磁場の単位換算",
       "https://tools.bussei.jp/tools/magnetic-units"
     ]
   ],
@@ -175,7 +175,7 @@
     ],
     [
       "Tools",
-      "磁化・磁場単位変換",
+      "磁化・磁場の単位換算",
       "https://tools.bussei.jp/tools/magnetic-units"
     ]
   ],
@@ -187,7 +187,7 @@
     ],
     [
       "Tools",
-      "磁化・磁場単位変換",
+      "磁化・磁場の単位換算",
       "https://tools.bussei.jp/tools/magnetic-units"
     ]
   ],
@@ -199,7 +199,7 @@
     ],
     [
       "Tools",
-      "結晶界面設計",
+      "結晶界面のモデリング",
       "https://tools.bussei.jp/tools/interface"
     ]
   ],
