@@ -40,10 +40,13 @@
 .vp-doc :is(table,pre), mjx-container[display="true"] { max-width:100%; overflow-x:auto }
 .vp-doc [class*="language-"] { border-radius:10px }
 .vp-doc mjx-container[display="true"] { padding:5px 0 }
+@media(max-width:639px){
+ .bussei-strip div { justify-content:flex-start; gap:clamp(7px,8vw - 18px,14px) }
+ .bussei-strip a:first-child { margin-right:0 }
+}
 @media(max-width:480px){
- .bussei-strip div { justify-content:space-between; gap:6px }
  .bussei-strip a { font-size:13px }
- .bussei-strip a:first-child { font-size:16px; margin-right:0 }
+ .bussei-strip a:first-child { font-size:16px }
  .bussei-strip img { width:21px }
 }
 
