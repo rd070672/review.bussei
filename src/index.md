@@ -21,6 +21,9 @@ hero:
 
 ## トピック記事
 
+### 2026年12月20日更新
+- [金属Ce₂Zn₁₇の隠れた反強磁性と蜂の巣格子に残る量子揺らぎの環](topic/2612/2026-12-20_hidden-order-honeycomb-lifshitz-magnet)
+
 ### 2026年12月19日更新
 - [鉄硫黄クラスターの電子状態計算を変えるスピン射影と軌道最適化](topic/2612/2026-12-19_spin-projected-orbital-optimized-configuration-interaction)
 - [析出物の界面はなぜ特定の向きを選ぶのか](topic/2612/2026-12-19_precipitate-interface-orientation-selection)

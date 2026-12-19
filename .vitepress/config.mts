@@ -133,6 +133,9 @@ export default defineConfig({
     sidebar: [
 
       { text: 'December, 2026', collapsed: false, items: [
+        { text: '2026-12-20', collapsed: false, items: [
+          { text: "金属Ce₂Zn₁₇の隠れた反強磁性と蜂の巣格子に残る量子揺らぎの環", link: '/topic/2612/2026-12-20_hidden-order-honeycomb-lifshitz-magnet' },
+        ]},
         { text: '2026-12-19', collapsed: false, items: [
           { text: "鉄硫黄クラスターの電子状態計算を変えるスピン射影と軌道最適化", link: '/topic/2612/2026-12-19_spin-projected-orbital-optimized-configuration-interaction' },
           { text: "析出物の界面はなぜ特定の向きを選ぶのか", link: '/topic/2612/2026-12-19_precipitate-interface-orientation-selection' },
