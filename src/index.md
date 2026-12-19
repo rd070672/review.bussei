@@ -12,10 +12,10 @@ hero:
       text: About
       link: /about
     - theme: brand
-      text: 最新記事
+      text: Latest
       link: /#recent
     - theme: brand
-      text: お気に入り
+      text: Favorite
       link: /favorites
 ---
 

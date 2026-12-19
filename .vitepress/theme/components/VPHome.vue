@@ -77,7 +77,7 @@ function restore() {
     /* Keep the ring below the title on portrait screens. */
     background:
       linear-gradient(180deg, #010415 34%, transparent 61%, transparent 83%, #101010),
-      #010415 url('../images/blue-ring.png') 69% bottom / auto 66% no-repeat;
+      #010415 url('../images/blue-ring.png') right bottom / auto 66% no-repeat;
   }
 }
 .home-hero-background :deep(.VPHomeHero) {

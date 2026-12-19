@@ -14,12 +14,12 @@ const related = computed(() => links[slug.value.replace(/\/index$/, '')] || [])
   <nav v-if="area==='top'" class="bussei-strip" aria-label="Bussei サイト一覧">
     <div>
       <a v-for="name in sites" :key="name" :href="address(name)" :aria-current="name===current?'site':undefined">
-        <img v-if="name==='Bussei'" width="24" height="24" src="/bussei.svg" alt="">{{ name }}
+        <img v-if="name==='Bussei'" width="24" height="24" src="/bussei.svg" alt="">{{ name==='Bussei'?'Bussei.jp':name }}
       </a>
     </div>
   </nav>
   <nav v-else-if="area==='trail'" class="bussei-trail" aria-label="パンくず">
-    <a href="https://bussei.jp/">Bussei</a>
+    <a href="https://bussei.jp/">Bussei.jp</a>
     <template v-if="current!=='Bussei'"> / <a href="/">{{ current }}</a></template>
     / {{ page.title }}
   </nav>

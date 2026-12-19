@@ -49,6 +49,11 @@
  .bussei-strip a:first-child { font-size:16px }
  .bussei-strip img { width:21px }
 }
+@media(max-width:360px){
+ .bussei-strip div {width:calc(100% - 22px);gap:8px}
+ .bussei-strip a {font-size:12px}
+ .bussei-strip a:first-child {font-size:15px}
+}
 
 @media(min-width:640px) { :root { --series-gutter:48px } }
 @media(min-width:960px) { :root { --series-gutter:64px } }
