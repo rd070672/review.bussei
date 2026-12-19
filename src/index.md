@@ -1,11 +1,11 @@
 ---
 layout: home
-title: "Review | Bussei.jp"
+title: "Bussei Review"
 titleTemplate: false
 description: arXiv の新着論文から、物性物理と材料科学の研究を取り上げ、手法と主な結果を日本語で紹介します。
 
 hero:
-  text: "Review | Bussei.jp"
+  text: "Bussei Review"
   tagline: "物性物理と材料科学の論文紹介\narXiv cond-mat の新着論文から"
   actions:
     - theme: brand
