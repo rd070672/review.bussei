@@ -472,7 +472,7 @@ export default defineConfig({
       ]},
     ],
 
-    socialLinks: [
+    busseiLinks: [
       { icon: 'x', link: 'https://x.com/antimeron' },
       { icon: 'github', link: 'https://github.com/rd070672/review.bussei' }
     ],

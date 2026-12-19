@@ -1,9 +1,10 @@
 <script setup>
 import { useData } from 'vitepress'
+import { VPSocialLink } from 'vitepress/theme'
 import { computed } from 'vue'
 import links from './connections.json'
 const props = defineProps({ area: String })
-const { site, page, frontmatter } = useData()
+const { site, page, frontmatter, theme, isDark } = useData()
 const sites = ['Bussei','Review','Notes','Tools','AI']
 const current = computed(() => site.value.title.split(' |')[0])
 const address = name => 'https://' + (name === 'Bussei' ? '' : name.toLowerCase()+'.') + 'bussei.jp/'
@@ -16,6 +17,15 @@ const related = computed(() => links[slug.value.replace(/\/index$/, '')] || [])
       <a v-for="name in sites" :key="name" :href="address(name)" :aria-current="name===current?'site':undefined">
         <img v-if="name==='Bussei'" width="24" height="24" src="/bussei.svg" alt="">{{ name==='Bussei'?'Bussei.jp':name }}
       </a>
+      <span class="bussei-controls">
+        <button type="button" role="switch" aria-label="ダークモード" :aria-checked="isDark"
+          :title="isDark ? 'ライトモードに切り替え' : 'ダークモードに切り替え'"
+          @click="isDark = !isDark">
+          <span class="bussei-slider"><span><i class="vpi-sun" /><i class="vpi-moon" /></span></span>
+        </button>
+        <VPSocialLink v-for="item in theme.busseiLinks" :key="item.icon" v-bind="item"
+          :aria-label="item.icon === 'x' ? 'X（@antimeron）' : 'GitHub（' + current + '）'" />
+      </span>
     </div>
   </nav>
   <nav v-else-if="area==='trail'" class="bussei-trail" aria-label="パンくず">

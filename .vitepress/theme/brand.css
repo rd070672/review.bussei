@@ -21,10 +21,10 @@
   --vp-button-brand-text: #141920;
 }
 .bussei-strip { position: fixed; inset: 0 0 auto; z-index: 35; height: var(--vp-layout-top-height); background: var(--vp-c-bg); border-bottom: 1px solid var(--vp-c-divider) }
-.bussei-strip div { width: var(--series-width); margin: auto; display:flex; align-items:center; height:100%;  gap: clamp(14px,3vw,38px) }
-.bussei-strip a { display:flex; height:100%; align-items:center; gap:6px; color:var(--vp-c-text-2); font-size:14px; font-weight:600; border-bottom: 3px solid transparent; padding-top:3px }
-.bussei-strip a:first-child { font-size:18px; letter-spacing:-.04em; font-weight:750; margin-right:8px; color:var(--vp-c-text-1) }
-.bussei-strip a:hover,.bussei-strip a[aria-current] { color: var(--vp-c-brand-1); border-color:var(--accent) }
+.bussei-strip > div { width: var(--series-width); margin: auto; display:flex; align-items:center; height:100%;  gap: clamp(14px,3vw,38px) }
+.bussei-strip > div > a { display:flex; height:100%; align-items:center; gap:6px; color:var(--vp-c-text-2); font-size:14px; font-weight:600; border-bottom: 3px solid transparent; padding-top:3px }
+.bussei-strip > div > a:first-child { font-size:18px; letter-spacing:-.04em; font-weight:750; margin-right:8px; color:var(--vp-c-text-1) }
+.bussei-strip > div > a:hover,.bussei-strip > div > a[aria-current] { color: var(--vp-c-brand-1); border-color:var(--accent) }
 .bussei-trail { font-size:12px; line-height:1.7; color:var(--vp-c-text-2); margin:0 0 18px; overflow-wrap:anywhere }
 .bussei-trail a,.bussei-related strong,.bussei-missing a { color:var(--vp-c-brand-1) }
 .bussei-related { width:var(--series-width); margin:24px auto; display:grid; gap:10px }
@@ -40,19 +40,56 @@
 .vp-doc :is(table,pre), mjx-container[display="true"] { max-width:100%; overflow-x:auto }
 .vp-doc [class*="language-"] { border-radius:10px }
 .vp-doc mjx-container[display="true"] { padding:5px 0 }
+/* テーマ切替と外部リンクは最上段にまとめる。 */
+.VPNav .VPNavBar .VPNavBarAppearance,
+.VPNav .VPNavBar .VPNavBarExtra,
+.VPNav .VPNavScreen .VPNavScreenAppearance { display:none }
+.bussei-controls { margin-left:auto; display:flex; align-items:center; flex-shrink:0 }
+.bussei-controls button { display:flex; align-items:center; height:36px }
+.bussei-controls button::after { content:''; width:1px; height:20px; background:var(--vp-c-divider); margin-inline:12px }
+.bussei-slider {
+  display:flex; align-items:center; width:40px; height:22px; padding:1px;
+  border-radius:12px; border:1px solid var(--vp-input-border-color); background:var(--vp-input-switch-bg-color);
+}
+.bussei-slider > span {
+  width:18px; height:18px; display:grid; place-items:center; border-radius:50%;
+  background:var(--vp-c-neutral-inverse); box-shadow:var(--vp-shadow-1); color:var(--vp-c-text-1);
+}
+.bussei-slider i { width:13px; height:13px }
+.dark .bussei-slider { justify-content:flex-end }
+.dark .bussei-slider .vpi-sun, html:not(.dark) .bussei-slider .vpi-moon { display:none }
+.bussei-controls button:hover .bussei-slider { border-color:var(--vp-c-brand-1) }
+.bussei-controls .VPSocialLink:hover { color:var(--vp-c-brand-1) }
+.bussei-controls .VPSocialLink:last-child { margin-right:-8px }
+.bussei-controls :focus-visible { outline:2px solid var(--vp-c-brand-1); outline-offset:-2px; border-radius:6px }
 @media(max-width:639px){
- .bussei-strip div { justify-content:flex-start; gap:clamp(7px,8vw - 18px,14px) }
- .bussei-strip a:first-child { margin-right:0 }
+ .bussei-strip > div { gap:clamp(9px, 4vw - 10px, 15px) }
+ .bussei-strip > div > a:first-child { margin-right:0; font-size:16px; gap:4px }
+ .bussei-strip > div > a { font-size:13px }
+ .bussei-strip img { width:21px }
+ .bussei-controls button::after { margin-inline:6px }
+ .bussei-controls .VPSocialLink { width:32px }
+ .bussei-controls .VPSocialLink:last-child { margin-right:-6px }
 }
 @media(max-width:480px){
- .bussei-strip a { font-size:13px }
- .bussei-strip a:first-child { font-size:16px }
- .bussei-strip img { width:21px }
+ .bussei-strip > div { width:calc(100% - 28px); gap:clamp(7px, 10vw - 29px, 14px) }
+ .bussei-controls button { width:30px; justify-content:center }
+ .bussei-controls button::after { display:none }
+ .bussei-slider { width:26px; height:26px; border-radius:50%; padding:0; background:transparent; border-color:transparent }
+ .bussei-slider > span { width:24px; height:24px; background:transparent; box-shadow:none; color:var(--vp-c-text-2) }
+ .bussei-slider i { width:18px; height:18px }
+ .bussei-controls .VPSocialLink { width:30px }
+ .bussei-controls .VPSocialLink > span { width:17px; height:17px }
 }
-@media(max-width:360px){
- .bussei-strip div {width:calc(100% - 22px);gap:8px}
- .bussei-strip a {font-size:12px}
- .bussei-strip a:first-child {font-size:15px}
+@media(max-width:390px){
+ .bussei-strip > div { width:calc(100% - 20px); gap:clamp(6px,10vw - 28px,10px) }
+ .bussei-strip > div > a { font-size:12px }
+ .bussei-strip > div > a:first-child { font-size:15px }
+}
+@media(max-width:350px){
+ .bussei-strip img { width:17px }
+ .bussei-strip > div > a:first-child { font-size:14px; gap:3px }
+ .bussei-controls button,.bussei-controls .VPSocialLink { width:27px }
 }
 
 @media(min-width:640px) { :root { --series-gutter:48px } }
@@ -70,8 +107,6 @@ html { scroll-padding-top:calc(var(--vp-nav-height) + var(--vp-layout-top-height
   .VPNav .VPNavBar:not(.has-sidebar) .content-body { margin-right:-12px }
 }
 @media(min-width:768px) and (max-width:1099px) {
-  .VPNav .VPNavBar:not(.has-sidebar) .VPNavBarSocialLinks {display:none}
-  .VPNav .VPNavBar:not(.has-sidebar) .content-body .appearance::before { display:none }
   .VPNav .VPNavBar:not(.has-sidebar) .VPNavBarSearch {padding-left:12px}
 }
 .VPHome .VPHero.VPHomeHero {
