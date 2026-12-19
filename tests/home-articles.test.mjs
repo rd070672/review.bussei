@@ -12,31 +12,28 @@ const slugs = text => [...text.matchAll(/^\- \[.*?\]\(\/(.+?)\)$/gm)].map(m => m
 function checkHomeGroups(input, expected) {
   const page = groupHomeArticles(input)
   const [recent, older = ''] = page.split('## 過去の記事 {#articles}')
-  const [initial, more = ''] = recent.split('<details class="more-articles">')
-  assert.match(initial, /<details id="recent" class="recent-articles" open>/)
-  assert.match(initial, /<summary>最新記事<\/summary>/)
-  assert.deepEqual(slugs(initial), expected.slice(0, 12))
-  assert.deepEqual(slugs(more), expected.slice(12, 30))
+  assert.doesNotMatch(recent, /more-articles|さらに見る/)
+  assert.match(recent, /<details id="recent" class="recent-articles" open>/)
+  assert.match(recent, /<summary>最新記事<\/summary>/)
+  assert.deepEqual(slugs(recent), expected.slice(0, 30))
   assert.deepEqual(slugs(older), expected.slice(30))
-  assert.equal(Boolean(more), expected.length > 12)
   assert.equal(Boolean(older), expected.length > 30)
-  if (more) assert.ok(more.includes('<summary><span>さらに見る</span><span>折りたたむ</span></summary>'))
-  return { more, older }
+  return { recent, older }
 }
 
-test('the home page shows 12 articles, expands to 30 and archives the rest', () => {
+test('the home page shows 30 articles and archives the rest', () => {
   checkHomeGroups(source, entries.map(e => e.slug))
 })
 
-test('adding a new article shifts both cutoffs and retains dates across groups', () => {
+test('adding a new article shifts the archive cutoff and retains dates across groups', () => {
   const sample = entries.slice(0, 31).map(e => e.slug)
   const day = '### 2026年12月1日更新'
   const link = slug => '- [記事](' + slug + ')'
   const previous = [day, ...sample.slice(1).map(link)].join('\r\n')
   checkHomeGroups(previous, sample.slice(1))
   const updated = ['### 2027年1月1日更新', link(sample[0]), previous].join('\r\n')
-  const { more, older } = checkHomeGroups(updated, sample)
-  assert.ok(more.includes(day))
+  const { recent, older } = checkHomeGroups(updated, sample)
+  assert.ok(recent.includes(day))
   assert.match(older, /::: details 2026年12月\s+### 2026年12月1日更新/)
 })
 

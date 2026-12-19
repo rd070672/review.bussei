@@ -193,43 +193,6 @@ function restore() {
   background: var(--vp-c-default-soft);
   border-color: var(--vp-c-divider);
 }
-.home-articles :deep(.more-articles) {
-  clear: both;
-  margin-top: 16px;
-}
-.home-articles :deep(.more-articles > summary) {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  min-height: 44px;
-  border-radius: 8px;
-  background: var(--vp-c-brand-soft);
-  color: var(--vp-c-brand-1);
-  font-size: .95rem;
-  font-weight: 600;
-  cursor: pointer;
-  list-style: none;
-}
-.home-articles :deep(.more-articles > summary:hover) {
-  color: var(--vp-c-brand-2);
-}
-.home-articles :deep(.more-articles > summary::-webkit-details-marker),
-.home-articles :deep(.more-articles:not([open]) > summary span:last-child),
-.home-articles :deep(.more-articles[open] > summary span:first-child) {
-  display: none;
-}
-.home-articles :deep(.more-articles > summary::after) {
-  content: '';
-  width: 8px;
-  height: 8px;
-  border: solid currentColor;
-  border-width: 0 2px 2px 0;
-  transform: translateY(-2px) rotate(45deg);
-}
-.home-articles :deep(.more-articles[open] > summary::after) {
-  transform: translateY(2px) rotate(225deg);
-}
 .home-articles :deep(details.custom-block[open]) { padding-bottom: 16px; }
 @media (min-width: 760px) {
   .home-articles :deep(h3) {

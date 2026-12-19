@@ -1,6 +1,5 @@
 import { articleFields, badge } from './fields.mjs'
 
-const INITIAL_COUNT = 12
 const RECENT_COUNT = 30
 
 // Keep index.md as the single date-ordered list used by the publication scripts.
@@ -32,7 +31,6 @@ export function renderLinks(entries) {
 
 export function groupHomeArticles(source) {
   const entries = entriesFromHome(source)
-  const more = entries.slice(INITIAL_COUNT, RECENT_COUNT)
   const months = new Map()
   for (const entry of entries.slice(RECENT_COUNT)) {
     if (!months.has(entry.month)) months.set(entry.month, [])
@@ -41,16 +39,8 @@ export function groupHomeArticles(source) {
   const sections = [
     '<details id="recent" class="recent-articles" open>',
     '<summary>最新記事</summary>\n',
-    renderLinks(entries.slice(0, INITIAL_COUNT))
+    renderLinks(entries.slice(0, RECENT_COUNT))
   ]
-  if (more.length) {
-    sections.push(
-      '\n<details class="more-articles">',
-      '<summary><span>さらに見る</span><span>折りたたむ</span></summary>\n',
-      renderLinks(more),
-      '\n</details>\n'
-    )
-  }
   sections.push('\n</details>\n')
   if (months.size) sections.push('## 過去の記事 {#articles}\n')
   for (const [month, entries] of months) {
