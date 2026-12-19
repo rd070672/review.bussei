@@ -1,19 +1,5 @@
 <script setup lang="ts">
 import { VPHomeHero } from 'vitepress/theme'
-import { ref } from 'vue'
-
-const articles = ref<HTMLElement>()
-const changed = ref(false)
-function checkSections() {
-  changed.value = !!articles.value?.querySelector('details#recent:not([open]), details[open]:not(#recent)')
-}
-function restore() {
-  const root = articles.value
-  if (!root) return
-  root.querySelectorAll('details').forEach(item => { item.open = item.id === 'recent' })
-  root.querySelector<HTMLElement>('#recent > summary')?.focus({ preventScroll: true })
-  checkSections()
-}
 </script>
 
 <template>
@@ -21,28 +7,13 @@ function restore() {
     <div class="home-hero-background">
       <VPHomeHero />
     </div>
-    <div class="home-articles vp-doc" ref="articles" @toggle.capture="checkSections">
-      <div class="article-options">
-        <span>見出しを押すと、最新記事や月別の記事を開閉できます。</span>
-        <button v-show="changed" type="button" @click="restore">初期表示に戻す</button>
-      </div>
+    <div class="home-articles vp-doc">
       <Content />
     </div>
   </main>
 </template>
 
 <style scoped>
-.article-options {
-  display:flex; align-items:center; flex-wrap:wrap; justify-content:space-between;
-  gap:4px 12px; min-height:42px; margin-top:8px; font-size:14px; color:var(--vp-c-text-2)
-}
-.article-options button {
-  color:var(--vp-c-brand-1); background:var(--vp-c-brand-soft); min-height:40px;
-  border-radius:8px; padding:6px 12px; font-weight:600
-}
-.article-options button:hover {text-decoration:underline;text-underline-offset:4px}
-.article-options button:focus-visible {outline:2px solid currentColor}
-
 .home-hero-background {
   /* ボタン下の余白だけを調整。1で元の広さに戻る。 */
   --space-scale: 0.7;
@@ -54,7 +25,7 @@ function restore() {
   background:
     linear-gradient(180deg, rgb(0 3 18 / 65%), transparent 18%, transparent 76%, #101010),
     linear-gradient(90deg, rgb(0 3 18 / 68%) 18%, transparent 62%),
-    #010415 url('../images/blue-ring.png') 64% center / cover no-repeat;
+    #010415 url('../images/blue-ring-v2.webp') 64% center / cover no-repeat;
 }
 @media (max-width: 1300px) {
   .home-hero-background {
@@ -62,7 +33,7 @@ function restore() {
     background:
       linear-gradient(180deg, #010415 18%, transparent 37%, transparent 80%, #101010),
       linear-gradient(90deg, rgb(0 3 18 / 72%) 20%, transparent 64%),
-      #010415 url('../images/blue-ring.png') 58% bottom / auto 82% no-repeat;
+      #010415 url('../images/blue-ring-v2.webp') 58% bottom / auto 82% no-repeat;
   }
 }
 @media (max-width: 959px) {
@@ -71,13 +42,13 @@ function restore() {
     --buttons-end: calc(324px + var(--top-gap));
   }
 }
-@media (max-width: 639px) {
+@media (max-width: 767px) {
   .home-hero-background {
     --buttons-end: 316px;
-    /* Keep the ring below the title on portrait screens. */
+
     background:
-      linear-gradient(180deg, #010415 34%, transparent 61%, transparent 83%, #101010),
-      #010415 url('../images/blue-ring.png') right bottom / auto 66% no-repeat;
+      linear-gradient(180deg, #010415b0 0%, #01041588 44%, transparent 85%, #101010),
+      #010415 url('../images/home-mobile.webp') center center / cover no-repeat;
   }
 }
 .home-hero-background :deep(.VPHomeHero) {
