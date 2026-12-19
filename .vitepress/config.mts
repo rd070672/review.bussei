@@ -134,6 +134,7 @@ export default defineConfig({
 
       { text: 'December, 2026', collapsed: false, items: [
         { text: '2026-12-19', collapsed: false, items: [
+          { text: "スピンを傾けずにマグノンを閉じ込める実空間の量子幾何", link: '/topic/2612/2026-12-19_magnon-trapping-real-space-quantum-geometry' },
           { text: "ソフトガラスの塑性なだれを時系列から読み解く　予測できる確率方程式は一つに決まるか", link: '/topic/2612/2026-12-19_soft-glass-stochastic-equation-recovery' },
           { text: "柔らかい障害物が生む平均流と異常拡散", link: '/topic/2612/2026-12-19_active-particle-transport-through-soft-obstacles' },
         ]},
