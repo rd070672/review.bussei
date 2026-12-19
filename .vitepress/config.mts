@@ -134,6 +134,7 @@ export default defineConfig({
 
       { text: 'December, 2026', collapsed: false, items: [
         { text: '2026-12-19', collapsed: false, items: [
+          { text: "鉄硫黄クラスターの電子状態計算を変えるスピン射影と軌道最適化", link: '/topic/2612/2026-12-19_spin-projected-orbital-optimized-configuration-interaction' },
           { text: "析出物の界面はなぜ特定の向きを選ぶのか", link: '/topic/2612/2026-12-19_precipitate-interface-orientation-selection' },
           { text: "スピンを傾けずにマグノンを閉じ込める実空間の量子幾何", link: '/topic/2612/2026-12-19_magnon-trapping-real-space-quantum-geometry' },
           { text: "ソフトガラスの塑性なだれを時系列から読み解く　予測できる確率方程式は一つに決まるか", link: '/topic/2612/2026-12-19_soft-glass-stochastic-equation-recovery' },
