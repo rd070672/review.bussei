@@ -5,11 +5,19 @@ import { computed } from 'vue'
 import links from './connections.json'
 const props = defineProps({ area: String })
 const { site, page, frontmatter, theme, isDark } = useData()
+const locale = computed(() => page.value.relativePath.startsWith('en/'))
+const switchPath = computed(() => {
+  const path = '/' + page.value.relativePath.replace(/^(?:en\/)?/, '').replace(/(?:^|\/)index\.md$/, m => m.startsWith('/') ? '/' : '').replace(/\.md$/, '')
+  return locale.value ? path : '/en' + path
+})
+function switchLanguage(event) {
+  if (event.currentTarget) event.currentTarget.href = switchPath.value + location.search + location.hash
+}
 const sites = ['Bussei','Review','Notes','Tools','Data & AI']
 const current = computed(() => site.value.title.split(' |')[0])
 const address = name => 'https://' + (name === 'Bussei' ? '' : (name==='Data & AI'?'ai':name.toLowerCase())+'.') + 'bussei.jp/'
 const slug = computed(() => frontmatter.value.articleLink || '/' + page.value.relativePath.replace(/^tool-/, 'tools/').replace(/\.md$/, ''))
-const related = computed(() => links[slug.value.replace(/\/index$/, '')] || [])
+const related = computed(() => links[slug.value.replace(/^\/en\//, '/').replace(/\/index$/, '')] || [])
 </script>
 <template>
   <nav v-if="area==='top'" class="bussei-strip" aria-label="Bussei サイト一覧">
@@ -18,6 +26,11 @@ const related = computed(() => links[slug.value.replace(/\/index$/, '')] || [])
         <img v-if="name==='Bussei'" width="24" height="24" src="/bussei.svg" alt="">{{ name==='Bussei'?'Bussei.jp':name }}
       </a>
       <span class="bussei-controls">
+        <span class="bussei-language" translate="no">
+          <a :href="switchPath" target="_self" :hreflang="locale?'ja':'en'" :aria-label="locale?'日本語':'English'" @click="switchLanguage">
+            <span :class="{active:!locale}">JP</span><span aria-hidden="true"> | </span><span :class="{active:locale}">EN</span>
+          </a>
+        </span>
         <button type="button" role="switch" aria-label="ダークモード" :aria-checked="isDark"
           :title="isDark ? 'ライトモードに切り替え' : 'ダークモードに切り替え'"
           @click="isDark = !isDark">

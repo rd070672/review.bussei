@@ -1,3 +1,4 @@
+import { withEnglish } from './theme/english/build.mjs'
 import { analyticsScript } from './theme/analytics.mjs'
 import { execFileSync } from 'node:child_process'
 // 移行コミットの日付で旧記事の更新日が上書きされるのを防ぐ。
@@ -16,7 +17,7 @@ import { mathRendering } from './math-cache.mjs'
 const math = mathRendering()
 
 // https://vitepress.dev/reference/site-config
-export default defineConfig({
+export default defineConfig(withEnglish({
 
   base: '/',
   sitemap: { hostname: siteOrigin },
@@ -511,4 +512,4 @@ export default defineConfig({
       noExternal: ['katex']
     }
   }
-})
+}))

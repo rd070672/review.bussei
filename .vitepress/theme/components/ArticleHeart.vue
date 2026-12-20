@@ -61,7 +61,7 @@ function createHeart(slug: string) {
 function useArticleHeart(page: PageData) {
   const existing = hearts.get(page)
   if (existing) return existing
-  const heart = createHeart(page.relativePath.replace(/\.md$/, ''))
+  const heart = createHeart(page.relativePath.replace(/^en\//, '').replace(/\.md$/, ''))
   if (!import.meta.env.SSR) {
     hearts.set(page, heart)
     onUnmounted(() => hearts.delete(page))

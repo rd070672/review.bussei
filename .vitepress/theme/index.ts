@@ -1,5 +1,5 @@
 // https://vitepress.dev/guide/custom-theme
-import { h } from 'vue'
+import { h, onBeforeMount, onMounted } from 'vue'
 import { useData, type Theme } from 'vitepress'
 import DefaultTheme from 'vitepress/theme'
 import ArticleHeart from './components/ArticleHeart.vue'
@@ -9,9 +9,17 @@ import './style.css'
 import Bussei from './Bussei.vue'
 import './accent.css'
 import './brand.css'
+import './english/english.css'
 
 export default {
   extends: DefaultTheme,
+  setup() {
+    if (typeof window === 'undefined') return
+    const locale = (window as any).__BUSSEI_EN__
+    if (!locale) return
+    onBeforeMount(() => locale.prepare())
+    onMounted(() => locale.finish())
+  },
   Layout: () => {
     const { page } = useData()
     return h(DefaultTheme.Layout, null, {
@@ -21,13 +29,13 @@ export default {
       'doc-after': () => h(Bussei, {area:'related'}),
       'page-bottom': () => h(Bussei, {area:'related'}),
       'doc-footer-before': () => {
-        const path = page.value.relativePath
+        const path = page.value.relativePath.replace(/^en\//, '')
         return /^(topic|focus)\//.test(path)
           ? h(ArticleHeart, { key: path, bottom: true })
           : null
       },
       'layout-bottom': () => {
-        const path = page.value.relativePath
+        const path = page.value.relativePath.replace(/^en\//, '')
         return path === 'index.md' || /^(topic|focus)\//.test(path)
           ? h(PageScroll, { key: path })
           : null
