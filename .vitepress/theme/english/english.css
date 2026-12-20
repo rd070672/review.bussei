@@ -84,7 +84,7 @@ html[lang=en] a[data-japanese]::after {content:" JP"; color:var(--vp-c-text-2); 
 html[lang=en] :is(#recent,#新着記事) li:has(a[data-japanese]),
 html[lang=en] #新着記事 .day:not(:has(li a:not([data-japanese]))),
 html[lang=en] #recent ul:not(:has(a:not([data-japanese]))) {display:none !important}
-html[lang=en] #recent h3:has(+ ul li:first-child a[data-japanese]) {display:none}
+html[lang=en] #recent h3:not(:has(+ ul a:not([data-japanese]))) {display:none}
 html[lang=en] .vp-doc a[data-japanese] {text-decoration-style:dotted}
 
 /* English titles need room for full words, particularly in narrow columns. */
@@ -121,3 +121,7 @@ html[lang=en] .VPDoc .vp-doc .en-figure::after {display:none}
   html[lang=en] .VPDoc .vp-doc h3 {font-size:18px}
   html[lang=en] .VPHome .portal .meta {column-gap:9px}
 }
+
+html[lang=en] .lever svg {font-size:12px}
+html[lang=en] .VPDoc .vp-doc :is(p,li,td) {overflow-wrap:anywhere}
+html[lang=en] .VPDoc .vp-doc :is(h1,h2,h3,h4) {overflow-wrap:break-word}

@@ -1,0 +1,6 @@
+{
+  "記事の追加状況は[ホーム]と[過去の記事]で確認できます。": "See the [home page] and [archive] for new articles.",
+  "[ベンゼンの表面拡散]の分野ラベルから「磁性」を外し、主分野を「熱・輸送」、関連分野を「計測」「材料科学」に変更しました。ヘリウムスピンエコーは分子の移動を調べる計測手法です。英語版では六方晶窒化ホウ素、面内運動量移行、所属機関の名称を訂正し、図と本文の表現を見直しました。": "We removed the magnetism label from [benzene surface diffusion] and classified it under transport, measurement and materials science. Helium spin echo is the probe used to track molecular motion. We also corrected the English terms for hexagonal boron nitride and in-plane momentum transfer, fixed institutional names and revised the figures and prose.",
+  "サイト名を Bussei.jp に変更し、[独自ドメイン]での公開を始めました。": "We renamed the site Bussei.jp and moved to a [custom domain].",
+  "ホームに新着記事をまとめ、過去の記事を月別に整理しました。ホームからも記事を検索できます。": "The home page now lists recent articles and groups older ones by month. Search is available from the home page."
+}

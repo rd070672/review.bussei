@@ -32,7 +32,7 @@ function walk(html,visit,open=()=>{}){
 function controls(root) {
  const keys=new Set()
  for(const file of fs.readdirSync(root,{recursive:true})){
-   if(!/\.(?:vue|mjs|ts)$/.test(file)||/^english[\\/]/.test(file))continue
+   if(file.endsWith('notebook.mjs')||file.endsWith('Course.vue')||file.endsWith('ResearchIndex.vue')||file.endsWith('Conditions.vue')||file.endsWith('Notebook.vue')||!/\.(?:vue|mjs|ts)$/.test(file)||/^english[\\/]/.test(file))continue
    const code=read(path.join(root,file))
    if(file.endsWith('.vue')){
     const body=code.split(/<template(?:\s[^>]*)?>/)[1]?.split(/<style/)[0]||''
@@ -51,15 +51,19 @@ function controls(root) {
 // Paragraph translations retain the source markup and link destinations.
 // $ and ~ reuse the next equation and code span. [text] supplies link text,
 // and [] keeps an English source title. Never insert markup from the dictionary.
-export function editBlocks(html,edits,blocks=[]){
+export function editBlocks(html,edits,blocks=[],matched=new Set()){
  return html.replace(/<(p|li|td|th)>(.*?)<\/\1>/gs,(original,tag,body)=>{
-   if(!japanese.test(body)||body.includes('<p>'))return original
+   if(!japanese.test(body))return original
+   if(tag==='li'&&body.startsWith('<p>'))return '<li>'+editBlocks(body,edits,blocks,matched)+'</li>'
+   if(body.includes('<p>'))return original
    const slots={a:[],code:[],'mjx-container':[]}
-   const key=body.replace(/<\/?strong>/g,'**').replace(/<(mjx-container|code|a)\b([^>]*)>(.*?)<\/\1>/gs,(part,type,attrs,text)=>{
-     slots[type].push({part,attrs})
+   const key=body.replace(/<\/?strong>/g,'**').replace(/<(mjx-container|code|a)\b([^>]*)>(.*?)<\/\1>(<sup><a\b[^>]*>\[\d+\]<\/a><\/sup>)?/gs,(part,type,attrs,text,citation="")=>{
+     slots[type].push({part,attrs,citation})
      return type==='a'?'['+text+']':type==='code'?'~':'$'
    })
    if(!Object.hasOwn(edits,key))return original
+   if(!edits[key]?.trim()||japanese.test(edits[key]))throw Error('Invalid English paragraph: '+key.slice(0,60))
+   matched.add(key)
    const take=type=>{
      const item=slots[type].shift()
      if(!item)throw Error('Extra '+type+' in '+key.slice(0,60))
@@ -69,7 +73,7 @@ export function editBlocks(html,edits,blocks=[]){
      if(match==='$')return take('mjx-container').part
      if(match==='~')return take('code').part
      const link=take('a')
-     return label?'<a'+link.attrs+'>'+label+'</a>':link.part
+     return label?'<a'+link.attrs+'>'+label+'</a>'+link.citation:link.part
    })
    if(Object.values(slots).some(items=>items.length))throw Error('Missing inline content in '+key.slice(0,60))
    // Vue hydrates the Japanese component. Store its original inline layout
@@ -132,6 +136,26 @@ export function localizeDiagram(source,translate){
      return '<'+tag+attrs+'>'+esc(translate(text))+'</'+tag+'>'
    })
 }
+// Catch translation failures at the paragraph boundary, including the text
+// on either side of inline links and equations. Samples retain their syntax.
+export function checkEnglish(html,route) {
+ const body=html.replace(/<(script|style|pre|code|mjx-container|textarea|svg)\b[^>]*>.*?<\/\1>/gs,' ')
+ const error=(kind,text)=>{throw Error(route+' · '+kind+' · '+text.slice(0,140))}
+ const bad=/hexalateral boron nitride|physical physics|intraplane momentum (?:transfer|transition)|molecular cycle|vibration sample (?:type )?magnetometer|Cavendish Institute|(?:Featured papers?|License|DOI)[：]|(?:Featured papers?|License|DOI):(?=[A-Z0-9])|(?:^|[.!?]\s+)(?:It is|It will be)\.$/i
+ for(const [,raw] of body.matchAll(/<(?:p|li|th|td|h[1-4]|title)\b[^>]*>(.*?)<\/(?:p|li|th|td|h[1-4]|title)>/gs)) {
+   const text=normalize(raw.replace(/<[^>]*>/g,''))
+   if(bad.test(text)||/\b(?:It is|It will be)\.$/.test(text))error('Check English wording',text)
+   if(/(?:[A-Za-z],?|[,.])<a\b[^>]*>[A-Za-z]|[A-Za-z]<\/a>[A-Za-z]/.test(raw))error('Missing space next to link',text)
+ }
+ const desc=body.match(/<meta name="description" content="([^"]*)"/)?.[1]
+ if(desc&&bad.test(desc))error('Check description',desc)
+ if(/<th[^>]*>Molecular<\/th>\s*<th[^>]*>Denominator<\/th>/i.test(body))error('Numerator expected',route)
+}
+export function searchText(page) {
+ const main=page.split('<main')[1]?.split('</main>')[0]?.replace(/^[^>]*>/,'')||''
+ return normalize(main.replace(/<(script|style|svg|mjx-container|pre|nav|footer|aside)\b[^>]*>.*?<\/\1>/gs,' ')
+  .replace(/<[^>]*>|\u200b|&ZeroWidthSpace;|&nbsp;/g,' ').replace(/\s+([、。])/g,'$1'))
+}
 export function withEnglish(config){
  const dir=path.resolve('.vitepress/theme/english')
  const origin=config.sitemap.hostname
@@ -161,7 +185,7 @@ export function withEnglish(config){
  const requested=new Set(JSON.parse(process.env.BUSSEI_EN_ONLY||'[]'))
  const matched=new Set()
 
- const index=[],retry=[],handoff={}
+ const index=[],retry=[],handoff={},catalog=[],documents=[]
 
  function collectUI(){
    const add=makeEnglish(dict,k=>{missing.add(k);active.add(k);ui.add(k)},k=>{ui.add(k);track(k)})
@@ -187,8 +211,17 @@ export function withEnglish(config){
    const originals=Object.create(null)
    const edition=path.join(dir,'articles',(url==='/'?'index':path.basename(url))+'.json')
    const blocks=[]
-   const edited=fs.existsSync(edition)?editBlocks(html,JSON.parse(read(edition)),blocks):html
+   const edits=fs.existsSync(edition)?JSON.parse(read(edition)):null
+   const translated=new Set()
+   const edited=edits?editBlocks(html,edits,blocks,translated):html
+   if(lists[origin]?.includes(url)&&(!edits||!translated.size||translated.size!==Object.keys(edits).length)){
+     const message='Check outdated paragraph translations for '+url
+     if(process.env.BUSSEI_EN_CHECK||sync)throw Error(message)
+     console.warn(message)
+   }
    let out=englishHTML(edited,translate,originals,url,canonical,glossary)
+     .replace(/([a-zA-Z.,])(<a\b[^>]*>[a-zA-Z])/g,'$1 $2')
+     .replace(/([a-zA-Z]<\/a>)([a-zA-Z])/g,'$1 $2')
    const title=translate(ctx.pageData.title||ctx.pageData.frontmatter?.title||ctx.page)
    const description=translate(ctx.pageData.description||ctx.pageData.frontmatter?.description||config.description||'')
    if(pending&&sync){
@@ -214,13 +247,17 @@ export function withEnglish(config){
        .replace('</body>','<script>'+init+'</script><script src="/en/english.js"></script></body>')
        .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g,'')
        .replace(/(<span class="bussei-language"[\s\S]*?<a [^>]*>)[\s\S]*?<\/a>/,'$1<span>JP</span><span aria-hidden="true"> | </span><span class="active">EN</span></a>')
-     write(path.join(output,'en',path.relative(output,file)),social(out,origin,url,output,true))
+     const page=social(out,origin,url,output,true)
+     checkEnglish(page,en)
+     write(path.join(output,'en',path.relative(output,file)),page)
    }
    return html
  }
  config.transformHtml=(html,file,ctx)=>{
    if(ctx.page==='404.md'||ctx.pageData.isNotFound)return html
    const url='/'+ctx.page.replace(/(^|\/)index\.md$/,'$1').replace(/\.md$/,'')
+   const title=ctx.pageData.title?.replace(/\s*\{#[^}]+\}$/, '')
+   if(title&&url!=='/'&&!url.includes('README')&&!/^\/(?:fields|ranking|changelog|about|privacy|favorites|contact)\b/.test(url))catalog.push([url,title])
    const ja=social(html,origin,url,ctx.siteConfig.outDir)
    if(requested.size){
      const route='/'+ctx.page.replace(/\.md$/,'')
@@ -273,6 +310,19 @@ export function withEnglish(config){
    for(const k of ui)if(dict[k])globalEntries[k]=dict[k]
    const runtime=read(path.join(dir,'words.mjs')).split('// exports')[0]+'\nconfigureArticles('+json(lists)+','+json(origin)+');\n'+read(path.join(dir,'browser.js'))
    write(path.join(dest,'en/english.js'),'(()=>{Object.assign(window.__VP_HASH_MAP__,'+json(handoff)+');Object.assign(window.__BUSSEI_EN__.entries,'+json(globalEntries)+');\n'+runtime+'\nactivate()})()')
+   const titles=new Map(index.map(([url,title])=>[url.slice(3),title]))
+   if(!requested.size&&origin!=='https://bussei.jp'){
+     for(const [route,title] of catalog){
+       for(const prefix of ['','en/']){
+         const file=path.join(dest,prefix,route.slice(1)+(route.endsWith('/')?'index.html':'.html'))
+         if(!fs.existsSync(file))continue
+         const body=searchText(read(file))
+         if(body)documents.push([route,prefix?'en':'ja',prefix?titles.get(route)||title:title,body])
+       }
+     }
+     write(path.join(dest,'search-content.json'),json(documents))
+   }
+   write(path.join(dest,'catalog.json'),json(catalog.sort().map(([url,title])=>[url,title,titles.get(url)||''])))
    write(path.join(dest,'en/search.json'),json(index.sort((a,b)=>a[0].localeCompare(b[0]))))
    if(process.env.BUSSEI_EN_CHECK&&missing.size)throw Error('English is out of date. Run ./en')
    console.log('English pages: '+index.length)

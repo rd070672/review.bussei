@@ -1,4 +1,5 @@
 <script setup>
+import Glossary from './english/Glossary.vue'
 import { useData } from 'vitepress'
 import { VPSocialLink } from 'vitepress/theme'
 import { computed } from 'vue'
@@ -46,7 +47,9 @@ const related = computed(() => links[slug.value.replace(/^\/en\//, '/').replace(
     </div>
   </nav>
   <footer v-else-if="area==='footer'" class="site-links">
+    <Glossary />
     <nav aria-label="サイト情報">
+      <a href="https://bussei.jp/glossary">用語集</a>
       <a href="https://bussei.jp/about">運営者情報</a>
       <a href="https://bussei.jp/privacy">プライバシー</a>
       <a href="https://bussei.jp/contact">お問い合わせ</a>

@@ -1,0 +1,1442 @@
+[
+ [
+  "×-S.U.N.",
+  "×-S.U.N.",
+  "安定性、重複のなさ、新規性を調べる際に、含む元素の集合が包含関係にある別の系とも構造を照合する指標。",
+  "topic/2612/2026-12-17_mattergen2-high-k-dielectrics"
+ ],
+ [
+  "95パーセンタイル",
+  "95th percentile",
+  "誤差分布の約95％が収まる上側の目安。",
+  "topic/2612/2026-12-18_force-errors-and-crystal-relaxation"
+ ],
+ [
+  "Cauer熱回路",
+  "Cauer thermal network",
+  "直列の熱抵抗と各節点の熱容量からなるはしご形回路。",
+  "topic/2612/2026-12-17_identifying-layers-in-thermal-networks"
+ ],
+ [
+  "CLscore",
+  "CLscore",
+  "結晶構造を入力とする100個の学習器の出力平均。",
+  "topic/2612/2026-12-16_benchmarking-new-crystal-prototype-discovery"
+ ],
+ [
+  "Foster熱回路",
+  "Foster thermal network",
+  "入力端の熱インピーダンスを独立な指数緩和の和で表す熱回路。",
+  "topic/2612/2026-12-17_identifying-layers-in-thermal-networks"
+ ],
+ [
+  "gテンソル",
+  "g tensor",
+  "擬スピンの各成分を実際の磁気モーメントに換算する係数を方向別にまとめた量。",
+  "topic/2612/2026-12-20_hidden-order-honeycomb-lifshitz-magnet"
+ ],
+ [
+  "Hill有効カテゴリ数",
+  "Hill number",
+  "出現頻度の偏りを考慮してカテゴリの広さを表す指標。",
+  "topic/2612/2026-12-16_benchmarking-new-crystal-prototype-discovery"
+ ],
+ [
+  "p波磁性",
+  "p-wave magnetism",
+  "正味の磁化が補償されても、運動量を反転した対応状態の電子スピンが反転する磁性。",
+  "topic/2612/2026-12-17_zak-topology-in-p-wave-magnets"
+ ],
+ [
+  "p波接触相互作用",
+  "p-wave contact interaction",
+  "二粒子の相対座標を反転すると符号が変わる散乱を、作用距離をゼロとした模型で表したもの。",
+  "topic/2612/2026-12-20_gaussian-pair-fluctuations-fermi-gas"
+ ],
+ [
+  "RKKY相互作用",
+  "RKKY interaction",
+  "金属中の伝導電子を介して、離れた局在磁気モーメント同士が影響し合う間接交換相互作用。",
+  "topic/2612/2026-12-20_hidden-order-honeycomb-lifshitz-magnet"
+ ],
+ [
+  "Shiba変換",
+  "Shiba transformation",
+  "二部格子で片方のスピンだけ粒子と空孔を交換し、副格子ごとに逆符号を掛ける変換。",
+  "topic/2612/2026-12-16_altermagnetic-multipoles-charge-and-pairing"
+ ],
+ [
+  "YESID",
+  "YESID",
+  "広さで重み付けした、合成支持つき新規プロトタイプの時間当たり件数。",
+  "topic/2612/2026-12-16_benchmarking-new-crystal-prototype-discovery"
+ ],
+ [
+  "Zak位相",
+  "Zak phase",
+  "一次元のブリルアンゾーンを一周したときの波動関数の幾何学的位相。",
+  "topic/2612/2026-12-17_zak-topology-in-p-wave-magnets"
+ ],
+ [
+  "アクティブブラウン粒子",
+  "Active Brownian particle",
+  "一定の速さで向いている方へ進もうとし、その向きが時間とともに不規則に変わる粒子模型である。",
+  "topic/2612/2026-12-19_active-particle-transport-through-soft-obstacles"
+ ],
+ [
+  "アンドレーエフ反射",
+  "Andreev reflection",
+  "電子の入射に対して正孔が反射し、超伝導体へ電子対として電荷が移る過程。",
+  "topic/2612/2026-12-17_zak-topology-in-p-wave-magnets"
+ ],
+ [
+  "エネルギー損失関数",
+  "Energy-loss function",
+  "電子が物質を通過するときに、どのエネルギーの励起を起こしやすいかを示す無次元の関数である。",
+  "topic/2612/2026-12-20_disorder-electron-transport-high-entropy-alloys"
+ ],
+ [
+  "カイラリティ指数",
+  "Chiral indices",
+  "グラフェンの二つの格子ベクトルで管の円周を指定する整数対。",
+  "topic/2612/2026-12-17_carbon-nanotube-chirality-and-transport"
+ ],
+ [
+  "ガウス対揺らぎ",
+  "Gaussian pair fluctuations",
+  "粒子対を表す場が平均場の解からずれる効果を、作用の二次の項まで取り入れる近似。",
+  "topic/2612/2026-12-20_gaussian-pair-fluctuations-fermi-gas"
+ ],
+ [
+  "キラリティー",
+  "Chirality",
+  "ある構造を鏡に映した像が、許された回転と並進だけでは元の構造に重ならない性質をいう。",
+  "topic/2612/2026-12-21_chiral-granular-beam-wave-dispersion"
+ ],
+ [
+  "クラインマン対称性",
+  "Kleinman symmetry",
+  "周波数による係数の変化を無視できる極限で、非線形感受率の添字を広く交換できる性質。",
+  "topic/2612/2026-12-16_chiral-boron-phosphide-nonlinear-optics"
+ ],
+ [
+  "クラマース二重項",
+  "Kramers doublet",
+  "電子数が奇数のイオンで、時間反転対称性が保たれるときに同じエネルギーをもつ一対の状態。",
+  "topic/2612/2026-12-20_hidden-order-honeycomb-lifshitz-magnet"
+ ],
+ [
+  "グリーン・久保関係",
+  "Green–Kubo relation",
+  "熱平衡で自然に生じる揺らぎの時間相関から、外力に対する応答や輸送係数を求める関係。",
+  "topic/2612/2026-12-20_benzene-diffusion-on-supported-monolayers"
+ ],
+ [
+  "ゲージ因子",
+  "Gauge factor",
+  "抵抗の相対変化をひずみで割った量。",
+  "topic/2612/2026-12-17_carbon-nanotube-chirality-and-transport"
+ ],
+ [
+  "ケステン指数",
+  "Kesten exponent",
+  "ランダムな伸縮と加算を繰り返す模型で、一定の条件下に定常分布の超過確率のべき指数を与える量である。",
+  "topic/2612/2026-12-18_heavy-tailed-forcing-shapes-stationary-distributions"
+ ],
+ [
+  "ゴールドストーンモード",
+  "Goldstone mode",
+  "連続対称性が自発的に破れた系で、秩序の向きを長い波長で変えるほど励起エネルギーがゼロに近づく集団運動。",
+  "topic/2612/2026-12-20_hidden-order-honeycomb-lifshitz-magnet"
+ ],
+ [
+  "コルモゴロフ距離",
+  "Kolmogorov distance",
+  "二つの累積分布を同じ閾値で評価し、その差の絶対値を全閾値で最大にした量である。",
+  "topic/2612/2026-12-18_heavy-tailed-forcing-shapes-stationary-distributions"
+ ],
+ [
+  "コンタクト",
+  "Contact",
+  "粒子同士が短距離まで近づく相関を特徴付ける量。",
+  "topic/2612/2026-12-20_gaussian-pair-fluctuations-fermi-gas"
+ ],
+ [
+  "シフト電流",
+  "Shift current",
+  "光によるバンド間遷移で電荷の分布の中心が移ることに伴う直流。",
+  "topic/2612/2026-12-16_chiral-boron-phosphide-nonlinear-optics"
+ ],
+ [
+  "シンプレクティック量子計量",
+  "Symplectic quantum metric",
+  "ボース粒子の交換関係に適合する内積を用い、パラメーターの変化に伴うモードの変わり方を表す量。",
+  "topic/2612/2026-12-19_magnon-trapping-real-space-quantum-geometry"
+ ],
+ [
+  "スーパーセル",
+  "Supercell",
+  "単位胞を複数方向に繰り返して作る周期セル。",
+  "topic/2612/2026-12-18_force-errors-and-crystal-relaxation"
+ ],
+ [
+  "スクイージング",
+  "Squeezing",
+  "互いに共役な二つの揺らぎの一方が小さくなり、もう一方が大きくなる現象。",
+  "topic/2612/2026-12-19_magnon-trapping-real-space-quantum-geometry"
+ ],
+ [
+  "スピンアイス",
+  "Spin ice",
+  "磁気モーメントが四面体の頂点に並び、各四面体で二つが内向き、二つが外向きになる磁性体である。",
+  "topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy"
+ ],
+ [
+  "スピン空間対称性",
+  "Spin-space symmetry",
+  "格子に対する操作とスピンの操作を組み合わせた対称性。",
+  "topic/2612/2026-12-17_zak-topology-in-p-wave-magnets"
+ ],
+ [
+  "スピン混入",
+  "Spin contamination",
+  "特定の全スピンを狙った波動関数に、別の全スピンの成分が含まれることをいう。",
+  "topic/2612/2026-12-19_spin-projected-orbital-optimized-configuration-interaction"
+ ],
+ [
+  "スピン射影",
+  "Spin projection",
+  "波動関数から指定した全スピンの成分を取り出し、規格化する操作である。",
+  "topic/2612/2026-12-19_spin-projected-orbital-optimized-configuration-interaction"
+ ],
+ [
+  "スピン波の1/S展開",
+  "Spin-wave expansion in 1/S",
+  "秩序状態の周りの運動を、スピンの大きさSの逆数に従って順に近似する方法。",
+  "topic/2612/2026-12-20_hidden-order-honeycomb-lifshitz-magnet"
+ ],
+ [
+  "スピン偏極フェルミ気体",
+  "Spin-polarized Fermi gas",
+  "すべての粒子が同じ内部スピン状態を占めるフェルミ粒子の集団をいう。",
+  "topic/2612/2026-12-20_gaussian-pair-fluctuations-fermi-gas"
+ ],
+ [
+  "スレーター行列式",
+  "Slater determinant",
+  "電子を二つ入れ替えると波動関数の符号が反転する性質を、行列式の形で表した多電子状態である。",
+  "topic/2612/2026-12-19_spin-projected-orbital-optimized-configuration-interaction"
+ ],
+ [
+  "セミディラック点",
+  "Semi-Dirac point",
+  "二つのバンドが接し、直交する一方向ではエネルギー差が変位の絶対値に、もう一方向では変位の二乗に比例する点。",
+  "topic/2612/2026-12-17_zak-topology-in-p-wave-magnets"
+ ],
+ [
+  "ゾーンフォールディング",
+  "Zone folding",
+  "平面のバンドを円周の周期条件で許された波数だけに制限する近似。",
+  "topic/2612/2026-12-17_carbon-nanotube-chirality-and-transport"
+ ],
+ [
+  "ソフトガラス",
+  "Soft glass",
+  "液滴やコロイド粒子などが不規則に詰まり、観測する時間内では固体のように振る舞う物質をいう。",
+  "topic/2612/2026-12-19_soft-glass-stochastic-equation-recovery"
+ ],
+ [
+  "ソフトモード",
+  "Soft mode",
+  "復元力が弱く、振動数が低下した格子振動。",
+  "topic/2612/2026-12-17_mattergen2-high-k-dielectrics"
+ ],
+ [
+  "ダビドフ分裂",
+  "Davydov splitting",
+  "単位胞内の分子の励起が互いに結合し、異なる対称性の成分に分かれる現象。",
+  "topic/2612/2026-12-15_exciton-decay-at-organic-metal-interfaces"
+ ],
+ [
+  "ディラック点",
+  "Dirac point",
+  "平坦なグラフェンで価電子帯と伝導帯が線形に接する波数。",
+  "topic/2612/2026-12-17_carbon-nanotube-chirality-and-transport"
+ ],
+ [
+  "ド・ジャン狭窄",
+  "De Gennes narrowing",
+  "粒子の配置に特徴的な間隔があると、その間隔に対応する密度の揺らぎがゆっくり緩和し、散乱スペクトルの幅が狭くなる現象。",
+  "topic/2612/2026-12-20_benzene-diffusion-on-supported-monolayers"
+ ],
+ [
+  "ドリフト",
+  "Drift",
+  "現在の状態をそろえて短時間の変化を繰り返し観測したときの、単位時間当たりの平均変化をいう。",
+  "topic/2612/2026-12-19_soft-glass-stochastic-equation-recovery"
+ ],
+ [
+  "ネールベクトル",
+  "Néel vector",
+  "二つの副格子の磁化の差で定義する秩序の向きと大きさ。",
+  "topic/2612/2026-12-16_altermagnetic-multipoles-charge-and-pairing"
+ ],
+ [
+  "バルクプラズモン",
+  "Bulk plasmon",
+  "固体の内部で多数の電子が集団として振動する励起である。",
+  "topic/2612/2026-12-20_disorder-electron-transport-high-entropy-alloys"
+ ],
+ [
+  "バンドギャップ",
+  "Band gap",
+  "価電子帯の上端と伝導帯の下端のエネルギー差。",
+  "topic/2612/2026-12-17_mattergen2-high-k-dielectrics"
+ ],
+ [
+  "バンド曲率",
+  "Band curvature",
+  "結晶中の励起のエネルギーを波数の関数として描いたときの曲がり方で、波数に関する二階微分で表す。",
+  "topic/2612/2026-12-19_magnon-trapping-real-space-quantum-geometry"
+ ],
+ [
+  "フーリエ係数",
+  "Fourier coefficient",
+  "周期的に変化する量を波の重ね合わせで表したとき、各波の強さと位相を指定する数である。",
+  "topic/2612/2026-12-19_precipitate-interface-orientation-selection"
+ ],
+ [
+  "フォルスター移動",
+  "Förster transfer",
+  "遷移双極子間の相互作用で、電子励起が分子間を移る過程。",
+  "topic/2612/2026-12-15_exciton-decay-at-organic-metal-interfaces"
+ ],
+ [
+  "フレンケル励起子",
+  "Frenkel exciton",
+  "電子と正孔が分子に近い尺度で強く束縛された励起。",
+  "topic/2612/2026-12-15_exciton-decay-at-organic-metal-interfaces"
+ ],
+ [
+  "プロファイル尤度",
+  "Profile likelihood",
+  "一つのパラメータを指定値に固定し、残りを最適化し直したときの当てはまりを追う方法。",
+  "topic/2612/2026-12-17_identifying-layers-in-thermal-networks"
+ ],
+ [
+  "ベイズ情報量規準",
+  "Bayesian information criterion",
+  "当てはまりの改善と自由パラメータ数への罰則を合わせて候補モデルを比べる指標。",
+  "topic/2612/2026-12-17_identifying-layers-in-thermal-networks"
+ ],
+ [
+  "ベーテ仮説",
+  "Bethe ansatz",
+  "一次元で粒子の並び順を固定した領域ごとに平面波を重ね合わせ、衝突時の接続条件から多体系の解を求める方法。",
+  "topic/2612/2026-12-20_gaussian-pair-fluctuations-fermi-gas"
+ ],
+ [
+  "ベリー曲率",
+  "Berry curvature",
+  "量子状態を二つのパラメーターに沿って微小な閉路上で変化させたとき、獲得する幾何学的位相を面積当たりで表す量。",
+  "topic/2612/2026-12-19_magnon-trapping-real-space-quantum-geometry"
+ ],
+ [
+  "ヘリウムスピンエコー分光",
+  "Helium spin-echo spectroscopy",
+  "ヘリウム3原子の核スピンを利用し、時間差を持つ波束が表面で散乱した後の偏極を測る方法。",
+  "topic/2612/2026-12-20_benzene-diffusion-on-supported-monolayers"
+ ],
+ [
+  "ボース・アインシュタイン凝縮体",
+  "Bose–Einstein condensate",
+  "ボース粒子が一つの量子状態を巨視的に占める状態。",
+  "topic/2612/2026-12-18_self-bound-rotating-molecular-condensates"
+ ],
+ [
+  "ボース・フェルミ双対性",
+  "Bose–Fermi duality",
+  "粒子の交換に対する波動関数の対称性が異なる二つの系を、対応する相互作用のもとで結び付ける関係。",
+  "topic/2612/2026-12-20_gaussian-pair-fluctuations-fermi-gas"
+ ],
+ [
+  "ボゴリューボフ・ド・ジャン形式",
+  "Bogoliubov–de Gennes formalism",
+  "粒子と空孔の成分をまとめ、対形成を行列の非対角ブロックで表す方法。",
+  "topic/2612/2026-12-16_altermagnetic-multipoles-charge-and-pairing"
+ ],
+ [
+  "ボゴリューボフ変換",
+  "Bogoliubov transformation",
+  "粒子の生成演算子と消滅演算子を組み合わせて、互いに独立に振動するモードを取り出す変換。",
+  "topic/2612/2026-12-19_magnon-trapping-real-space-quantum-geometry"
+ ],
+ [
+  "ポテンシャルエネルギー面",
+  "Potential energy surface",
+  "原子の位置の組ごとにエネルギーを与え、その傾きから原子に働く保存力を求めるための関数。",
+  "topic/2612/2026-12-18_hydrogen-scattering-from-tungsten-surfaces"
+ ],
+ [
+  "ボルン有効電荷",
+  "Born effective charge",
+  "結晶中の原子を少し動かしたとき、分極がどれだけ変わるかを単位胞体積を掛けて表す量。",
+  "topic/2612/2026-12-17_mattergen2-high-k-dielectrics"
+ ],
+ [
+  "マイクロモルフィック連続体",
+  "Micromorphic continuum",
+  "物体の各点に、位置の変化に加えて内部構造の変形を表す独立な変数を持たせた連続体である。",
+  "topic/2612/2026-12-21_chiral-granular-beam-wave-dispersion"
+ ],
+ [
+  "マイクロ波ドレッシング",
+  "Microwave dressing",
+  "マイクロ波で分子の内部状態を混ぜ、分子間の有効相互作用を変える操作。",
+  "topic/2612/2026-12-18_self-bound-rotating-molecular-condensates"
+ ],
+ [
+  "マグノン",
+  "Magnon",
+  "磁石の中でスピンの小さな揺れが波として伝わるとき、その励起を量子として数えたもの。",
+  "topic/2612/2026-12-19_magnon-trapping-real-space-quantum-geometry"
+ ],
+ [
+  "マヨラナ・クラマース平坦バンド",
+  "Majorana–Kramers flat band",
+  "有限な端方向運動量区間にゼロエネルギー状態が並び、各端で二成分が磁気秩序を保つ複合操作で対応する状態。",
+  "topic/2612/2026-12-17_zak-topology-in-p-wave-magnets"
+ ],
+ [
+  "モードの留数",
+  "Modal residue",
+  "本記事ではFoster表示で各緩和が定常熱抵抗に寄与する重みを指す。",
+  "topic/2612/2026-12-17_identifying-layers-in-thermal-networks"
+ ],
+ [
+  "らせん磁区",
+  "Helical domain",
+  "場所を移るにつれてスピンの向きが規則的に回転する領域。",
+  "topic/2612/2026-12-17_resonant-phonons-select-spiral-domains"
+ ],
+ [
+  "ランジュバン回帰",
+  "Langevin regression",
+  "時系列の短時間の変化と長時間の状態分布を照合し、確率方程式の係数を推定する方法である。",
+  "topic/2612/2026-12-19_soft-glass-stochastic-equation-recovery"
+ ],
+ [
+  "ランダウアー伝導度",
+  "Landauer conductance",
+  "電極間の透過率をフェルミ準位付近で温度に応じて重み付けした線形応答の量。",
+  "topic/2612/2026-12-17_carbon-nanotube-chirality-and-transport"
+ ],
+ [
+  "リー・ホアン・ヤン補正",
+  "Lee–Huang–Yang correction",
+  "弱く反発するボース気体で、集団励起の零点運動が平均場のエネルギーに加える主要な量子補正。",
+  "topic/2612/2026-12-20_gaussian-pair-fluctuations-fermi-gas"
+ ],
+ [
+  "リーブ・リニガー模型",
+  "Lieb–Liniger model",
+  "直線上を動く同種のボース粒子が、同じ位置に来たときに相互作用する量子多体系の模型。",
+  "topic/2612/2026-12-20_gaussian-pair-fluctuations-fermi-gas"
+ ],
+ [
+  "レゲットモード",
+  "Leggett mode",
+  "複数の凝縮成分の相対位相が揺れる集団振動。",
+  "topic/2612/2026-12-16_flat-band-superconductors-subgap-phase-absorption"
+ ],
+ [
+  "位相緩和率",
+  "Dephasing rate",
+  "散乱波の位相のそろい方が分子運動によって失われる速さを表す量。",
+  "topic/2612/2026-12-20_benzene-diffusion-on-supported-monolayers"
+ ],
+ [
+  "位相速度",
+  "Phase velocity",
+  "正弦波の山や谷など、位相が一定の点が進む速度であり、角周波数を波数で割って得る。",
+  "topic/2612/2026-12-21_chiral-granular-beam-wave-dispersion"
+ ],
+ [
+  "渦芯",
+  "Vortex core",
+  "凝縮体の位相が一周して巻く特異点の位置で、単一成分の凝縮体では密度がゼロになる。",
+  "topic/2612/2026-12-18_self-bound-rotating-molecular-condensates"
+ ],
+ [
+  "円偏光光起電効果",
+  "Circular photogalvanic effect",
+  "円偏光の回転の向きに応じて符号が変わる光電流。",
+  "topic/2612/2026-12-16_chiral-boron-phosphide-nonlinear-optics"
+ ],
+ [
+  "音響枝と光学枝",
+  "Acoustic and optical branches",
+  "波数をゼロに近づけたとき、角周波数がゼロに近づく分散枝を音響枝、有限値に近づく枝を光学枝と呼ぶ。",
+  "topic/2612/2026-12-21_chiral-granular-beam-wave-dispersion"
+ ],
+ [
+  "可変セル緩和",
+  "Variable-cell relaxation",
+  "原子配置と単位胞の格子ベクトルを同時に更新する最適化。",
+  "topic/2612/2026-12-18_force-errors-and-crystal-relaxation"
+ ],
+ [
+  "過渡熱インピーダンス",
+  "Transient thermal impedance",
+  "一定電力の印加後に生じる温度上昇を入力電力で割った量。",
+  "topic/2612/2026-12-17_identifying-layers-in-thermal-networks"
+ ],
+ [
+  "回転拡散係数",
+  "Rotational diffusion coefficient",
+  "粒子の推進方向を表す角度が時間とともにどれだけ速くばらつくかを表す。",
+  "topic/2612/2026-12-19_active-particle-transport-through-soft-obstacles"
+ ],
+ [
+  "界面自由エネルギー",
+  "Interfacial free energy",
+  "二つの相を接合した系から、同じ体積の各相が単独で存在するときの熱力学的な寄与を差し引き、界面積で割った量である。",
+  "topic/2612/2026-12-19_precipitate-interface-orientation-selection"
+ ],
+ [
+  "拡散モデル",
+  "Diffusion model",
+  "データを段階的に乱す過程を用意し、その乱れを取り除く方法を学習する生成モデル。",
+  "topic/2612/2026-12-17_mattergen2-high-k-dielectrics"
+ ],
+ [
+  "拡散係数",
+  "Diffusion coefficient",
+  "短時間に生じる変化のばらつきが、時間とともにどの程度増えるかを表す。",
+  "topic/2612/2026-12-19_soft-glass-stochastic-equation-recovery"
+ ],
+ [
+  "拡散指数",
+  "Diffusion exponent",
+  "粒子集団の広がりを表す分散が、時間の何乗で増えるかを示す指数である。",
+  "topic/2612/2026-12-19_active-particle-transport-through-soft-obstacles"
+ ],
+ [
+  "確率微分方程式",
+  "Stochastic differential equation",
+  "現在の状態に応じた規則的な変化と、ランダムな変化を同時に記述する方程式である。",
+  "topic/2612/2026-12-19_soft-glass-stochastic-equation-recovery"
+ ],
+ [
+  "活性空間",
+  "Active space",
+  "電子の配置を変えて相関を詳しく計算するために選んだ電子と軌道の集合をいう。",
+  "topic/2612/2026-12-19_spin-projected-orbital-optimized-configuration-interaction"
+ ],
+ [
+  "巻き数",
+  "Winding number",
+  "閉じた軌跡が原点を回る向き付きの回数。",
+  "topic/2612/2026-12-17_zak-topology-in-p-wave-magnets"
+ ],
+ [
+  "間欠外力",
+  "Intermittent forcing",
+  "一定値を保つ区間が不規則に続き、区間の境界で値を引き直す外力である。",
+  "topic/2612/2026-12-18_heavy-tailed-forcing-shapes-stationary-distributions"
+ ],
+ [
+  "機械学習原子間ポテンシャル",
+  "Machine learning interatomic potential",
+  "原子種と配置からエネルギーを推定するモデル。",
+  "topic/2612/2026-12-18_force-errors-and-crystal-relaxation"
+ ],
+ [
+  "軌道最適化",
+  "Orbital optimization",
+  "一電子波動関数である軌道を互いに混ぜ、多電子状態のエネルギーが下がるように基底を調整する操作である。",
+  "topic/2612/2026-12-19_spin-projected-orbital-optimized-configuration-interaction"
+ ],
+ [
+  "擬スピン",
+  "Pseudospin",
+  "複雑な電子状態のうち、低エネルギーで利用できる二つの状態をスピンの上下に対応させる表現。",
+  "topic/2612/2026-12-20_hidden-order-honeycomb-lifshitz-magnet"
+ ],
+ [
+  "逆格子ベクトル",
+  "Reciprocal lattice vector",
+  "結晶内の周期的な密度変化を、向きと空間周波数で表すベクトルである。",
+  "topic/2612/2026-12-19_precipitate-interface-orientation-selection"
+ ],
+ [
+  "逆磁気抵抗",
+  "Inverse magnetoresistance",
+  "磁化が反平行のときに平行より電気抵抗が低くなる応答。",
+  "topic/2612/2026-12-17_zak-topology-in-p-wave-magnets"
+ ],
+ [
+  "逆設計",
+  "Inverse design",
+  "求める物性から出発して、その性質を示しそうな組成や構造を探す方法。",
+  "topic/2612/2026-12-17_mattergen2-high-k-dielectrics"
+ ],
+ [
+  "吸着サイト",
+  "Adsorption site",
+  "表面の原子配置を基準に、吸着原子がとどまりやすい位置を区別したもの。",
+  "topic/2612/2026-12-18_hydrogen-scattering-from-tungsten-surfaces"
+ ],
+ [
+  "局所極小",
+  "Local minimum",
+  "周囲の微小な変形に対してエネルギーが高くなる配置。",
+  "topic/2612/2026-12-18_force-errors-and-crystal-relaxation"
+ ],
+ [
+  "局所密度摩擦近似",
+  "Local density friction approximation",
+  "動く原子が受ける電子摩擦を、その瞬間の位置における電子密度から見積もる方法。",
+  "topic/2612/2026-12-18_hydrogen-scattering-from-tungsten-surfaces"
+ ],
+ [
+  "極性フォノン",
+  "Polar phonon",
+  "結晶の振動のうち原子の運動に伴って電気双極子が変わるモード。",
+  "topic/2612/2026-12-17_resonant-phonons-select-spiral-domains"
+ ],
+ [
+  "極性軸",
+  "Polar axis",
+  "結晶のすべての対称操作で向きが保たれる方向。",
+  "topic/2612/2026-12-16_chiral-boron-phosphide-nonlinear-optics"
+ ],
+ [
+  "空間群とワイコフ位置",
+  "Space groups and Wyckoff positions",
+  "空間群は結晶を自身に重ねる対称操作の集合である。",
+  "topic/2612/2026-12-17_mattergen2-high-k-dielectrics"
+ ],
+ [
+  "空間配置",
+  "Spatial configuration",
+  "各空間軌道に入る電子数を、スピンの向きを区別せずに0、1、2で並べたものである。",
+  "topic/2612/2026-12-19_spin-projected-orbital-optimized-configuration-interaction"
+ ],
+ [
+  "群速度",
+  "Group velocity",
+  "近い波数の波を重ねて作った波束の包絡線が進む速度で、分散曲線の局所的な傾きから求める。",
+  "topic/2612/2026-12-21_chiral-granular-beam-wave-dispersion"
+ ],
+ [
+  "形状因子",
+  "Form factor",
+  "運動量や相対位置に応じた振幅の重み。",
+  "topic/2612/2026-12-16_altermagnetic-multipoles-charge-and-pairing"
+ ],
+ [
+  "結晶場",
+  "Crystal field",
+  "周囲の原子やイオンがつくる電場によって、磁性イオンの電子状態が結晶の方向に応じて異なるエネルギーをもつ効果。",
+  "topic/2612/2026-12-20_hidden-order-honeycomb-lifshitz-magnet"
+ ],
+ [
+  "結晶方位関係",
+  "Crystallographic orientation relationship",
+  "二つの結晶の軸や格子面が互いにどの方向を向くかを表す関係である。",
+  "topic/2612/2026-12-19_precipitate-interface-orientation-selection"
+ ],
+ [
+  "結晶面方位",
+  "Crystal plane orientation",
+  "結晶をどの向きに切り出したかを原子配列に対して表す。",
+  "topic/2612/2026-12-18_hydrogen-scattering-from-tungsten-surfaces"
+ ],
+ [
+  "見かけの活性化エネルギー",
+  "Apparent activation energy",
+  "温度を変えたときの運動の速さの変化から、熱活性化過程を仮定して求めるエネルギー。",
+  "topic/2612/2026-12-20_benzene-diffusion-on-supported-monolayers"
+ ],
+ [
+  "原始単位胞",
+  "Primitive unit cell",
+  "並進だけで結晶全体を再現できる最小体積の単位胞。",
+  "topic/2612/2026-12-16_benchmarking-new-crystal-prototype-discovery"
+ ],
+ [
+  "原子位置RMSD",
+  "Atomic position RMSD",
+  "周期境界を考慮して対応付けた原子の変位の二乗平均平方根。",
+  "topic/2612/2026-12-18_force-errors-and-crystal-relaxation"
+ ],
+ [
+  "固定配置評価",
+  "Fixed-geometry evaluation",
+  "座標と格子を保持した一点でエネルギー、力、応力を基準と比較する試験。",
+  "topic/2612/2026-12-18_force-errors-and-crystal-relaxation"
+ ],
+ [
+  "固定変位計算",
+  "Frozen-phonon calculation",
+  "振動モードに沿って原子を所定量だけずらし、その配置でエネルギーを求める計算。",
+  "topic/2612/2026-12-17_resonant-phonons-select-spiral-domains"
+ ],
+ [
+  "交換相互作用",
+  "Exchange interaction",
+  "スピンの相対配置によって磁気エネルギーを変える相互作用。",
+  "topic/2612/2026-12-17_resonant-phonons-select-spiral-domains"
+ ],
+ [
+  "交替磁性",
+  "Altermagnetism",
+  "磁化が補償された共線磁気秩序の一種で、スピン軌道相互作用がなくても同じ運動量で反対スピンのバンドが分裂しうる。",
+  "topic/2612/2026-12-16_altermagnetic-multipoles-charge-and-pairing"
+ ],
+ [
+  "光学ギャップと輸送ギャップ",
+  "Optical and transport gaps",
+  "光を吸収して電子と正孔の束縛対を作るのに必要なエネルギーと、電子と正孔を離して作るのに必要なエネルギー。",
+  "topic/2612/2026-12-15_exciton-decay-at-organic-metal-interfaces"
+ ],
+ [
+  "光学伝導度",
+  "Optical conductivity",
+  "振動電場とそれが誘起する電流を結ぶ複素量。",
+  "topic/2612/2026-12-16_flat-band-superconductors-subgap-phase-absorption"
+ ],
+ [
+  "更新過程",
+  "Renewal process",
+  "独立で同じ分布に従う待ち時間を順に足して、事象の発生時刻を作る確率過程である。",
+  "topic/2612/2026-12-18_heavy-tailed-forcing-shapes-stationary-distributions"
+ ],
+ [
+  "構造キラリティー",
+  "Structural chirality",
+  "結晶とその鏡像が回転や並進で重ならない性質。",
+  "topic/2612/2026-12-16_chiral-boron-phosphide-nonlinear-optics"
+ ],
+ [
+  "構造プロトタイプ",
+  "Structure prototype",
+  "元素の具体名を外して比較した周期的な原子配置の型。",
+  "topic/2612/2026-12-16_benchmarking-new-crystal-prototype-discovery"
+ ],
+ [
+  "構造緩和",
+  "Structural relaxation",
+  "エネルギーが下がるように原子を動かして安定な配置を求める操作。",
+  "topic/2612/2026-12-17_carbon-nanotube-chirality-and-transport"
+ ],
+ [
+  "構造型",
+  "Structure type",
+  "原子の並びの共通性を表す分類。",
+  "topic/2612/2026-12-17_mattergen2-high-k-dielectrics"
+ ],
+ [
+  "高エントロピー合金",
+  "High-entropy alloy",
+  "複数の主要元素を同程度の割合で混ぜた合金の総称である。",
+  "topic/2612/2026-12-20_disorder-electron-transport-high-entropy-alloys"
+ ],
+ [
+  "差分反射分光",
+  "Differential reflectance spectroscopy",
+  "膜の成長に伴う反射の変化を光子エネルギーごとに調べる方法。",
+  "topic/2612/2026-12-15_exciton-decay-at-organic-metal-interfaces"
+ ],
+ [
+  "最初の折り返し点",
+  "First turning point",
+  "入射中に表面へ向いていた原子の法線方向の速度が、最初に外向きへ転じる位置。",
+  "topic/2612/2026-12-18_hydrogen-scattering-from-tungsten-surfaces"
+ ],
+ [
+  "最小量子計量",
+  "Minimum quantum metric",
+  "軌道位置に対応する埋め込みを変えて平均量子計量を最小化した値。",
+  "topic/2612/2026-12-16_flat-band-superconductors-subgap-phase-absorption"
+ ],
+ [
+  "最低ランダウ準位",
+  "Lowest Landau level",
+  "高速回転によって生じる単粒子エネルギー準位のうち最も低いもの。",
+  "topic/2612/2026-12-18_self-bound-rotating-molecular-condensates"
+ ],
+ [
+  "三回回転対称性",
+  "Threefold rotational symmetry",
+  "面の法線のまわりに120度回しても結晶が重なる性質。",
+  "topic/2612/2026-12-17_resonant-phonons-select-spiral-domains"
+ ],
+ [
+  "三体結合",
+  "Three-body coupling",
+  "三つの粒子が近接したときの効果を、場の理論で表す相互作用の係数。",
+  "topic/2612/2026-12-20_gaussian-pair-fluctuations-fermi-gas"
+ ],
+ [
+  "仕事関数",
+  "Work function",
+  "金属のフェルミ準位にある電子を真空へ取り出すために必要な最小エネルギーである。",
+  "topic/2612/2026-12-20_disorder-electron-transport-high-entropy-alloys"
+ ],
+ [
+  "四点動的感受率",
+  "Four-point dynamic susceptibility",
+  "一定の時間差を隔てた変化が、異なる場所でどの程度連動するかを集約した量である。",
+  "topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy"
+ ],
+ [
+  "時間分解二光子光電子分光",
+  "Time-resolved two-photon photoemission",
+  "励起光で状態を作り、遅らせた別の光で電子を真空へ取り出す測定。",
+  "topic/2612/2026-12-15_exciton-decay-at-organic-metal-interfaces"
+ ],
+ [
+  "磁気フラストレーション",
+  "Magnetic frustration",
+  "複数の相互作用がそれぞれ好むスピン配列を同時には実現できない状態。",
+  "topic/2612/2026-12-20_hidden-order-honeycomb-lifshitz-magnet"
+ ],
+ [
+  "磁気異方性軸",
+  "Magnetic anisotropy axis",
+  "スピンの向きによって磁気エネルギーが変わるとき、その方向依存性を定める基準軸。",
+  "topic/2612/2026-12-19_magnon-trapping-real-space-quantum-geometry"
+ ],
+ [
+  "磁気多極子",
+  "Magnetic multipole",
+  "電子の磁化分布がもつ角度依存性を、回転に対する変換の仕方に従って分類した量。",
+  "topic/2612/2026-12-20_hidden-order-honeycomb-lifshitz-magnet"
+ ],
+ [
+  "磁気単極子",
+  "Magnetic monopole",
+  "四面体に入るスピンと出るスピンの数が釣り合わないときに生じる、有効な磁荷を持つ欠陥である。",
+  "topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy"
+ ],
+ [
+  "磁区分率",
+  "Domain fraction",
+  "全Niサイトのうち、特定の縞方向の磁区に割り当てられたサイトの割合。",
+  "topic/2612/2026-12-17_resonant-phonons-select-spiral-domains"
+ ],
+ [
+  "自己相関",
+  "Autocorrelation",
+  "ある量の現在の値と過去の値の積から、初めの状態の記憶がどの程度残っているかを測る。",
+  "topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy"
+ ],
+ [
+  "自己束縛",
+  "Self-binding",
+  "外部からの閉じ込めが相殺された方向で、粒子間相互作用により有限サイズの状態が保たれること。",
+  "topic/2612/2026-12-18_self-bound-rotating-molecular-condensates"
+ ],
+ [
+  "実用上の識別可能性",
+  "Practical identifiability",
+  "有限の測定時間と精度の下で、データがパラメータを必要な幅に絞れること。",
+  "topic/2612/2026-12-17_identifying-layers-in-thermal-networks"
+ ],
+ [
+  "弱い新規性と強い新規性",
+  "Weak and strong novelty",
+  "物理・材料同一性の条件を通った新材料を、学習集合に匿名一致があれば弱い新規性、なければ強い新規性と分類する。",
+  "topic/2612/2026-12-16_benchmarking-new-crystal-prototype-discovery"
+ ],
+ [
+  "充填率",
+  "Filling factor",
+  "渦格子では粒子数密度を渦密度で割った比。",
+  "topic/2612/2026-12-18_self-bound-rotating-molecular-condensates"
+ ],
+ [
+  "準安定状態",
+  "Metastable state",
+  "ある状態に長くとどまりながらも、揺らぎを受けると別の状態へ移れる状況をいう。",
+  "topic/2612/2026-12-19_soft-glass-stochastic-equation-recovery"
+ ],
+ [
+  "準古典分子動力学",
+  "Quasiclassical molecular dynamics",
+  "原子の移動を古典的な軌道として追いつつ、初期状態などに量子的な性質の一部を取り入れる計算法。",
+  "topic/2612/2026-12-18_hydrogen-scattering-from-tungsten-surfaces"
+ ],
+ [
+  "晶癖面",
+  "Habit plane",
+  "結晶が成長するとき、周囲の結晶に対して再現性のある向きに発達する代表的な面をいう。",
+  "topic/2612/2026-12-19_precipitate-interface-orientation-selection"
+ ],
+ [
+  "衝突径数",
+  "Impact parameter",
+  "入射する粒子や波束がそのまま直進すると仮定したとき、軌道と散乱中心との横方向の隔たり。",
+  "topic/2612/2026-12-19_magnon-trapping-real-space-quantum-geometry"
+ ],
+ [
+  "乗法雑音",
+  "Multiplicative noise",
+  "系の状態に応じて振幅が変わるランダムな作用をいう。",
+  "topic/2612/2026-12-19_soft-glass-stochastic-equation-recovery"
+ ],
+ [
+  "振幅分布の原子",
+  "Point mass in the amplitude distribution",
+  "確率分布が、ある一つの値に有限の確率を割り当てるとき、その値を原子と呼ぶ。",
+  "topic/2612/2026-12-18_heavy-tailed-forcing-shapes-stationary-distributions"
+ ],
+ [
+  "水素被覆率",
+  "Hydrogen coverage",
+  "表面にある吸着水素の量を、基準とする単層に対する比で表した量で、単位にはMLを用いる。",
+  "topic/2612/2026-12-18_hydrogen-scattering-from-tungsten-surfaces"
+ ],
+ [
+  "整合吸着層",
+  "Commensurate adlayer",
+  "吸着分子が作る周期構造の単位胞を、下地結晶の格子ベクトルの整数の組み合わせで表せる層をいう。",
+  "topic/2612/2026-12-20_benzene-diffusion-on-supported-monolayers"
+ ],
+ [
+  "占有列",
+  "Occupation string",
+  "各軌道に指定した向きのスピンを持つ電子がいれば1、いなければ0と記した列である。",
+  "topic/2612/2026-12-19_spin-projected-orbital-optimized-configuration-interaction"
+ ],
+ [
+  "線形スピン波理論",
+  "Linear spin-wave theory",
+  "平衡方向からのスピンの小さなずれを粒子の生成・消滅演算子で表し、二次までの項を残す近似。",
+  "topic/2612/2026-12-19_magnon-trapping-real-space-quantum-geometry"
+ ],
+ [
+  "選択的配置間相互作用法",
+  "Selected configuration interaction",
+  "多数の行列式のうち重要なものを選び、重ね合わせの係数を求めて電子状態を近似する方法である。",
+  "topic/2612/2026-12-19_spin-projected-orbital-optimized-configuration-interaction"
+ ],
+ [
+  "塑性なだれ",
+  "Plastic avalanche",
+  "力を取り除いても元に戻らない局所的な再配置が連続し、まとまった変形を生む現象をいう。",
+  "topic/2612/2026-12-19_soft-glass-stochastic-equation-recovery"
+ ],
+ [
+  "双極子結合",
+  "Dipolar coupling",
+  "振動に伴う電荷分布の偏りが電場と結び付く作用。",
+  "topic/2612/2026-12-16_flat-band-superconductors-subgap-phase-absorption"
+ ],
+ [
+  "双極子相互作用",
+  "Dipole–dipole interaction",
+  "電気双極子の相対配置によって大きさや符号が変わる長距離相互作用。",
+  "topic/2612/2026-12-18_self-bound-rotating-molecular-condensates"
+ ],
+ [
+  "相関体積",
+  "Correlation volume",
+  "ある観測時間にわたり、変化が互いに関連する自由度の数の尺度である。",
+  "topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy"
+ ],
+ [
+  "相対せん断変形",
+  "Relative shear deformation",
+  "梁全体の横変位の傾きと、内部構造が示す局所的な傾きとの差を表す量である。",
+  "topic/2612/2026-12-21_chiral-granular-beam-wave-dispersion"
+ ],
+ [
+  "束縛エネルギー",
+  "Binding energy",
+  "占有された電子状態がフェルミ準位からどれだけ低い位置にあるかを表すエネルギーである。",
+  "topic/2612/2026-12-20_disorder-electron-transport-high-entropy-alloys"
+ ],
+ [
+  "束縛状態",
+  "Bound state",
+  "励起が限られた領域にとどまり、遠くへ行くほど振幅が減る状態。",
+  "topic/2612/2026-12-19_magnon-trapping-real-space-quantum-geometry"
+ ],
+ [
+  "束縛電荷",
+  "Bound charge",
+  "分極の空間変化に伴う電荷で、分極の発散に負号をつけて求める。",
+  "topic/2612/2026-12-17_resonant-phonons-select-spiral-domains"
+ ],
+ [
+  "速度方程式",
+  "Rate equation",
+  "移動や消滅による人口の増減を時間微分で表す式。",
+  "topic/2612/2026-12-15_exciton-decay-at-organic-metal-interfaces"
+ ],
+ [
+  "多形",
+  "Polymorph",
+  "同じ化学組成で結晶構造が異なる固体。",
+  "topic/2612/2026-12-16_chiral-boron-phosphide-nonlinear-optics"
+ ],
+ [
+  "対数時計",
+  "Logarithmic clock",
+  "固定点に近い状態の距離を使って、緩和にかかった時間を読む関係である。",
+  "topic/2612/2026-12-18_heavy-tailed-forcing-shapes-stationary-distributions"
+ ],
+ [
+  "対破壊しきい値",
+  "Pair-breaking threshold",
+  "凝縮した電子対から二つの準粒子を作るための最小光子エネルギー。",
+  "topic/2612/2026-12-16_flat-band-superconductors-subgap-phase-absorption"
+ ],
+ [
+  "対密度波",
+  "Pair density wave",
+  "電子対の振幅や位相が空間的に変調する状態。",
+  "topic/2612/2026-12-16_altermagnetic-multipoles-charge-and-pairing"
+ ],
+ [
+  "代表体積要素",
+  "Representative volume element",
+  "粒子の集団をひとまとめにして、その力学的な性質を連続体の一点に対応させるための小領域をいう。",
+  "topic/2612/2026-12-21_chiral-granular-beam-wave-dispersion"
+ ],
+ [
+  "代理モデル",
+  "Surrogate model",
+  "高価な参照計算の一部を学習により近似するモデル。",
+  "topic/2612/2026-12-17_carbon-nanotube-chirality-and-transport"
+ ],
+ [
+  "第二高調波発生",
+  "Second-harmonic generation",
+  "周波数が等しい二つの入力電場により、倍の周波数の分極と光が生じる現象。",
+  "topic/2612/2026-12-16_chiral-boron-phosphide-nonlinear-optics"
+ ],
+ [
+  "脱出の左右差",
+  "Asymmetry in left and right escape",
+  "右の標的に先着する確率から左に先着する確率を引いた量である。",
+  "topic/2612/2026-12-19_active-particle-transport-through-soft-obstacles"
+ ],
+ [
+  "単位胞",
+  "Unit cell",
+  "並進によって結晶を繰り返し表現できる基本領域。",
+  "topic/2612/2026-12-17_mattergen2-high-k-dielectrics"
+ ],
+ [
+  "中間散乱関数",
+  "Intermediate scattering function",
+  "ある空間周期で見た粒子の配置が、時間を隔ててもどれだけ似ているかを表す相関関数。",
+  "topic/2612/2026-12-20_benzene-diffusion-on-supported-monolayers"
+ ],
+ [
+  "中心化した平均二乗変位",
+  "Centered mean squared displacement",
+  "各粒子の変位と集団の平均変位との差を二乗して平均した量である。",
+  "topic/2612/2026-12-19_active-particle-transport-through-soft-obstacles"
+ ],
+ [
+  "調和フォノン",
+  "Harmonic phonons",
+  "原子を微小に変位させたときの二次のエネルギー変化から得る固有振動。",
+  "topic/2612/2026-12-16_benchmarking-new-crystal-prototype-discovery"
+ ],
+ [
+  "超伝導秩序パラメータ",
+  "Superconducting order parameter",
+  "電子対の凝縮を表す複素数。",
+  "topic/2612/2026-12-16_flat-band-superconductors-subgap-phase-absorption"
+ ],
+ [
+  "超流動重み",
+  "Superfluid weight",
+  "光学伝導度のゼロ周波数成分を特徴づけ、静的な位相勾配に対する剛性を表す量。",
+  "topic/2612/2026-12-16_flat-band-superconductors-subgap-phase-absorption"
+ ],
+ [
+  "跳躍拡散",
+  "Jump diffusion",
+  "粒子が特定の安定位置の近くにしばらく滞在し、ときどき別の位置へ移る運動をいう。",
+  "topic/2612/2026-12-20_benzene-diffusion-on-supported-monolayers"
+ ],
+ [
+  "直接ギャップ",
+  "Direct band gap",
+  "同じ波数で価電子帯から伝導帯へ移るために必要な最小エネルギー。",
+  "topic/2612/2026-12-16_chiral-boron-phosphide-nonlinear-optics"
+ ],
+ [
+  "直接相関関数",
+  "Direct correlation function",
+  "ある場所の密度変化が別の場所の密度変化と自由エネルギーを通じてどう結び付くかを表す関数である。",
+  "topic/2612/2026-12-19_precipitate-interface-orientation-selection"
+ ],
+ [
+  "通過熱流率",
+  "Heat flow rate",
+  "選んだ出口境界を単位時間に通る熱量で、単位はW。",
+  "topic/2612/2026-12-17_identifying-layers-in-thermal-networks"
+ ],
+ [
+  "停止帯",
+  "Stop band",
+  "特定の周波数範囲に、実数の波数を持つ伝播モードが存在しない状態をいう。",
+  "topic/2612/2026-12-21_chiral-granular-beam-wave-dispersion"
+ ],
+ [
+  "定常確率密度",
+  "Stationary probability density",
+  "同じ条件で観測を続けたとき、各状態が現れる確率の分布が時間によって変わらない場合の密度をいう。",
+  "topic/2612/2026-12-19_soft-glass-stochastic-equation-recovery"
+ ],
+ [
+  "定常分布の台",
+  "Support of a stationary distribution",
+  "状態が正の確率で任意に近づける点の集合である。",
+  "topic/2612/2026-12-18_heavy-tailed-forcing-shapes-stationary-distributions"
+ ],
+ [
+  "伝播ベクトル",
+  "Propagation vector",
+  "単位距離あたりのらせん位相の変化と、その変化が進む方向を表すベクトル。",
+  "topic/2612/2026-12-17_resonant-phonons-select-spiral-domains"
+ ],
+ [
+  "電荷移動とエネルギー移動",
+  "Charge and energy transfer",
+  "界面をまたいで電荷が移る過程と、励起のエネルギーが金側の自由度へ渡る過程。",
+  "topic/2612/2026-12-15_exciton-decay-at-organic-metal-interfaces"
+ ],
+ [
+  "電荷密度波",
+  "Charge density wave",
+  "平均電子密度が空間的に周期変調した状態。",
+  "topic/2612/2026-12-16_altermagnetic-multipoles-charge-and-pairing"
+ ],
+ [
+  "電子・正孔対",
+  "Electron–hole pair",
+  "金属中の電子が占有状態から空いた状態へ移ると、移った電子と元の状態にできた空きが一組生じる。",
+  "topic/2612/2026-12-18_hydrogen-scattering-from-tungsten-surfaces"
+ ],
+ [
+  "凍結不規則性",
+  "Quenched disorder",
+  "障害物の場所を無作為に選び、その後は動かさずに粒子を追う条件である。",
+  "topic/2612/2026-12-19_active-particle-transport-through-soft-obstacles"
+ ],
+ [
+  "凍結流",
+  "Frozen flow",
+  "外力の値を固定したまま運動方程式を解いたときの、状態の時間発展である。",
+  "topic/2612/2026-12-18_heavy-tailed-forcing-shapes-stationary-distributions"
+ ],
+ [
+  "動的不均一性",
+  "Dynamic heterogeneity",
+  "同じ状態にある系でも、場所や観測を始めた時刻によって、局所状態が変わる速さがばらつく性質である。",
+  "topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy"
+ ],
+ [
+  "匿名構造照合",
+  "Anonymous structure matching",
+  "元素間の一貫した再割当てを許し、組成比の型と周期幾何を比較する手続き。",
+  "topic/2612/2026-12-16_benchmarking-new-crystal-prototype-discovery"
+ ],
+ [
+  "特殊準ランダム構造",
+  "Special quasirandom structure",
+  "無秩序な合金で期待される近接原子の組み合わせを、小さな周期構造で近似する方法である。",
+  "topic/2612/2026-12-20_disorder-electron-transport-high-entropy-alloys"
+ ],
+ [
+  "凸包からのエネルギー",
+  "Energy above the convex hull",
+  "同じ組成を競合相の組み合わせで実現したときの参照下限に対する、候補の原子当たりエネルギー超過量。",
+  "topic/2612/2026-12-16_benchmarking-new-crystal-prototype-discovery"
+ ],
+ [
+  "凸包からのエネルギー差",
+  "Energy above the convex hull",
+  "同じ全体組成を作れる競合相の組み合わせのうち、最も低いエネルギーを基準にした差。",
+  "topic/2612/2026-12-17_mattergen2-high-k-dielectrics"
+ ],
+ [
+  "内部ポテンシャル",
+  "Inner potential",
+  "固体内の電子の運動エネルギーを定める基準から真空準位までの段差を表す有効量である。",
+  "topic/2612/2026-12-20_disorder-electron-transport-high-entropy-alloys"
+ ],
+ [
+  "南部・ゴールドストーンモード",
+  "Nambu–Goldstone mode",
+  "凝縮成分の共通位相が空間的に伝わる波。",
+  "topic/2612/2026-12-16_flat-band-superconductors-subgap-phase-absorption"
+ ],
+ [
+  "二次応答テンソル",
+  "Second-order response tensor",
+  "二つの光電場成分と一つの出力成分の組ごとに係数を並べたもの。",
+  "topic/2612/2026-12-16_chiral-boron-phosphide-nonlinear-optics"
+ ],
+ [
+  "二次摂動補正",
+  "Second-order perturbative correction",
+  "近似した状態と他の状態の結合を用いて、取り込めなかった相互作用によるエネルギー変化を二次まで見積もる方法である。",
+  "topic/2612/2026-12-19_spin-projected-orbital-optimized-configuration-interaction"
+ ],
+ [
+  "二次電子収率",
+  "Secondary electron yield",
+  "入射電子1個当たりに試料から放出される低エネルギー電子の平均個数である。",
+  "topic/2612/2026-12-20_disorder-electron-transport-high-entropy-alloys"
+ ],
+ [
+  "入射極角",
+  "Polar angle of incidence",
+  "表面に垂直な法線と入射方向のなす角のうち、垂直入射を0°とする角度。",
+  "topic/2612/2026-12-18_hydrogen-scattering-from-tungsten-surfaces"
+ ],
+ [
+  "濡れ層",
+  "Wetting layer",
+  "基板に接し、立体的な結晶島が成長する前に形成される分子層。",
+  "topic/2612/2026-12-15_exciton-decay-at-organic-metal-interfaces"
+ ],
+ [
+  "熱抵抗",
+  "Thermal resistance",
+  "温度差を熱流率で割った量。",
+  "topic/2612/2026-12-17_identifying-layers-in-thermal-networks"
+ ],
+ [
+  "熱容量",
+  "Heat capacity",
+  "ある部分を単位温度だけ温めるのに必要なエネルギー。",
+  "topic/2612/2026-12-17_identifying-layers-in-thermal-networks"
+ ],
+ [
+  "波数メッシュ",
+  "k-point mesh",
+  "連続的な波数のうち電子のエネルギーを実際に計算する点の集合。",
+  "topic/2612/2026-12-17_carbon-nanotube-chirality-and-transport"
+ ],
+ [
+  "半整合界面",
+  "Semicoherent interface",
+  "二つの結晶の原子配列が局所的にはよく合い、蓄積するずれを界面の転位などで補う境界をいう。",
+  "topic/2612/2026-12-19_precipitate-interface-orientation-selection"
+ ],
+ [
+  "反ヘリカル端状態",
+  "Antihelical edge states",
+  "同じ端、同じ運動量で、反対のスピンを持つ二成分が同方向に進む端状態。",
+  "topic/2612/2026-12-17_zak-topology-in-p-wave-magnets"
+ ],
+ [
+  "反転対称性",
+  "Inversion symmetry",
+  "ある点を原点として全原子を反対側へ移しても、同種原子の配置が一致する性質。",
+  "topic/2612/2026-12-16_chiral-boron-phosphide-nonlinear-optics"
+ ],
+ [
+  "被覆率",
+  "Surface coverage",
+  "表面に吸着している分子の量を、基準となる分子層が完成したときの量との比で表す。",
+  "topic/2612/2026-12-20_benzene-diffusion-on-supported-monolayers"
+ ],
+ [
+  "非弾性平均自由行程",
+  "Inelastic mean free path",
+  "電子が物質中でエネルギーを失う散乱を起こすまでに進む経路長の平均である。",
+  "topic/2612/2026-12-20_disorder-electron-transport-high-entropy-alloys"
+ ],
+ [
+  "非平衡グリーン関数",
+  "Nonequilibrium Green’s function",
+  "電極につながった開放系で、電子の伝わり方を扱う計算法。",
+  "topic/2612/2026-12-17_carbon-nanotube-chirality-and-transport"
+ ],
+ [
+  "微視的慣性",
+  "Microinertia",
+  "小領域の内部で粒子が異なる速度で運動するときに生じる、加速に対する抵抗をいう。",
+  "topic/2612/2026-12-21_chiral-granular-beam-wave-dispersion"
+ ],
+ [
+  "微調整",
+  "Fine-tuning",
+  "事前学習済みのモデルを対象材料のデータでさらに学習させること。",
+  "topic/2612/2026-12-18_force-errors-and-crystal-relaxation"
+ ],
+ [
+  "副格子",
+  "Sublattice",
+  "格子内で繰り返し現れるサイトの組。",
+  "topic/2612/2026-12-17_zak-topology-in-p-wave-magnets"
+ ],
+ [
+  "分割面",
+  "Dividing surface",
+  "二つの結晶のどちらの密度分布を採用するかを空間的に分ける幾何学的な面である。",
+  "topic/2612/2026-12-19_precipitate-interface-orientation-selection"
+ ],
+ [
+  "分散関係",
+  "Dispersion relation",
+  "波の空間的な繰り返しを表す波数と、時間的な繰り返しを表す角周波数との関係である。",
+  "topic/2612/2026-12-21_chiral-granular-beam-wave-dispersion"
+ ],
+ [
+  "分数化",
+  "Fractionalization",
+  "局所的な操作で作った励起が、個別に動ける複数の励起として記述できる現象である。",
+  "topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy"
+ ],
+ [
+  "平均ドリフト速度",
+  "Mean drift velocity",
+  "多数の粒子の符号付き変位を平均し、時間当たりに換算した速度である。",
+  "topic/2612/2026-12-19_active-particle-transport-through-soft-obstacles"
+ ],
+ [
+  "平均初到達時間",
+  "Mean first passage time",
+  "ある場所から出発した粒子が標的に初めて届くまでの時間を平均した量である。",
+  "topic/2612/2026-12-19_active-particle-transport-through-soft-obstacles"
+ ],
+ [
+  "平均場近似",
+  "Mean-field approximation",
+  "多数の粒子が作る場を代表値で置き換え、個々の粒子の運動を求める近似。",
+  "topic/2612/2026-12-20_gaussian-pair-fluctuations-fermi-gas"
+ ],
+ [
+  "平均絶対誤差",
+  "MAE",
+  "予測と基準の差の絶対値を平均した量。",
+  "topic/2612/2026-12-18_force-errors-and-crystal-relaxation"
+ ],
+ [
+  "平均二乗変位",
+  "Mean squared displacement",
+  "変位を二乗してから時間平均した値。",
+  "topic/2612/2026-12-17_resonant-phonons-select-spiral-domains"
+ ],
+ [
+  "平坦バンド",
+  "Flat band",
+  "一粒子エネルギーが運動量によらないバンド。",
+  "topic/2612/2026-12-16_flat-band-superconductors-subgap-phase-absorption"
+ ],
+ [
+  "並進エネルギー損失",
+  "Translational energy loss",
+  "気相に戻った原子が、入射前に比べて並進運動から失ったエネルギー。",
+  "topic/2612/2026-12-18_hydrogen-scattering-from-tungsten-surfaces"
+ ],
+ [
+  "並進拡散係数",
+  "Translational diffusion coefficient",
+  "ランダムな力によって粒子の位置が揺らぐ強さを表す。",
+  "topic/2612/2026-12-19_active-particle-transport-through-soft-obstacles"
+ ],
+ [
+  "並進対称性",
+  "Translational symmetry",
+  "物体の位置を移しても、問題にしている物理量が変わらない性質をいう。",
+  "topic/2612/2026-12-19_precipitate-interface-orientation-selection"
+ ],
+ [
+  "閉じ込め",
+  "Confinement",
+  "励起を遠くへ分離したり、大きな励起を作ったりすることが、エネルギーなどの制約によって抑えられることをいう。",
+  "topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy"
+ ],
+ [
+  "密度ゆらぎの緩和時間",
+  "Density fluctuation relaxation time",
+  "粒子が平衡値より多い、または少ないという偏りが、どの程度の時間保たれるかを表す。",
+  "topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy"
+ ],
+ [
+  "密度行列繰り込み群",
+  "Density matrix renormalization group",
+  "軌道を順に並べ、各区間の量子相関を限られた数の状態で表しながら波動関数を最適化する方法である。",
+  "topic/2612/2026-12-19_spin-projected-orbital-optimized-configuration-interaction"
+ ],
+ [
+  "密度波",
+  "Density wave",
+  "原子の存在密度が空間的に繰り返す様子を、特定の波長と向きをもつ波に分解した一成分をいう。",
+  "topic/2612/2026-12-19_precipitate-interface-orientation-selection"
+ ],
+ [
+  "密度汎関数理論",
+  "Density functional theory",
+  "電子密度に基づいて物質のエネルギーを計算する手法。",
+  "topic/2612/2026-12-18_force-errors-and-crystal-relaxation"
+ ],
+ [
+  "密度包絡",
+  "Density envelope",
+  "渦芯ごとの密度変化をならして得る雲全体の分布。",
+  "topic/2612/2026-12-18_self-bound-rotating-molecular-condensates"
+ ],
+ [
+  "面内運動量移行",
+  "in-plane momentum transfer",
+  "散乱の前後で変わる波数ベクトルのうち、試料表面に平行な成分の差を指す。",
+  "topic/2612/2026-12-20_benzene-diffusion-on-supported-monolayers"
+ ],
+ [
+  "有効障害物剛性",
+  "Effective obstacle stiffness",
+  "粒子が障害物の作用範囲に入り込んだとき、侵入深さに対して反発力がどれだけ増すかを表す。",
+  "topic/2612/2026-12-19_active-particle-transport-through-soft-obstacles"
+ ],
+ [
+  "誘電関数",
+  "Dielectric function",
+  "外から電場を加えたとき、物質中の電荷が再配置して電場をどのように変えるかを表す量である。",
+  "topic/2612/2026-12-20_disorder-electron-transport-high-entropy-alloys"
+ ],
+ [
+  "流動性",
+  "Fluidity",
+  "物質の流れやすさを表す量で、定常流では粘度の逆数に対応する。",
+  "topic/2612/2026-12-19_soft-glass-stochastic-equation-recovery"
+ ],
+ [
+  "量子計量",
+  "Quantum metric",
+  "運動量を少し変えたときにブロッホ状態の軌道構成がどれだけ変わるかを表す量。",
+  "topic/2612/2026-12-16_flat-band-superconductors-subgap-phase-absorption"
+ ],
+ [
+  "励起子同士の消滅",
+  "Exciton–exciton annihilation",
+  "二つの励起子の相互作用により、模型上は対ごとに励起子が一つ減る過程。",
+  "topic/2612/2026-12-15_exciton-decay-at-organic-metal-interfaces"
+ ],
+ [
+  "劣拡散",
+  "Subdiffusion",
+  "粒子の平均二乗変位が時間に比例する通常の拡散より、緩やかに増える運動である。",
+  "topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy"
+ ],
+ [
+  "劣指数分布",
+  "Subexponential distribution",
+  "独立な二つの待ち時間の和が非常に大きくなる確率が、一つの待ち時間の超過確率のほぼ二倍になる分布である。",
+  "topic/2612/2026-12-18_heavy-tailed-forcing-shapes-stationary-distributions"
+ ]
+]

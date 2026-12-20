@@ -1,0 +1,1367 @@
+{
+ "date": "2026-12-18",
+ "items": [
+  {
+   "id": "2612.27237",
+   "title": "Approaching efficiency bounds at maximum power in Carnot cycles",
+   "ja": "カルノーサイクルの最大出力時の効率限界に迫る",
+   "kind": 0
+  },
+  {
+   "id": "2612.27310",
+   "title": "Comprehensive Characterization and Optoelectronic Significance of Ho3+ and Cr3+ Co-doped ZnAl2O4 Spinels",
+   "ja": "Ho³⁺とCr³⁺を共添加したZnAl₂O₄スピネルの総合評価と光電子工学的意義",
+   "kind": 0
+  },
+  {
+   "id": "2612.27316",
+   "title": "Generative Diffusion Surrogate for Atomistic Cyclic Fracture at SiC-SiC Bonded Interfaces",
+   "ja": "SiC接合界面の原子スケールの繰り返し破壊を予測する生成拡散型代理モデル",
+   "kind": 0
+  },
+  {
+   "id": "2612.27319",
+   "title": "Emergent Magnetism at Oxide Interfaces: Insights from XMCD, X-ray Spectroscopy, and Scattering",
+   "ja": "酸化物界面に創発する磁性をXMCD・X線分光・散乱から探る",
+   "kind": 0
+  },
+  {
+   "id": "2612.27341",
+   "title": "Disordered Dirac-Weyl Fermions",
+   "ja": "乱れのあるディラック・ワイルフェルミオン系",
+   "kind": 0
+  },
+  {
+   "id": "2612.27349",
+   "title": "Hysteretic dynamics of nonlinear learning in neural networks",
+   "ja": "ニューラルネットワークの非線形学習におけるヒステリシスを伴うダイナミクス",
+   "kind": 0
+  },
+  {
+   "id": "2612.27353",
+   "title": "Disorder-induced altermagnetism in quantum paramagnets",
+   "ja": "量子常磁性体において乱れが誘起する交替磁性",
+   "kind": 0
+  },
+  {
+   "id": "2612.27373",
+   "title": "Criticality and magnetic excitations in the three-dimensional cubic-block Heisenberg model",
+   "ja": "三次元立方体ブロック・ハイゼンベルク模型の臨界性と磁気励起",
+   "kind": 0
+  },
+  {
+   "id": "2612.27387",
+   "title": "Charge-neutral Collective Modes in Interacting Chern Bands",
+   "ja": "相互作用するチャーンバンドの電荷中性な集団モード",
+   "kind": 0
+  },
+  {
+   "id": "2612.27392",
+   "title": "Strong Andreev spin-photon coupling in planar germanium",
+   "ja": "平面型ゲルマニウムにおけるアンドレーエフスピンと光子の強結合",
+   "kind": 0
+  },
+  {
+   "id": "2612.27410",
+   "title": "Deconfined quantum critical points on the fuzzy sphere: absence of symmetric fixed points in the SO(5) nonlinear sigma model with Wess-Zumino-Witten term",
+   "ja": "ファジー球面上の脱閉じ込め量子臨界点とWZW項をもつSO(5)非線形シグマ模型での対称な固定点の不在",
+   "kind": 0
+  },
+  {
+   "id": "2612.27422",
+   "title": "Mapping the phonon Edelstein and magnetization effects across chiral phonon materials",
+   "ja": "カイラルフォノン材料におけるフォノン・エーデルシュタイン効果と磁化効果のマッピング",
+   "kind": 0
+  },
+  {
+   "id": "2612.27431",
+   "title": "Experimental constraints on the thermodynamic response of quartz at multi-terapascal pressures",
+   "ja": "数テラパスカルの圧力下における石英の熱力学応答への実験的制約",
+   "kind": 0
+  },
+  {
+   "id": "2612.27433",
+   "title": "Evidence of picosecond crystallization in gold",
+   "ja": "金がピコ秒で結晶化することを示す証拠",
+   "kind": 0
+  },
+  {
+   "id": "2612.27444",
+   "title": "Ground-state phases of dilute low-dimensional Bose-Fermi mixtures with three-body interaction",
+   "ja": "三体相互作用をもつ希薄な低次元ボース・フェルミ混合系の基底状態相",
+   "kind": 0
+  },
+  {
+   "id": "2612.27449",
+   "title": "Spin dynamics of the decaying $E_8$ particles",
+   "ja": "崩壊するE₈粒子のスピンダイナミクス",
+   "kind": 0
+  },
+  {
+   "id": "2612.27486",
+   "title": "A combined ab initio and crystal-field approach to high-throughput searches for stable rare-earth magnets",
+   "ja": "第一原理計算と結晶場理論を組み合わせた安定な希土類磁石の高スループット探索",
+   "kind": 0
+  },
+  {
+   "id": "2612.27487",
+   "title": "Unifying pseudogap physics and intertwined orders with tractable coupled-cluster states",
+   "ja": "計算可能な結合クラスター状態を用いた擬ギャップと絡み合う秩序の統一的記述",
+   "kind": 0
+  },
+  {
+   "id": "2612.27507",
+   "title": "Fast numerical methods for solving the Usadel equation",
+   "ja": "ウサデル方程式の高速数値解法",
+   "kind": 0
+  },
+  {
+   "id": "2612.27518",
+   "title": "Comment on \"Endurance beyond 10 billion cycles in wurtzite ferroelectrics by confining nitrogen vacancies\"",
+   "ja": "「窒素空孔を閉じ込めてウルツ鉱型強誘電体で100億回超の耐久性を実現」へのコメント",
+   "kind": 0
+  },
+  {
+   "id": "2612.27519",
+   "title": "Electron localization and near-infrared absorption in WO$_{3-x}$ thin films",
+   "ja": "WO₃₋ₓ薄膜の電子局在と近赤外吸収",
+   "kind": 0
+  },
+  {
+   "id": "2612.27540",
+   "title": "Strict and full derivative expansions at order $O(\\partial^6)$ in the three-dimensional Ising model",
+   "ja": "三次元イジング模型における6階微分までの厳密な微分展開と完全な微分展開",
+   "kind": 0
+  },
+  {
+   "id": "2612.27597",
+   "title": "Configurational clustering before first principles labeling enables compact machine-learning interatomic potential datasets",
+   "ja": "第一原理計算の前に原子配置を分類して機械学習ポテンシャルのデータセットを小型化",
+   "kind": 0
+  },
+  {
+   "id": "2612.27614",
+   "title": "Tuning crista membrane spontaneous curvature through cardiolipin protonation",
+   "ja": "カルジオリピンのプロトン化によるクリステ膜の自発曲率の制御",
+   "kind": 0
+  },
+  {
+   "id": "2612.27622",
+   "title": "A Generative Computational Calculus of Physical Complexity",
+   "ja": "物理的複雑性を記述する生成的な計算体系",
+   "kind": 0
+  },
+  {
+   "id": "2612.27642",
+   "title": "Hollowing transition in shell-trapped dipolar Bose-Einstein condensates",
+   "ja": "殻状トラップ中の双極子ボース・アインシュタイン凝縮体の中空化転移",
+   "kind": 0
+  },
+  {
+   "id": "2612.27683",
+   "title": "Squeezed self-avoiding walks in boxes and tubes",
+   "ja": "箱や管の中に圧縮された自己回避歩行",
+   "kind": 0
+  },
+  {
+   "id": "2612.27731",
+   "title": "Why can SGD prefer flatter minima? A pedagogical toy model",
+   "ja": "確率的勾配降下法はなぜ平坦な極小を選びうるのかを簡単な模型で解説",
+   "kind": 0
+  },
+  {
+   "id": "2612.27740",
+   "title": "Light-induced manipulation of oxygen hybridization in cuprates",
+   "ja": "銅酸化物における酸素の軌道混成の光制御",
+   "kind": 0
+  },
+  {
+   "id": "2612.27800",
+   "title": "SOuPE: a Stevens Operator Utility Package for Everyone",
+   "ja": "スティーブンス演算子を手軽に扱うソフトウェアSOuPE",
+   "kind": 0
+  },
+  {
+   "id": "2612.27811",
+   "title": "Multiscale Binary Collision Approximation Simulators for Radiation Damage and Surface Evolution: Transferable Coupling Paradigms, Dense-Voxel-Free Microstructures, Spectral Topography, and Conservation-Driven Verification",
+   "ja": "放射線損傷と表面発展のマルチスケール二体衝突近似シミュレーターの連成・組織表現・表面解析と保存則による検証",
+   "kind": 0
+  },
+  {
+   "id": "2612.27815",
+   "title": "Universal microscopic picture of Mpemba effects based on microstate comparisons",
+   "ja": "微視状態の比較にもとづくムペンバ効果の普遍的な微視的描像",
+   "kind": 0
+  },
+  {
+   "id": "2612.27828",
+   "title": "Conformal covariance of the Dyson integral on a closed curve",
+   "ja": "閉曲線上のダイソン積分の共形共変性",
+   "kind": 0
+  },
+  {
+   "id": "2612.27873",
+   "title": "Anomalous disappearance of the superconductivity under high pressure in an electron-doped cuprate superconductor Pr$_{1.85}$Ce$_{0.15}$CuO$_4$",
+   "ja": "電子ドープ銅酸化物Pr₁.₈₅Ce₀.₁₅CuO₄で高圧下に生じる異常な超伝導の消失",
+   "kind": 0
+  },
+  {
+   "id": "2612.27912",
+   "title": "Long-Range Non-Heisenberg Interaction between Resonant Magnetic Impurities in Nodal $d$-Wave Superconductors",
+   "ja": "節をもつd波超伝導体中の共鳴磁性不純物間に働く長距離の非ハイゼンベルク型相互作用",
+   "kind": 0
+  },
+  {
+   "id": "2612.27921",
+   "title": "Chiral three-state Potts topological order in a honeycomb qutrit model",
+   "ja": "蜂の巣格子の三準位模型におけるカイラルな3状態ポッツ型トポロジカル秩序",
+   "kind": 0
+  },
+  {
+   "id": "2612.27931",
+   "title": "Toward the thermodynamic limit with twist-conditioned neural network backflow",
+   "ja": "ねじれ境界条件に応じたニューラルネットワークのバックフローで熱力学極限に近づく",
+   "kind": 0
+  },
+  {
+   "id": "2612.27964",
+   "title": "The distribution of shortest path lengths in a class of subcritical configuration-model networks",
+   "ja": "臨界点以下の配置模型ネットワークの一群における最短経路長の分布",
+   "kind": 0
+  },
+  {
+   "id": "2612.27987",
+   "title": "Tabular foundation models for multi-objective Bayesian optimization in materials design",
+   "ja": "材料設計の多目的ベイズ最適化に向けた表形式データの基盤モデル",
+   "kind": 0
+  },
+  {
+   "id": "2612.28045",
+   "title": "Dependence of the band gap in CuO monolayer on Coulomb interactions and magnitude of the hopping integrals",
+   "ja": "CuO単層のバンドギャップがクーロン相互作用とホッピング積分の大きさにどう依存するか",
+   "kind": 0
+  },
+  {
+   "id": "2612.28110",
+   "title": "Quantitative and Parameter-Free Prediction of Virus Diffusion in a Crowded Polymer Solution",
+   "ja": "高分子が密集した溶液中のウイルス拡散を調整パラメータなしで定量予測",
+   "kind": 0
+  },
+  {
+   "id": "2612.28128",
+   "title": "Lattice-vibrational effects on defect formation and dopant-vacancy association in acceptor-doped BaZrO$_3$: a stochastic self-consistent harmonic approximation study",
+   "ja": "アクセプター添加BaZrO₃の欠陥形成と添加元素・空孔の会合への格子振動の効果を確率的自己無撞着調和近似で調べる",
+   "kind": 0
+  },
+  {
+   "id": "2612.28133",
+   "title": "Local Spin Dynamics in the Triangular-Lattice Spin Supersolid Candidate Na$_2$BaCo(PO$_4$)$_2$",
+   "ja": "三角格子スピン超固体候補Na₂BaCo(PO₄)₂の局所スピンダイナミクス",
+   "kind": 0
+  },
+  {
+   "id": "2612.28161",
+   "title": "Exchange couplings of honeycomb Kitaev candidates from first principles: the role of the bridge angle",
+   "ja": "蜂の巣格子キタエフ物質候補の交換結合を第一原理から求める際の架橋角の役割",
+   "kind": 0
+  },
+  {
+   "id": "2612.28208",
+   "title": "A nickel- and molybdenum-lean austenitic stainless steel with enhanced strength and hydrogen resistance",
+   "ja": "強度と耐水素性を高めた低ニッケル・低モリブデンのオーステナイト系ステンレス鋼",
+   "kind": 0
+  },
+  {
+   "id": "2612.28240",
+   "title": "Fabrication of ultra-small magnetic tunnel junctions enabled by electrodeposition",
+   "ja": "電析による超微小磁気トンネル接合の作製",
+   "kind": 0
+  },
+  {
+   "id": "2612.28248",
+   "title": "Pairing-induced anisotropy of interlayer magnetic exchange in a Rashba bilayer",
+   "ja": "ラシュバ二層系で対形成が誘起する層間磁気交換の異方性",
+   "kind": 0
+  },
+  {
+   "id": "2612.28318",
+   "title": "\"Electronic Waterwheels\": Generating Circularly Polarized Phonons by Single Linearly Polarized Light",
+   "ja": "「電子の水車」──単一の直線偏光から円偏光フォノンを生成する",
+   "kind": 0
+  },
+  {
+   "id": "2612.28328",
+   "title": "Universal indirect few-exciton bound states",
+   "ja": "少数の間接励起子が作る普遍的な束縛状態",
+   "kind": 0
+  },
+  {
+   "id": "2612.28397",
+   "title": "Replica approach to top-eigenvalue large deviations: localization transition in diluted Gaussian Wigner matrices",
+   "ja": "最大固有値の大偏差へのレプリカ法の応用と希釈ガウス・ウィグナー行列の局在転移",
+   "kind": 0
+  },
+  {
+   "id": "2612.28448",
+   "title": "Structure-dependent energy transfer of Sm$^{3+}$ in fluoride hosts: A comparative study of K$_2$YF$_5$, LiYF$_4$, and KY$_3$F$_{10}$",
+   "ja": "フッ化物母結晶中のSm³⁺のエネルギー移動と構造の関係をK₂YF₅、LiYF₄、KY₃F₁₀で比較",
+   "kind": 0
+  },
+  {
+   "id": "2612.28451",
+   "title": "Directional spectroscopy of quantum Hall edge correlations",
+   "ja": "量子ホール端の相関を調べる方向分解分光",
+   "kind": 0
+  },
+  {
+   "id": "2612.28458",
+   "title": "High-throughput Density Functional Theory screening of transparent ferromagnets",
+   "ja": "密度汎関数理論による透明強磁性体の高スループット探索",
+   "kind": 0
+  },
+  {
+   "id": "2612.28505",
+   "title": "The influence of AFM ironing on KPFM surface-potential mapping of monolayer \\texorpdfstring{MoS$_2$}{MoS2}",
+   "ja": "単層MoS₂のKPFM表面電位マッピングに対するAFM平坦化処理の影響",
+   "kind": 0
+  },
+  {
+   "id": "2612.28527",
+   "title": "Mode-Selective Raman Polarization Switching in the Layered Mott Insulator VOCl",
+   "ja": "層状モット絶縁体VOClのモード選択的なラマン偏光スイッチング",
+   "kind": 0
+  },
+  {
+   "id": "2612.28535",
+   "title": "Mass-Invariant Transformation of Pinned Divacancy-Interstitial Clusters into Hexagonal {113} Phase in ion implanted and Electron irradiated Si: In situ HRTEM, GPA Study and DFT calculations",
+   "ja": "イオン注入・電子照射Si中の固定された複空孔・格子間原子クラスターから六方晶{113}相への質量不変の転換をその場HRTEM・GPA・DFTで解析",
+   "kind": 0
+  },
+  {
+   "id": "2612.28540",
+   "title": "Architecture-Dependent Interactions and Collective Behavior of Star-Polymer-Like Brushes",
+   "ja": "星型高分子に似たブラシの構造に依存する相互作用と集団挙動",
+   "kind": 0
+  },
+  {
+   "id": "2612.28553",
+   "title": "Precision Projection Quantum Monte Carlo for Finite Molecules and Low-Dimensional Materials",
+   "ja": "有限分子系と低次元材料のための高精度な射影量子モンテカルロ法",
+   "kind": 0
+  },
+  {
+   "id": "2612.28559",
+   "title": "Effects of Orbital Order and Structural Distortions on the Electronic Properties of Altermagnetic CaCrO$_3$",
+   "ja": "交替磁性体CaCrO₃の電子物性に及ぼす軌道秩序と構造歪みの影響",
+   "kind": 0
+  },
+  {
+   "id": "2612.28561",
+   "title": "Analytical study of the Berry curvature and the atomic orbital angular momentum in tight binding models",
+   "ja": "強束縛模型におけるベリー曲率と原子軌道角運動量の解析的研究",
+   "kind": 0
+  },
+  {
+   "id": "2612.28595",
+   "title": "Active particles in a flat channel with soft obstacles manifest a finite current and anomalous diffusion",
+   "ja": "柔らかい障害物がある平坦な流路内の能動粒子が示す有限の流れと異常拡散",
+   "kind": 0
+  },
+  {
+   "id": "2612.28659",
+   "title": "Intrinsic Error Suppression of Two-Qubit Gates between Mobile Spins",
+   "ja": "移動スピン間の2量子ビットゲートに内在する誤差抑制機構",
+   "kind": 0
+  },
+  {
+   "id": "2612.28665",
+   "title": "Fractional Exclusion Statistics in Quantum Holonomy",
+   "ja": "量子ホロノミーにおける分数排他統計",
+   "kind": 0
+  },
+  {
+   "id": "2612.28666",
+   "title": "Fractional Fermi Seas in the One-Dimensional Yang--Gaudin Fermi Gas via Interaction Cycles",
+   "ja": "相互作用を周期的に変えて一次元ヤン・ゴーダン型フェルミ気体に分数フェルミ海を形成する",
+   "kind": 0
+  },
+  {
+   "id": "2612.28676",
+   "title": "Universal charge-density model for predicting the electronic structure of high-pressure materials",
+   "ja": "高圧材料の電子構造を予測する汎用電荷密度モデル",
+   "kind": 0
+  },
+  {
+   "id": "2612.28688",
+   "title": "Breaking Thermodynamic Bounds by a Blind Demon",
+   "ja": "情報をもたない悪魔による熱力学的限界の突破",
+   "kind": 0
+  },
+  {
+   "id": "2612.28707",
+   "title": "Non-Hermitian Anderson Localization on Hyperbolic Lattices",
+   "ja": "双曲格子における非エルミートなアンダーソン局在",
+   "kind": 0
+  },
+  {
+   "id": "2612.28711",
+   "title": "Non Bloch skin effect of graphene ribbons with Tan Bo hopping",
+   "ja": "Tan Boホッピングをもつグラフェンリボンの非ブロッホ表皮効果",
+   "kind": 0
+  },
+  {
+   "id": "2612.28720",
+   "title": "Microscopic origin of contrasting molecular diffusion on atomically flat two-dimensional materials",
+   "ja": "原子レベルで平坦な二次元材料上で分子拡散が異なる微視的な起源",
+   "kind": 0
+  },
+  {
+   "id": "2612.28725",
+   "title": "Energetic basis of preferred interface orientations",
+   "ja": "特定の界面方位が選ばれるエネルギー的要因",
+   "kind": 0
+  },
+  {
+   "id": "2612.28742",
+   "title": "Impurities in squeezed heteronuclear K-Rb quantum droplets",
+   "ja": "圧縮された異種原子K–Rb量子液滴中の不純物",
+   "kind": 0
+  },
+  {
+   "id": "2612.28752",
+   "title": "Equation recovery for a simple soft glass system",
+   "ja": "単純なソフトガラス系の支配方程式の復元",
+   "kind": 0
+  },
+  {
+   "id": "2612.28793",
+   "title": "From local dissipation to spin polarization saturation: The role of interference in chirality-induced spin selectivity",
+   "ja": "局所散逸からスピン偏極の飽和まで、キラリティー誘起スピン選択性における干渉の役割",
+   "kind": 0
+  },
+  {
+   "id": "2612.28796",
+   "title": "Triple junction dynamics and cross-interface grain growth in Cu/Cu direct bonding",
+   "ja": "Cu/Cu直接接合における三重点のダイナミクスと界面を横切る結晶粒成長",
+   "kind": 0
+  },
+  {
+   "id": "2612.28803",
+   "title": "Layer-Number Control of Magnetic Class and Electric Polarization in Layered Magnetoelectrics",
+   "ja": "層状電気磁気物質における磁気点群と電気分極の層数制御",
+   "kind": 0
+  },
+  {
+   "id": "2612.28811",
+   "title": "Landau-level mixing and Pfaffian pairing in multicomponent quantum wells",
+   "ja": "多成分量子井戸におけるランダウ準位混成とパフィアン型対形成",
+   "kind": 0
+  },
+  {
+   "id": "2612.28826",
+   "title": "Spectral Filtering of Triplet Correlations in Rashba Superconducting Quantum Dots",
+   "ja": "ラシュバ型超伝導量子ドットの三重項相関のスペクトル選別",
+   "kind": 0
+  },
+  {
+   "id": "2612.28850",
+   "title": "Gaussian pair fluctuations in an exactly solvable $p$-wave Fermi superfluid",
+   "ja": "厳密に解けるp波フェルミ超流動体におけるガウス対揺らぎ",
+   "kind": 0
+  },
+  {
+   "id": "2612.28917",
+   "title": "Nonreciprocal magnetotransport through unidimensional helical states in crystalline Bismuth Josephson junctions",
+   "ja": "結晶ビスマスのジョセフソン接合における一次元ヘリカル状態を介した非相反磁気輸送",
+   "kind": 0
+  },
+  {
+   "id": "2612.29044",
+   "title": "T center as an optical interface for gate-defined quantum dot spins in silicon",
+   "ja": "シリコン中のゲート定義量子ドットスピンと光を結ぶT中心",
+   "kind": 0
+  },
+  {
+   "id": "2612.29050",
+   "title": "Stepwise Refinement and Label-Free Error Ranking for Kohn-Sham Hamiltonians",
+   "ja": "コーン・シャム・ハミルトニアンの段階的改良と正解ラベルを用いない誤差の順位付け",
+   "kind": 0
+  },
+  {
+   "id": "2612.29056",
+   "title": "Electric and magnetic control of proximity coupling in WSe$_2$/CrI$_3$ heterostructures",
+   "ja": "WSe₂/CrI₃ヘテロ構造における近接結合の電場・磁場制御",
+   "kind": 0
+  },
+  {
+   "id": "2612.29062",
+   "title": "Wigner crystals for WCA-Yukawa fluids",
+   "ja": "WCA・湯川流体のウィグナー結晶",
+   "kind": 0
+  },
+  {
+   "id": "2612.29084",
+   "title": "Brownian gyrator recapitulates thermodynamic operating modes of sensory hair cells",
+   "ja": "感覚有毛細胞の熱力学的な動作様式を再現するブラウン回転子",
+   "kind": 0
+  },
+  {
+   "id": "2612.29094",
+   "title": "Micromorphic Theory for Wave Propagation in One-Dimensional Chiral Beams Incorporating Higher-Order Inertial Terms",
+   "ja": "高次慣性項を取り入れた一次元キラル梁の波動伝播のマイクロモルフィック理論",
+   "kind": 0
+  },
+  {
+   "id": "2612.29097",
+   "title": "Topological magnetization and the energetics of spin skyrmions in moiré Chern bands",
+   "ja": "モアレ・チャーンバンドにおけるトポロジカル磁化とスピンスキルミオンのエネルギー論",
+   "kind": 0
+  },
+  {
+   "id": "2612.29111",
+   "title": "Occupation time statistics and weak ergodicity breaking of geometric Brownian motion",
+   "ja": "幾何ブラウン運動の滞在時間統計と弱いエルゴード性の破れ",
+   "kind": 0
+  },
+  {
+   "id": "2612.29114",
+   "title": "Chiral Phonons Revealed by Scattering Intensity Asymmetry",
+   "ja": "散乱強度の非対称性から明らかになったカイラルフォノン",
+   "kind": 0
+  },
+  {
+   "id": "2612.29128",
+   "title": "Effect of sintering temperature, post annealing and aging treatment on local functional and nano scratch behavior of spark plasma sintered NiTi alloy",
+   "ja": "放電プラズマ焼結NiTi合金の局所機能特性とナノスクラッチ挙動に及ぼす焼結温度・後焼鈍・時効処理の影響",
+   "kind": 0
+  },
+  {
+   "id": "2612.29146",
+   "title": "Gate-controlled reversal of directional transmission in ballistic graphene under a uniform magnetic field",
+   "ja": "一様磁場中のバリスティックグラフェンにおける方向依存透過のゲート制御による反転",
+   "kind": 0
+  },
+  {
+   "id": "2612.29154",
+   "title": "Beyond Activation: The Emergence of Trap-Model Aging in Random Energy Models",
+   "ja": "ランダムエネルギー模型で活性化過程を超えて現れるトラップ模型型のエイジング",
+   "kind": 0
+  },
+  {
+   "id": "2612.29161",
+   "title": "Agnostic detection of phase boundaries via maximum mean discrepancy",
+   "ja": "最大平均差を用いた事前知識に依存しない相境界検出",
+   "kind": 0
+  },
+  {
+   "id": "2612.29178",
+   "title": "Electron localization on open and capped conical frusta in an axial magnetic field",
+   "ja": "軸方向磁場中で開放端または蓋をもつ円錐台上の電子局在",
+   "kind": 0
+  },
+  {
+   "id": "2612.29188",
+   "title": "Hidden Order Near the Spin-1/2 Honeycomb Lifshitz Point in Metallic Ce2Zn17",
+   "ja": "金属Ce₂Zn₁₇におけるスピン1/2蜂の巣格子リフシッツ点近傍の隠れた秩序",
+   "kind": 0
+  },
+  {
+   "id": "2612.29192",
+   "title": "Event-chain Monte Carlo for path-integral quantum mechanics",
+   "ja": "経路積分量子力学のためのイベントチェーン・モンテカルロ法",
+   "kind": 0
+  },
+  {
+   "id": "2612.29195",
+   "title": "Anomalous Coarsening Driven by Spin-Liquid Memory in Kagome Spin Ice",
+   "ja": "カゴメスピンアイスのスピン液体の記憶が駆動する異常な粗大化",
+   "kind": 0
+  },
+  {
+   "id": "2612.29201",
+   "title": "Andreev Hole Spin Qubit",
+   "ja": "アンドレーエフ正孔スピン量子ビット",
+   "kind": 0
+  },
+  {
+   "id": "2612.29220",
+   "title": "First-principles dielectric response and energetic-electron transport in the Fe-Cr-Nb-Zr high-entropy alloy: The role of configurational disorder",
+   "ja": "Fe–Cr–Nb–Zr高エントロピー合金の誘電応答と高エネルギー電子輸送の第一原理解析と配置の乱れの役割",
+   "kind": 0
+  },
+  {
+   "id": "2612.29228",
+   "title": "Out-of-equilibrium entanglement Hamiltonian for free fermions with self-similar dynamics",
+   "ja": "自己相似なダイナミクスをもつ自由フェルミオンの非平衡エンタングルメント・ハミルトニアン",
+   "kind": 0
+  },
+  {
+   "id": "2612.29239",
+   "title": "Effective exchange magnetic field of a spin-asymmetric Anderson impurity",
+   "ja": "スピン非対称なアンダーソン不純物の有効交換磁場",
+   "kind": 0
+  },
+  {
+   "id": "2612.29250",
+   "title": "Optimizing Majorana parity qubits in hybrid quantum-dot-based Kitaev chains",
+   "ja": "ハイブリッド量子ドット型キタエフ鎖におけるマヨラナパリティ量子ビットの最適化",
+   "kind": 0
+  },
+  {
+   "id": "2612.29354",
+   "title": "Search for a gapped $\\mathbb{Z}_2$ spin liquid at the stripe-to-spiral transition of the triangular-lattice $J_1$-$J_2$ Heisenberg antiferromagnet",
+   "ja": "三角格子J₁–J₂ハイゼンベルク反強磁性体の縞状相かららせん相への転移点でギャップをもつZ₂スピン液体を探索",
+   "kind": 0
+  },
+  {
+   "id": "2612.29366",
+   "title": "Trapping and lensing of magnons from real-space quantum geometry",
+   "ja": "実空間の量子幾何によるマグノンの閉じ込めとレンズ効果",
+   "kind": 0
+  },
+  {
+   "id": "2612.29406",
+   "title": "Bridging classically selected and quantum-sampled configuration interaction through spin projection and orbital optimization",
+   "ja": "スピン射影と軌道最適化によって古典選択型と量子サンプリング型の配置間相互作用法をつなぐ",
+   "kind": 0
+  },
+  {
+   "id": "2612.29407",
+   "title": "Broad Hierarchy of Relaxation Times at the Edge of Ergodicity Breaking in the Imbrie Model",
+   "ja": "インブリー模型でエルゴード性が破れる境界に現れる緩和時間の広い階層",
+   "kind": 0
+  },
+  {
+   "id": "2612.29417",
+   "title": "Continuous non-invertible symmetries in the Potts model",
+   "ja": "ポッツ模型の連続的な非可逆対称性",
+   "kind": 0
+  },
+  {
+   "id": "2612.29419",
+   "title": "Squeezing and upconversion with adiabatic guiding-center control",
+   "ja": "案内中心の断熱制御によるスクイージングと周波数上方変換",
+   "kind": 0
+  },
+  {
+   "id": "2612.29426",
+   "title": "Quantum phase-space lithography",
+   "ja": "量子位相空間リソグラフィー",
+   "kind": 0
+  },
+  {
+   "id": "2612.26428",
+   "title": "Exceptional Anomalous Landau Levels in Singular-Flat-Band Lattices",
+   "ja": "特異な平坦バンドをもつ格子の例外的な異常ランダウ準位",
+   "kind": 1
+  },
+  {
+   "id": "2612.27243",
+   "title": "Learning the efficiency landscape of perovskite solar cells from fifty thousand published devices",
+   "ja": "公表された5万個のデバイスからペロブスカイト太陽電池の効率分布を学ぶ",
+   "kind": 1
+  },
+  {
+   "id": "2612.27362",
+   "title": "From Quantum Integrability to Gravity",
+   "ja": "量子可積分性から重力へ",
+   "kind": 1
+  },
+  {
+   "id": "2612.27377",
+   "title": "Landau theory of regularized neural networks: critical exponents and initialization",
+   "ja": "正則化ニューラルネットワークのランダウ理論における臨界指数と初期化",
+   "kind": 1
+  },
+  {
+   "id": "2612.27382",
+   "title": "Absence of Fermionic Strong-to-Weak Symmetry Breaking under Finite Dephasing",
+   "ja": "有限の位相緩和のもとでフェルミオンの強い対称性から弱い対称性への破れが生じないこと",
+   "kind": 1
+  },
+  {
+   "id": "2612.27384",
+   "title": "The Sawtooth Renormalization Group",
+   "ja": "のこぎり波型くりこみ群",
+   "kind": 1
+  },
+  {
+   "id": "2612.27385",
+   "title": "Critical phenomena in flowing holographic superfluids",
+   "ja": "流れのあるホログラフィック超流動体の臨界現象",
+   "kind": 1
+  },
+  {
+   "id": "2612.27460",
+   "title": "RG fixed points from Outer Automorphisms and Goofy Transformations",
+   "ja": "外部自己同型とGoofy変換から得られるくりこみ群の固定点",
+   "kind": 1
+  },
+  {
+   "id": "2612.27564",
+   "title": "An Automated Multi-Source Framework for Constructing Domain-Specific Literature Corpora for AI-Driven Knowledge Extraction",
+   "ja": "AIによる知識抽出に向けて複数の情報源から分野別文献コーパスを自動構築する枠組み",
+   "kind": 1
+  },
+  {
+   "id": "2612.27570",
+   "title": "Learning Shared Crystal-Language Representations through Progressive Alignment",
+   "ja": "段階的な整合による結晶と言語の共通表現の学習",
+   "kind": 1
+  },
+  {
+   "id": "2612.27588",
+   "title": "Hilbert space fragmentation from compatibility of local eigenstates",
+   "ja": "局所固有状態の両立性に起因するヒルベルト空間の断片化",
+   "kind": 1
+  },
+  {
+   "id": "2612.27670",
+   "title": "Efficient Fluctuation-Rescaled Acceptance Criterion for Replica-Exchange Path-Integral Molecular Dynamics",
+   "ja": "レプリカ交換経路積分分子動力学のための揺らぎを再スケールした効率的な採択基準",
+   "kind": 1
+  },
+  {
+   "id": "2612.27781",
+   "title": "Polarization-Resolved Photophysics of Single Silicon Vacancies in 4H-SiC: Photoexcitation Dynamics and All-Optical Thermometry",
+   "ja": "4H-SiC中の単一シリコン空孔の偏光分解光物性と光励起ダイナミクス・全光学式温度計測",
+   "kind": 1
+  },
+  {
+   "id": "2612.27851",
+   "title": "Quantum chaos in two-dimensional constrained systems with subsystem symmetries",
+   "ja": "部分系対称性をもつ二次元拘束系の量子カオス",
+   "kind": 1
+  },
+  {
+   "id": "2612.27875",
+   "title": "Geometrothermodynamics of Intermediate Quantum Statistics",
+   "ja": "中間量子統計の幾何熱力学",
+   "kind": 1
+  },
+  {
+   "id": "2612.27982",
+   "title": "Laser-threshold magnetic readout with metastable spin pairs",
+   "ja": "準安定スピン対を用いたレーザー発振閾値による磁気読み出し",
+   "kind": 1
+  },
+  {
+   "id": "2612.27989",
+   "title": "A glimpse into solid physics via holographic duality",
+   "ja": "ホログラフィック双対性から見る固体物理",
+   "kind": 1
+  },
+  {
+   "id": "2612.28267",
+   "title": "Low-Heating Optical Nanorotation through Internal Eccentricity",
+   "ja": "内部偏心を利用して発熱を抑える光駆動ナノ回転",
+   "kind": 1
+  },
+  {
+   "id": "2612.28408",
+   "title": "Quantum Undercurrents: Hidden Schmidt Circulation in Stationary States",
+   "ja": "量子の底流として定常状態に潜むシュミット循環",
+   "kind": 1
+  },
+  {
+   "id": "2612.28409",
+   "title": "Combining Neural Networks and Physics-Based Analysis for Elemental Identification in X-Ray Fluorescence Spectra",
+   "ja": "ニューラルネットワークと物理モデルを組み合わせた蛍光X線スペクトルの元素同定",
+   "kind": 1
+  },
+  {
+   "id": "2612.28422",
+   "title": "Dislocation cell structures in ductile single crystals: Cells beat Gauss",
+   "ja": "延性単結晶の転位セル構造とガウス分布を超えるセル描像",
+   "kind": 1
+  },
+  {
+   "id": "2612.28487",
+   "title": "Echoes of the Past: Two Modes of Collapse in Quantum Statistical Complexity",
+   "ja": "過去のこだまと量子統計的複雑性における二つの崩壊様式",
+   "kind": 1
+  },
+  {
+   "id": "2612.28549",
+   "title": "Minimizing the sampling budget for cavity-assisted nondestructive atom-number readout using Bayesian inference and unsupervised clustering",
+   "ja": "ベイズ推論と教師なしクラスタリングを用いた共振器支援型非破壊原子数読み出しのサンプル数削減",
+   "kind": 1
+  },
+  {
+   "id": "2612.28721",
+   "title": "From disorder endured to disorder harnessed: the transmission matrix for imaging, quantum optics and computing in complex media",
+   "ja": "乱れを活かす伝送行列の複雑媒質中でのイメージング・量子光学・計算への応用",
+   "kind": 1
+  },
+  {
+   "id": "2612.28723",
+   "title": "Towards more accurate transferable machine-learned interatomic potentials: chemistry-dependent errors in organic liquid thermodynamics",
+   "ja": "高精度で転用可能な機械学習原子間ポテンシャルを目指した有機液体の熱力学量における化学種依存誤差の解析",
+   "kind": 1
+  },
+  {
+   "id": "2612.28770",
+   "title": "Phonon-dressed polaritons in self-hybridized 2D lead-halide perovskite microcrystal cavities",
+   "ja": "自己混成した二次元ハロゲン化鉛ペロブスカイト微結晶共振器のフォノンでドレスされたポラリトン",
+   "kind": 1
+  },
+  {
+   "id": "2612.28782",
+   "title": "Perfect Quantum State Transfer from a Krylov-Space Perspective",
+   "ja": "クリロフ空間の視点から見た完全量子状態転送",
+   "kind": 1
+  },
+  {
+   "id": "2612.28837",
+   "title": "Statistical mechanics of quantum resources in doped Clifford matchgate circuits",
+   "ja": "クリフォード・マッチゲートに他のゲートを混ぜた回路における量子資源の統計力学",
+   "kind": 1
+  },
+  {
+   "id": "2612.28873",
+   "title": "Density-enhanced entanglement protection in the strongly anharmonic continuously monitored Bose-Hubbard model",
+   "ja": "連続測定下の強非調和ボース・ハバード模型における密度増加による量子もつれの保護",
+   "kind": 1
+  },
+  {
+   "id": "2612.28959",
+   "title": "Charge-Conserving Full Eigenstate Thermalization Hypothesis",
+   "ja": "電荷保存を満たす完全な固有状態熱化仮説",
+   "kind": 1
+  },
+  {
+   "id": "2612.28991",
+   "title": "Metastable-state lifetimes in Jaynes-Cummings amplitude bistability",
+   "ja": "ジェインズ・カミングス模型の振幅双安定性と準安定状態の寿命",
+   "kind": 1
+  },
+  {
+   "id": "2612.28995",
+   "title": "Multi-Timescale Thermal Doyle-Fuller-Newman Model of LiFePO4 4680 Cells for Dynamic Loads from Milliseconds to Hours",
+   "ja": "ミリ秒から時間単位の動的負荷に対応するLiFePO₄系4680型電池の多時間スケール熱連成DFNモデル",
+   "kind": 1
+  },
+  {
+   "id": "2612.29058",
+   "title": "Coherent-core simulation of interacting fermionic dynamics",
+   "ja": "相互作用するフェルミオンのダイナミクスのコヒーレントコア・シミュレーション",
+   "kind": 1
+  },
+  {
+   "id": "2612.29098",
+   "title": "Using gauge freedom to remove spurious resonances in path-integral simulations of vibrational spectra in condensed-phase systems",
+   "ja": "凝縮相の振動スペクトルの経路積分シミュレーションでゲージ自由度を利用して偽の共鳴を除く",
+   "kind": 1
+  },
+  {
+   "id": "2612.29166",
+   "title": "Quantum Thermal States Are Globally Markov at Any Temperature",
+   "ja": "量子熱状態は任意の温度で大域的なマルコフ性をもつ",
+   "kind": 1
+  },
+  {
+   "id": "2612.29232",
+   "title": "Pump-probing of the self-tuning nonlinear bound states in the continuum",
+   "ja": "連続スペクトル中の自己調整型非線形束縛状態をポンプ・プローブ法で調べる",
+   "kind": 1
+  },
+  {
+   "id": "2612.29234",
+   "title": "The Page curve in a random pure Gaussian model",
+   "ja": "ランダムな純粋ガウス状態模型のページ曲線",
+   "kind": 1
+  },
+  {
+   "id": "2612.29315",
+   "title": "Structure constants in conformal field theories from entanglement bootstrap",
+   "ja": "量子もつれブートストラップから求める共形場理論の構造定数",
+   "kind": 1
+  },
+  {
+   "id": "2612.29316",
+   "title": "Optimal learning of quantum spin chains at any temperature",
+   "ja": "任意の温度における量子スピン鎖の最適学習",
+   "kind": 1
+  },
+  {
+   "id": "2612.29324",
+   "title": "Complete classification of distance-hereditary graphs and graph states: Local complementation orbits and entanglement classes",
+   "ja": "距離遺伝グラフとグラフ状態の完全分類と局所補グラフ操作の軌道・量子もつれのクラス",
+   "kind": 1
+  },
+  {
+   "id": "2612.29331",
+   "title": "Classification of quantum codes from symmetry and duality",
+   "ja": "対称性と双対性による量子符号の分類",
+   "kind": 1
+  },
+  {
+   "id": "2612.29365",
+   "title": "Toward scalable quantum-classical auxiliary-field quantum Monte Carlo: The role of trial state quality",
+   "ja": "量子・古典ハイブリッド補助場量子モンテカルロ法の大規模化における試行状態の質の役割",
+   "kind": 1
+  },
+  {
+   "id": "2612.29371",
+   "title": "The Thermodynamic Value of Prediction with Quantum Memory",
+   "ja": "量子メモリーによる予測の熱力学的価値",
+   "kind": 1
+  },
+  {
+   "id": "2612.29433",
+   "title": "Imaging spin-glass formation one flip at a time",
+   "ja": "スピン反転を一つずつ追ってスピングラスの形成を可視化する",
+   "kind": 1
+  },
+  {
+   "id": "2612.29436",
+   "title": "Neither Hermitian nor Markovian: memory and exceptional points in exact post-selected quantum dynamics",
+   "ja": "厳密な事後選択量子ダイナミクスにおける非エルミート性・非マルコフ性と記憶・例外点",
+   "kind": 1
+  },
+  {
+   "id": "2612.29440",
+   "title": "Algebraic structures from lattice surgery on Hopf-algebra surface codes",
+   "ja": "ホップ代数表面符号の格子手術が生む代数構造",
+   "kind": 1
+  },
+  {
+   "id": "2406.18028",
+   "title": "Plasmonic polarization sensing of electrostatic superlattice potentials",
+   "ja": "プラズモンの偏光を用いた静電超格子ポテンシャルの検出",
+   "kind": 2
+  },
+  {
+   "id": "2407.15801",
+   "title": "Selection pressure/Noise driven cooperative behaviour in the thermodynamic limit of repeated games",
+   "ja": "繰り返しゲームの熱力学極限で選択圧と雑音が駆動する協力行動",
+   "kind": 2
+  },
+  {
+   "id": "2409.07816",
+   "title": "Unveiling the 5f electron hybridization process in the antiferromagnetic heavy-fermion superconductor UPd$_2$Al$_3$ via ARPES and Time-resolved PES",
+   "ja": "反強磁性重い電子超伝導体UPd₂Al₃の5f電子の混成過程をARPESと時間分解光電子分光で解明",
+   "kind": 2
+  },
+  {
+   "id": "2409.20493",
+   "title": "Uniform sampling of random graphs with degree and centrality constraints",
+   "ja": "次数と中心性に制約を課したランダムグラフの一様サンプリング",
+   "kind": 2
+  },
+  {
+   "id": "2507.10247",
+   "title": "Practical Crystallography with a Transmission Electron Microscope",
+   "ja": "透過電子顕微鏡を用いた実践結晶学",
+   "kind": 2
+  },
+  {
+   "id": "2507.18056",
+   "title": "Anomalous increasing super reflectance in chiral matter",
+   "ja": "キラル物質で異常に増大する超反射率",
+   "kind": 2
+  },
+  {
+   "id": "2507.18862",
+   "title": "Active particles in power-law potentials: steady state distributions and shape transitions",
+   "ja": "べき乗ポテンシャル中の能動粒子の定常分布と形状転移",
+   "kind": 2
+  },
+  {
+   "id": "2509.09669",
+   "title": "Strong-to-Weak Symmetry Breaking Phases in Steady States of Quantum Operations",
+   "ja": "量子操作の定常状態における強い対称性から弱い対称性への破れを伴う相",
+   "kind": 2
+  },
+  {
+   "id": "2509.15992",
+   "title": "A stochastic heat engine driven using a nonlinear protocol",
+   "ja": "非線形プロトコルで駆動する確率熱機関",
+   "kind": 2
+  },
+  {
+   "id": "2511.02127",
+   "title": "Exact Equilibrium Mapping and Critical Dissipation in Rapidly Switched Two-Bath Systems",
+   "ja": "二つの熱浴を高速に切り替える系における平衡系への厳密な写像と臨界散逸",
+   "kind": 2
+  },
+  {
+   "id": "2511.09639",
+   "title": "Nonequilibrium probes of quantum geometry in gapless systems",
+   "ja": "ギャップレス系の量子幾何を探る非平衡プローブ",
+   "kind": 2
+  },
+  {
+   "id": "2511.13176",
+   "title": "Stochasticity-induced non-Hermitian skin criticality",
+   "ja": "確率性が誘起する非エルミート表皮効果の臨界性",
+   "kind": 2
+  },
+  {
+   "id": "2511.17088",
+   "title": "Semiclassical approach to electron hydrodynamics: Odd viscosity and cross-tensor coefficients",
+   "ja": "電子流体力学への半古典的アプローチと奇粘性・交差テンソル係数",
+   "kind": 2
+  },
+  {
+   "id": "2511.22723",
+   "title": "Inferring Surface Slip in Active Colloids from Flow Fields Using Physics-Informed Neural Networks",
+   "ja": "物理情報ニューラルネットワークを用いて流れ場から能動コロイドの表面すべりを推定する",
+   "kind": 2
+  },
+  {
+   "id": "2601.03352",
+   "title": "Interlayer Charge-Transfer Ferroelectric Fluctuations as a Pairing Mechanism in van der Waals Superconductors",
+   "ja": "ファンデルワールス超伝導体の対形成機構としての層間電荷移動に伴う強誘電揺らぎ",
+   "kind": 2
+  },
+  {
+   "id": "2601.13274",
+   "title": "Structure and Memory Control Self-Diffusion in Active Matter",
+   "ja": "能動物質の自己拡散を支配する構造と記憶",
+   "kind": 2
+  },
+  {
+   "id": "2603.09247",
+   "title": "Ab initio simulation of the first-order proton-ordering transition in water ice",
+   "ja": "氷における一次のプロトン秩序化転移の第一原理シミュレーション",
+   "kind": 2
+  },
+  {
+   "id": "2603.10948",
+   "title": "Programmable Reduced-Density-Matrix Quantum Monte Carlo Framework",
+   "ja": "プログラム可能な縮約密度行列量子モンテカルロ法の枠組み",
+   "kind": 2
+  },
+  {
+   "id": "2603.15123",
+   "title": "High-field magnetotropic signatures of spin and orbital-current magnetism",
+   "ja": "スピンと軌道電流による磁性が強磁場下の磁気回転応答に残す特徴",
+   "kind": 2
+  },
+  {
+   "id": "2603.17788",
+   "title": "Hamiltonian Monte Carlo enhanced by Exact Diagonalization",
+   "ja": "厳密対角化によるハミルトニアン・モンテカルロ法の改良",
+   "kind": 2
+  },
+  {
+   "id": "2603.21969",
+   "title": "Visualizing spin-polarization of an altermagnet KV$_2$Se$_2$O via spin-selective tunneling",
+   "ja": "スピン選択トンネル効果による交替磁性体KV₂Se₂Oのスピン偏極の可視化",
+   "kind": 2
+  },
+  {
+   "id": "2603.26847",
+   "title": "Topologically quantized macroscopic attractor states in hydrated DNA",
+   "ja": "水和DNAにおけるトポロジカルに量子化された巨視的アトラクター状態",
+   "kind": 2
+  },
+  {
+   "id": "2604.05222",
+   "title": "Valley polarization of chiral excitonic bound states induced by band geometry",
+   "ja": "バンド幾何が誘起するカイラルな励起子束縛状態のバレー偏極",
+   "kind": 2
+  },
+  {
+   "id": "2604.13751",
+   "title": "Probing the real-space density of spin-entangled electrons",
+   "ja": "スピンがもつれた電子の実空間密度を探る",
+   "kind": 2
+  },
+  {
+   "id": "2604.19356",
+   "title": "A nanoscale all-magnonic stochastic multiplier",
+   "ja": "マグノンのみで動作するナノスケールの確率乗算器",
+   "kind": 2
+  },
+  {
+   "id": "2605.13166",
+   "title": "Structural, electronic, and optical properties of hexagonal GeSn from density functional theory",
+   "ja": "密度汎関数理論から求めた六方晶GeSnの構造・電子・光学特性",
+   "kind": 2
+  },
+  {
+   "id": "2605.19404",
+   "title": "Reduced-Density-Matrix Formalism of the Projective Truncation Approximation of Equation of Motion",
+   "ja": "運動方程式の射影打ち切り近似に対する縮約密度行列形式",
+   "kind": 2
+  },
+  {
+   "id": "2605.23765",
+   "title": "Evidence of a Hybridized Topological State in Weyl Semimetal/Topological Insulator Mn$_{3+x}$Sn$_{1-x}$/Bi$_{0.85}$Sb$_{0.15}$ Heterostructures",
+   "ja": "ワイル半金属とトポロジカル絶縁体の積層系Mn₃₊ₓSn₁₋ₓ/Bi₀.₈₅Sb₀.₁₅で混成したトポロジカル状態を示す証拠",
+   "kind": 2
+  },
+  {
+   "id": "2606.16536",
+   "title": "Vortex-core size and quantum geometry in flat-band superconductors",
+   "ja": "平坦バンド超伝導体における渦芯の大きさと量子幾何",
+   "kind": 2
+  },
+  {
+   "id": "2606.30591",
+   "title": "Microfabricated Au and bilayer Au/graphene platelets for levitation experiments",
+   "ja": "浮揚実験用に微細加工した金薄片と金・グラフェン二層薄片",
+   "kind": 2
+  },
+  {
+   "id": "2607.16515",
+   "title": "Stroboscopic stability of a Floquet chiral spin liquid beyond the folding frequency",
+   "ja": "折り畳み周波数を超えた領域でのフロケ・カイラルスピン液体のストロボスコピックな安定性",
+   "kind": 2
+  },
+  {
+   "id": "2608.08568",
+   "title": "Heat and mass transport in a three-dimensional mesoscale odd fluid",
+   "ja": "三次元メソスケール奇流体における熱輸送と物質輸送",
+   "kind": 2
+  },
+  {
+   "id": "2608.13761",
+   "title": "From suspensions to porous multilayers: microstructure formation and particle packing in drying colloidal films",
+   "ja": "懸濁液から多孔質多層膜へ、コロイド膜の乾燥中の微細構造形成と粒子充填",
+   "kind": 2
+  },
+  {
+   "id": "2609.00915",
+   "title": "Element priors and target support shape chemical transfer in materials graph networks",
+   "ja": "元素の事前情報と目的変数の分布範囲が材料グラフネットワークの化学系間の転移に及ぼす影響",
+   "kind": 2
+  },
+  {
+   "id": "2609.04955",
+   "title": "Nuclear quantum effects in the thermal conductivity of solid hydrogen",
+   "ja": "固体水素の熱伝導率における原子核の量子効果",
+   "kind": 2
+  },
+  {
+   "id": "2609.26431",
+   "title": "Linear and nonlinear active microrheology of viscous, viscoelastic, and elastic media: A fluid particle dynamics approach",
+   "ja": "流体粒子ダイナミクス法による粘性・粘弾性・弾性媒質の線形および非線形能動マイクロレオロジー",
+   "kind": 2
+  },
+  {
+   "id": "2609.29053",
+   "title": "Optimal pairing of ordering errors in resonant disordered chains",
+   "ja": "共鳴する乱れた鎖における順序誤差の最適な対形成",
+   "kind": 2
+  },
+  {
+   "id": "2609.37436",
+   "title": "Phase separation, morphology, and metastability in the three-dimensional active Potts model",
+   "ja": "三次元能動ポッツ模型の相分離・形態・準安定性",
+   "kind": 2
+  },
+  {
+   "id": "2610.27798",
+   "title": "Accelerating real-time hybrid-functional calculations with learned ACE and symmetry-based FFT reuse",
+   "ja": "学習したACEと対称性を利用したFFTの再利用による実時間ハイブリッド汎関数計算の高速化",
+   "kind": 2
+  },
+  {
+   "id": "2610.36782",
+   "title": "Spatially Selective Exciton-Phonon Coupling in Moiré Superlattices",
+   "ja": "モアレ超格子における空間選択的な励起子・フォノン結合",
+   "kind": 2
+  },
+  {
+   "id": "2611.00895",
+   "title": "Radiofrequency plasma spheroidization of lightweight complex concentrated superalloy Al10Nb20Ta15Ti30V5Zr20",
+   "ja": "軽量多元濃厚超合金Al₁₀Nb₂₀Ta₁₅Ti₃₀V₅Zr₂₀の高周波プラズマ球状化",
+   "kind": 2
+  },
+  {
+   "id": "2611.03616",
+   "title": "Inhomogeneous Synthetic Fluxes in Optical Lattices",
+   "ja": "光格子中の不均一な合成磁束",
+   "kind": 2
+  },
+  {
+   "id": "2611.07131",
+   "title": "Exact magnetic ground states and competing interlayer exchanges in layered kagome magnets",
+   "ja": "層状カゴメ磁石の厳密な磁気基底状態と競合する層間交換相互作用",
+   "kind": 2
+  },
+  {
+   "id": "2611.21609",
+   "title": "Double quantum dots as dynamical impurities in one-dimensional transport: Resonant reflection and nonmonotonic transmission",
+   "ja": "一次元輸送における動的な不純物としての二重量子ドットと共鳴反射・非単調な透過",
+   "kind": 2
+  },
+  {
+   "id": "2611.22020",
+   "title": "Frame Based Inelasticity for Fracture in Anisotropic Media",
+   "ja": "異方性媒質の破壊を記述する座標枠にもとづく非弾性モデル",
+   "kind": 2
+  },
+  {
+   "id": "2612.02204",
+   "title": "Spectral gap, stability, and $\\mathbb{Z}_2$ topological order for isotropic and anisotropic triangular-lattice quantum dimer models",
+   "ja": "等方的・異方的な三角格子量子ダイマー模型のスペクトルギャップ・安定性・Z₂トポロジカル秩序",
+   "kind": 2
+  },
+  {
+   "id": "2612.07161",
+   "title": "Finite-time thermodynamics of an autonomous Maxwell refrigerator with sequential thermal contacts",
+   "ja": "順次熱接触する自律型マクスウェル冷凍機の有限時間熱力学",
+   "kind": 2
+  },
+  {
+   "id": "2612.07421",
+   "title": "InvDesTool: A Toolkit for Inverse Design of Inorganic Crystals",
+   "ja": "無機結晶の逆設計ツールキットInvDesTool",
+   "kind": 2
+  },
+  {
+   "id": "2612.15348",
+   "title": "Freezing and thermalization of quantum membrane states in dipolar Rydberg arrays",
+   "ja": "双極子相互作用をもつリュードベリ原子配列中の量子膜状態の凍結と熱化",
+   "kind": 2
+  },
+  {
+   "id": "2612.16146",
+   "title": "Topological Non-Ergodic H-Bridge and Lock-In/Lock-Out Transitions Based on Boltzmann's Kinetic Framework: Nonvolatile Glass in Configuration Space",
+   "ja": "ボルツマンの運動論にもとづくトポロジカルな非エルゴード的Hブリッジとロックイン・ロックアウト転移、および配置空間の不揮発性ガラス",
+   "kind": 2
+  },
+  {
+   "id": "2612.17134",
+   "title": "Correlated disorder as the microscopic mechanism of subgap absorption in superconductors",
+   "ja": "超伝導体のギャップ内吸収の微視的機構としての相関した乱れ",
+   "kind": 2
+  },
+  {
+   "id": "2612.18905",
+   "title": "$^{229}$Th Nuclear Transition in CaF$_2$: Inhomogeneous Broadening, Linear Quadrupole Stark Effect and Site Symmetry Identification",
+   "ja": "CaF₂中の²²⁹Thの核遷移における不均一広がり、線形四重極シュタルク効果とサイト対称性の同定",
+   "kind": 2
+  },
+  {
+   "id": "2612.21702",
+   "title": "Beyond Elo: A Game-Theoretic Chess Rating System with Skill-Dependent Draw Propensity",
+   "ja": "棋力に依存する引き分けの傾向を取り入れたゲーム理論にもとづくチェスのレーティング方式",
+   "kind": 2
+  },
+  {
+   "id": "2612.23546",
+   "title": "Concentration Fluctuations in Free Diffusion with Buoyancy",
+   "ja": "浮力を伴う自由拡散における濃度揺らぎ",
+   "kind": 2
+  },
+  {
+   "id": "2612.24789",
+   "title": "A fermionic $^{171}$Yb clock-magic microscope enabled by matter-wave refocusing",
+   "ja": "物質波の再集束を利用したフェルミ粒子¹⁷¹Ybの時計遷移用魔法波長顕微鏡",
+   "kind": 2
+  },
+  {
+   "id": "2503.13671",
+   "title": "Non-Bloch Edge Dynamics of Non-Hermitian Systems",
+   "ja": "非エルミート系の非ブロッホ端ダイナミクス",
+   "kind": 2
+  },
+  {
+   "id": "2505.06597",
+   "title": "Exploring L2-Phase Transitions on Error Landscapes",
+   "ja": "誤差地形におけるL2相転移の探索",
+   "kind": 2
+  },
+  {
+   "id": "2604.06122",
+   "title": "REM universality for linear random energy",
+   "ja": "線形ランダムエネルギーにおけるランダムエネルギー模型の普遍性",
+   "kind": 2
+  },
+  {
+   "id": "2606.07275",
+   "title": "Quantum critical properties of non-Hermitian XY models with magnetic field",
+   "ja": "磁場中の非エルミートXY模型の量子臨界特性",
+   "kind": 2
+  },
+  {
+   "id": "2606.07757",
+   "title": "REM universality and Poisson-Dirichlet Gibbs weights for linear random energy",
+   "ja": "線形ランダムエネルギーにおけるREMの普遍性とポアソン・ディリクレ型ギブス重み",
+   "kind": 2
+  },
+  {
+   "id": "2606.10032",
+   "title": "Collective drift and pinning in active rotator networks with Kuramoto coupling and mixed-sign feedback disorder",
+   "ja": "蔵本結合と正負が混在する不規則なフィードバックをもつ能動回転子ネットワークの集団ドリフトとピン止め",
+   "kind": 2
+  },
+  {
+   "id": "2606.19339",
+   "title": "Quantum solitons and their quantum walks in transmon arrays",
+   "ja": "トランズモン配列中の量子ソリトンとその量子ウォーク",
+   "kind": 2
+  },
+  {
+   "id": "2607.24937",
+   "title": "Resolving Structure in Prethermal Floquet Dynamics with Precision Quantum Computation",
+   "ja": "高精度量子計算で熱化前のフロケダイナミクスの構造を解明",
+   "kind": 2
+  },
+  {
+   "id": "2608.00920",
+   "title": "Analysis of Conjectural Improvements to Minkowski's Lower Bound on the Sphere Packing Density",
+   "ja": "球充填密度に対するミンコフスキーの下界の改良予想の解析",
+   "kind": 2
+  },
+  {
+   "id": "2608.19761",
+   "title": "Krylov tomography and finite-uncertainty certification of exceptional-point dynamics",
+   "ja": "クリロフトモグラフィーと有限の不確かさのもとでの例外点ダイナミクスの検証",
+   "kind": 2
+  },
+  {
+   "id": "2608.20737",
+   "title": "Restoring heat flow in strongly coupled non-equilibrium devices",
+   "ja": "強結合非平衡デバイスにおける熱流の回復",
+   "kind": 2
+  },
+  {
+   "id": "2609.29271",
+   "title": "Full-frequency GW from Cayley-transformed self-energy moments",
+   "ja": "ケイリー変換した自己エネルギーのモーメントから求める全周波数GW法",
+   "kind": 2
+  },
+  {
+   "id": "2610.09685",
+   "title": "How Good Is DFT for Solid-Liquid Interfaces? A Comparison With the Random-Phase Approximation for Water on Graphene",
+   "ja": "固液界面でのDFTの精度をグラフェン上の水についてランダム位相近似と比較",
+   "kind": 2
+  },
+  {
+   "id": "2611.05471",
+   "title": "Topological Chirality Reversals in Dephased Quantum Walks",
+   "ja": "位相緩和を伴う量子ウォークにおけるトポロジカルなキラリティー反転",
+   "kind": 2
+  },
+  {
+   "id": "2611.23049",
+   "title": "Two reversals in the block-level entropy production of language models: sentence order and generation order",
+   "ja": "言語モデルのブロック単位のエントロピー生成で起こる文順と生成順の二つの反転",
+   "kind": 2
+  },
+  {
+   "id": "2612.07481",
+   "title": "Gate-based Majorana braiding: Quantum simulation and top-transmon proposal",
+   "ja": "ゲートによるマヨラナ粒子の組みひもの量子シミュレーションとトップトランズモンの提案",
+   "kind": 2
+  },
+  {
+   "id": "2612.25936",
+   "title": "Global Markovianity of Two-Dimensional Quantum Gibbs States: Quasi-Locality of Quantum Belief Propagation and Its Limitations",
+   "ja": "二次元量子ギブス状態の大域的マルコフ性と量子確率伝播の準局所性・限界",
+   "kind": 2
+  },
+  {
+   "id": "2612.26790",
+   "title": "An optically pumped spin hexadecapole in diamond",
+   "ja": "ダイヤモンド中で光ポンピングにより生成したスピン十六極子",
+   "kind": 2
+  }
+ ]
+}

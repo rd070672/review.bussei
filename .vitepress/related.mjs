@@ -1,3 +1,5 @@
+import {classify} from './research.mjs'
+import points from './key-points.json' with {type:'json'}
 import { readFileSync } from 'node:fs'
 import { entriesFromHome } from './home-articles.mjs'
 import { articleFields } from './fields.mjs'
@@ -42,29 +44,20 @@ function describe({ slug, title, source }) {
   const keywords = new Set(weights.keys())
   for (const term of terms(prose)) weights.set(term, Math.min(12, (weights.get(term) ?? 0) + 1))
   const fields = articleFields(slug, source).map(field => field.id)
-  return { slug, title, primary, journal, references, fields, weights, keywords, prose }
+  return { slug, title, primary, journal, references, fields, weights, keywords, topics:classify(source) }
 }
 
-// Extract a complete sentence that uses the terms shared by the two reviews.
-function excerpt(article, other) {
-  let best = '', score = -1
-  const titleTerms = new Set(terms(article.title))
-  for (const [sentence] of article.prose.matchAll(/[^。\n]+。/g)) {
-    if (sentence.length < 28 || sentence.length > 96 || /[<>{}$\\|\x60#*]|[\[\]：]|^\d{4}\.\d{4}|https?:|図\s*\d|表\s*\d|arXiv:|Fig\.|この|その|彼ら|上記|以下|前述|本論文|本研究|同図|[?？]/i.test(sentence)) continue
-    if (/^(?:特に|結果|こうした|他方|最後に|[ (（]|図|表\s|模式図|第[一二三四五六七八九十0-9]|すなわち|これ|それ|この|その|そこ|ここ|さらに|また|しかし|つまり|一方|したがって|例えば|たとえば|ただし|だが|ところが|次に|本稿|本記事|彼ら|注目論文|主論文|前者|後者|」|）|、)/.test(sentence)) continue
-    if (['「」', '（）', '()'].some(([l, r]) => sentence.split(l).length !== sentence.split(r).length)) continue
-    let value = 0
-    for (const word of new Set(terms(sentence))) {
-      if (titleTerms.has(word)) value += 2
-      value += 18 * (other.weights.get(word) ?? 0)
-    }
-    value /= Math.sqrt(sentence.length)
-    if (value > score) {
-      best = sentence
-      score = value
-    }
-  }
-  return best
+// Describe the relationship or the main finding, never a mid-paragraph sentence.
+function excerpt(article,other){
+ const finding=points[article.slug]?.[0]
+ if(finding&&finding.length<=100)return finding
+ const {material,method,quantity}=article.topics
+ const shared=[...material,...method,...quantity].filter(k=>Object.values(other.topics).some(v=>Array.isArray(v)&&v.includes(k)))
+ if(shared.length)return '共通のテーマ　'+[...new Set(shared)].slice(0,3).join('・')
+ const items=[material[0],method[0],quantity[0]].filter(Boolean)
+ if(items.length)return '対象と手法　'+items.join('・')
+ const fields=articleFields(article.slug).map(f=>f.name)
+ return '関連分野　'+fields.join('・')
 }
 
 export function selectRelated(entries, { links = {}, summaries = {} } = {}) {

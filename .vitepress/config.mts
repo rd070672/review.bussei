@@ -7,9 +7,11 @@ function originalUpdate(page, date) {
   if (date && (!page.lastUpdated || first.has(page.lastUpdated))) page.lastUpdated = Date.parse(date + 'T00:00:00+09:00')
 }
 import dates from './theme/dates.json'
+import published from './published.json'
 import { fileURLToPath, URL } from 'node:url'
 import { defineConfig } from 'vitepress'
 import { fields, renderArticle, siteOrigin } from './fields.mjs'
+import { exploreArticle, saveResearch } from './research.mjs'
 import { groupHomeArticles } from './home-articles.mjs'
 import { addRelated, relatedArticles } from './related.mjs'
 import { mathRendering } from './math-cache.mjs'
@@ -38,10 +40,11 @@ export default defineConfig(withEnglish({
       math.config?.(md)
       md.core.ruler.before('block', 'home-articles', (state) => {
         if (state.env.relativePath === 'index.md' && state.env.frontmatter?.layout === 'home') {
-          state.src = groupHomeArticles(state.src)
+          state.src = groupHomeArticles(state.src, published).replace(/^### (\d+)年(\d+)月(\d+)日更新$/gm,
+            (_, y, m, d) => '### 記事公開日 ' + y + '-' + m.padStart(2,'0') + '-' + d.padStart(2,'0'))
         } else if (/^(topic|focus)\//.test(state.env.relativePath ?? '')) {
           const slug = state.env.relativePath.replace(/\.md$/, '')
-          state.src = addRelated(renderArticle(state.src, slug), relatedArticles().get(slug))
+          state.src = addRelated(renderArticle(exploreArticle(state.src, slug), slug), relatedArticles().get(slug))
         }
       })
     },
@@ -53,6 +56,14 @@ export default defineConfig(withEnglish({
 
   transformPageData(page) {
     originalUpdate(page, dates.updated[page.relativePath])
+    if (/^(topic|focus)\//.test(page.relativePath)) {
+      page.frontmatter.lastUpdated = false
+      const first = published[page.relativePath.replace(/\.md$/, '')]
+      if (page.lastUpdated) {
+        const updated = new Date(page.lastUpdated + 9 * 3600000).toISOString().slice(0,10)
+        if (!first || updated > first) page.frontmatter.reviewUpdated = updated
+      }
+    }
   },
   transformHead({ pageData }) {
     if (pageData.isNotFound || pageData.relativePath === '404.md') return []
@@ -66,7 +77,7 @@ export default defineConfig(withEnglish({
     ]
   },
 
-  buildEnd: math.buildEnd,
+  async buildEnd(site) { await math.buildEnd(site); saveResearch(site) },
 
   head: [
     ['script', {}, analyticsScript(siteOrigin)],
@@ -107,13 +118,14 @@ export default defineConfig(withEnglish({
     },
     outline: { label: '目次' },
     docFooter: { prev: '前の記事', next: '次の記事' },
-    lastUpdated: { text: '最終更新' },
+    lastUpdated: { text: '最終更新日', formatOptions: {year:'numeric', month:'2-digit', day:'2-digit', timeZone:'Asia/Tokyo'} },
     sidebarMenuLabel: '記事一覧',
     returnToTopLabel: 'ページ上部へ',
     darkModeSwitchLabel: '表示モード',
     nav: [
       { text: 'ホーム', link: '/' },
       { text: '最新記事', link: '/#recent' },
+      { text: '論文を探す', link: '/explore' },
       {
         text: '分野別記事',
         activeMatch: '^/fields/',
@@ -147,25 +159,25 @@ export default defineConfig(withEnglish({
           { text: "鉄硫黄クラスターの電子状態計算を変えるスピン射影と軌道最適化", link: '/topic/2612/2026-12-19_spin-projected-orbital-optimized-configuration-interaction' },
           { text: "析出物の界面はなぜ特定の向きを選ぶのか", link: '/topic/2612/2026-12-19_precipitate-interface-orientation-selection' },
           { text: "スピンを傾けずにマグノンを閉じ込める実空間の量子幾何", link: '/topic/2612/2026-12-19_magnon-trapping-real-space-quantum-geometry' },
-          { text: "ソフトガラスの塑性なだれを時系列から読み解く　予測できる確率方程式は一つに決まるか", link: '/topic/2612/2026-12-19_soft-glass-stochastic-equation-recovery' },
+          { text: "ソフトガラスの塑性なだれを時系列から読み解く――予測できる確率方程式は一つに決まるか", link: '/topic/2612/2026-12-19_soft-glass-stochastic-equation-recovery' },
           { text: "柔らかい障害物が生む平均流と異常拡散", link: '/topic/2612/2026-12-19_active-particle-transport-through-soft-obstacles' },
         ]},
         { text: '2026-12-18', collapsed: false, items: [
           { text: "水素で覆われたタングステンでは水素原子はどこで跳ね返るか", link: '/topic/2612/2026-12-18_hydrogen-scattering-from-tungsten-surfaces' },
           { text: "まれに長く続く外力がつくる定常分布のピーク・端・裾", link: '/topic/2612/2026-12-18_heavy-tailed-forcing-shapes-stationary-distributions' },
           { text: "スピンアイスの緩和のばらつきから磁気単極子を読む", link: '/topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy' },
-          { text: "粒子を減らしても縮まない渦格子　高速回転する分子凝縮体の自己束縛", link: '/topic/2612/2026-12-18_self-bound-rotating-molecular-condensates' },
+          { text: "粒子を減らしても縮まない渦格子――高速回転する分子凝縮体の自己束縛", link: '/topic/2612/2026-12-18_self-bound-rotating-molecular-condensates' },
           { text: "力の予測を改善しても結晶構造がずれるのはなぜか", link: '/topic/2612/2026-12-18_force-errors-and-crystal-relaxation' },
         ]},
         { text: '2026-12-17', collapsed: false, items: [
           { text: "温度応答から熱の通り道は何段まで分かるか", link: '/topic/2612/2026-12-17_identifying-layers-in-thermal-networks' },
-          { text: "MatterGen2は高誘電率材料をどこまで設計できたか　260の候補と79の結晶構造型", link: '/topic/2612/2026-12-17_mattergen2-high-k-dielectrics' },
+          { text: "MatterGen2は高誘電率材料をどこまで設計できたか――260の候補と79の結晶構造型", link: '/topic/2612/2026-12-17_mattergen2-high-k-dielectrics' },
           { text: "単層ヨウ化ニッケルの磁区を選ぶテラヘルツ格子振動", link: '/topic/2612/2026-12-17_resonant-phonons-select-spiral-domains' },
           { text: "炭素ナノチューブ569種で調べる巻き方と電気の流れ", link: '/topic/2612/2026-12-17_carbon-nanotube-chirality-and-transport' },
           { text: "二次元p波磁性体のZak位相と同じ向きに進む逆スピン端状態", link: '/topic/2612/2026-12-17_zak-topology-in-p-wave-magnets' },
         ]},
         { text: '2026-12-16', collapsed: false, items: [
-          { text: "五角形を積む順序が光電流を変える　極性を持たないリン化ホウ素の結晶対称性", link: '/topic/2612/2026-12-16_chiral-boron-phosphide-nonlinear-optics' },
+          { text: "五角形を積む順序が光電流を変える――極性を持たないリン化ホウ素の結晶対称性", link: '/topic/2612/2026-12-16_chiral-boron-phosphide-nonlinear-optics' },
           { text: "交替磁性の多極子は引力模型でどのような電荷秩序と対秩序になるか", link: '/topic/2612/2026-12-16_altermagnetic-multipoles-charge-and-pairing' },
           { text: "結晶生成モデルは未知の原子配列をどれだけ見つけられるか", link: '/topic/2612/2026-12-16_benchmarking-new-crystal-prototype-discovery' },
           { text: "平坦バンド超伝導体のギャップ内光吸収を生む位相振動", link: '/topic/2612/2026-12-16_flat-band-superconductors-subgap-phase-absorption' },
@@ -174,7 +186,7 @@ export default defineConfig(withEnglish({
           { text: "金電極上の分子膜で励起子はどう消えるか―励起子同士の消滅と界面への拡散", link: '/topic/2612/2026-12-15_exciton-decay-at-organic-metal-interfaces' },
         ]},
         { text: '2026-12-14', collapsed: false, items: [
-          { text: "平衡データなしで磁化の揺らぎを再現できるか　くりこみ群で学ぶ格子場の生成", link: '/topic/2612/2026-12-14_generative-sampling-with-functional-renormalization' },
+          { text: "平衡データなしで磁化の揺らぎを再現できるか――くりこみ群で学ぶ格子場の生成", link: '/topic/2612/2026-12-14_generative-sampling-with-functional-renormalization' },
           { text: "軽水素を吸蔵したNi–Cu多層膜の異常発熱をどう読むか", link: '/topic/2612/2026-12-14_NiCu-hydrogen-excess-heat' },
         ]},
       ]},

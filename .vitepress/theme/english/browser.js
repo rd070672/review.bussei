@@ -97,7 +97,6 @@ function activate(){
    while(nodes.nextNode()){
      const text=nodes.currentNode
      if(text.parentElement.closest('code,pre')&&!Object.hasOwn(source,text.data))continue
-     if(text.parentElement.closest('.VPHero .actions')&&['About','Latest'].includes(text.data))continue
      if(Object.hasOwn(source,text.data)&&!text.parentElement.closest(exclude))text.data=source[text.data]
    }
    delete window.__BUSSEI_EN__.originals
@@ -109,7 +108,18 @@ function activate(){
    }
    edited.clear()
    paint(app)
+   for(const link of app.querySelectorAll('main p a,main li a')){
+     const before=link.previousSibling,after=link.nextSibling
+     if(before?.nodeType===3&&/[a-zA-Z.,]$/.test(before.data)&&/^[a-zA-Z]/.test(link.textContent))before.data+=' '
+     if(after?.nodeType===3&&/^[a-zA-Z]/.test(after.data)&&/[a-zA-Z]$/.test(link.textContent))after.data=' '+after.data
+   }
    const title=app.querySelector('main h1')?.textContent.replace(/\u200b/g,'').trim()
+   if(title)for(const link of app.querySelectorAll('.article-share-x,.article-meta .share-x')){
+     const intent=new URL(link.href)
+     intent.searchParams.set('text',title)
+     intent.searchParams.set('url',currentOrigin+location.pathname)
+     link.href=intent.href
+   }
    const trail=app.querySelector('.bussei-trail')
    if(title&&trail?.lastChild?.nodeType===3)trail.lastChild.data=' / '+title
    for(const el of app.querySelectorAll('.article-written time[datetime]')){

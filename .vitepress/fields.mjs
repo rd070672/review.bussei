@@ -4,6 +4,9 @@ import assigned from './article-fields.json' with { type: 'json' }
 import journals from './journals.json' with { type: 'json' }
 import arxivDates from './arxiv-dates.json' with { type: 'json' }
 
+import published from './published.json' with { type: 'json' }
+import points from './key-points.json' with { type: 'json' }
+
 export const siteOrigin = 'https://review.bussei.jp'
 
 // IDs stay stable in URLs, while names are shared by menus and badges.
@@ -147,13 +150,26 @@ export function renderArticle(source, slug) {
   let content = article
   if (written) {
     const [, bullet, year, month, day] = written
-    const iso = [year, month.padStart(2, '0'), day.padStart(2, '0')].join('-')
+    const iso = published[slug] || [year, month.padStart(2, '0'), day.padStart(2, '0')].join('-')
     // arXiv dates are UTC. Never substitute the review date for a missing submission date.
     content = submitted
-      ? article.replace(written[0], (bullet ?? '') + '投稿日：' + submitted + (bullet ? '' : '  '))
+      ? article.replace(written[0], (bullet ?? '') + 'arXiv 投稿日：' + submitted + (bullet ? '' : '  '))
       : article.replace(written[0] + '\n', '')
-    date = `<span class="article-written">執筆日：<time datetime="${iso}">${year}/${Number(month)}/${Number(day)}</time></span>`
+    date = `<span class="article-written">${published[slug] ? '記事公開日' : '執筆日'}：<time datetime="${iso}">${iso}</time></span>`
   }
   const byline = `<div class="article-byline">${date}${title ? shareOnX(title, slug) : ''}</div>`
-  return content.replace('<ArticleHeart />', byline + '\n\n<ArticleHeart />')
+  const rows = points[slug] ?? conclusionLines(source)
+  const summary = rows.length ? '\n\n<aside class="findings">\n\n**この記事でわかること**\n\n' +
+    rows.map(line => '- ' + line).join('\n') + '\n\n</aside>\n' : ''
+  return content.replace('<ArticleHeart />', byline + '\n\n<ArticleHeart />' + summary)
+}
+
+// Older articles can use complete sentences from their own conclusion.
+// Skip references, equations, headings, sentence fragments and questions.
+function conclusionLines(source) {
+  const section = source.split(/^## (?:\d+[.．]\s*)?(?:総括|まとめ|結論)[^\n]*$/m)[1]?.split(/^## /m)[0]
+  if (!section) return []
+  const rows = section.split(/\n\s*\n/).map(p => p.trim().split(/(?<=。)/)[0])
+    .filter(line => /^[\p{L}0-9「]/u.test(line) && line.endsWith('。') && !/[\n<>$*\[\]#]/.test(line) && line.length >= 18 && line.length <= 110)
+  return rows.length >= 3 ? rows.slice(0, 3) : []
 }

@@ -29,14 +29,21 @@ export function renderLinks(entries) {
   }).join('\n')
 }
 
-export function groupHomeArticles(source) {
-  const entries = entriesFromHome(source)
+export function groupHomeArticles(source, published = {}) {
+  const entries = entriesFromHome(source).map(entry => {
+    const first = published[entry.slug]
+    if (!first) return entry
+    const [year, month, day] = first.split('-').map(Number)
+    const heading = year+'年'+month+'月'
+    return {...entry, month:heading, date:'### '+heading+day+'日更新'}
+  })
   const months = new Map()
   for (const entry of entries.slice(RECENT_COUNT)) {
     if (!months.has(entry.month)) months.set(entry.month, [])
     months.get(entry.month).push(entry)
   }
   const sections = [
+    '<div class="explore-links"><a href="/explore">物質・手法・測定量で探す</a><a href="/explore#arxiv">arXiv 新着論文をすべて見る</a></div>\n',
     '<details id="recent" class="recent-articles" open>',
     '<summary>最新記事</summary>\n',
     renderLinks(entries.slice(0, RECENT_COUNT))

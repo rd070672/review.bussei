@@ -34,25 +34,25 @@ hero:
 - [鉄硫黄クラスターの電子状態計算を変えるスピン射影と軌道最適化](topic/2612/2026-12-19_spin-projected-orbital-optimized-configuration-interaction)
 - [析出物の界面はなぜ特定の向きを選ぶのか](topic/2612/2026-12-19_precipitate-interface-orientation-selection)
 - [スピンを傾けずにマグノンを閉じ込める実空間の量子幾何](topic/2612/2026-12-19_magnon-trapping-real-space-quantum-geometry)
-- [ソフトガラスの塑性なだれを時系列から読み解く　予測できる確率方程式は一つに決まるか](topic/2612/2026-12-19_soft-glass-stochastic-equation-recovery)
+- [ソフトガラスの塑性なだれを時系列から読み解く――予測できる確率方程式は一つに決まるか](topic/2612/2026-12-19_soft-glass-stochastic-equation-recovery)
 - [柔らかい障害物が生む平均流と異常拡散](topic/2612/2026-12-19_active-particle-transport-through-soft-obstacles)
 
 ### 2026年12月18日更新
 - [水素で覆われたタングステンでは水素原子はどこで跳ね返るか](topic/2612/2026-12-18_hydrogen-scattering-from-tungsten-surfaces)
 - [まれに長く続く外力がつくる定常分布のピーク・端・裾](topic/2612/2026-12-18_heavy-tailed-forcing-shapes-stationary-distributions)
 - [スピンアイスの緩和のばらつきから磁気単極子を読む](topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy)
-- [粒子を減らしても縮まない渦格子　高速回転する分子凝縮体の自己束縛](topic/2612/2026-12-18_self-bound-rotating-molecular-condensates)
+- [粒子を減らしても縮まない渦格子――高速回転する分子凝縮体の自己束縛](topic/2612/2026-12-18_self-bound-rotating-molecular-condensates)
 - [力の予測を改善しても結晶構造がずれるのはなぜか](topic/2612/2026-12-18_force-errors-and-crystal-relaxation)
 
 ### 2026年12月17日更新
 - [温度応答から熱の通り道は何段まで分かるか](topic/2612/2026-12-17_identifying-layers-in-thermal-networks)
-- [MatterGen2は高誘電率材料をどこまで設計できたか　260の候補と79の結晶構造型](topic/2612/2026-12-17_mattergen2-high-k-dielectrics)
+- [MatterGen2は高誘電率材料をどこまで設計できたか――260の候補と79の結晶構造型](topic/2612/2026-12-17_mattergen2-high-k-dielectrics)
 - [単層ヨウ化ニッケルの磁区を選ぶテラヘルツ格子振動](topic/2612/2026-12-17_resonant-phonons-select-spiral-domains)
 - [炭素ナノチューブ569種で調べる巻き方と電気の流れ](topic/2612/2026-12-17_carbon-nanotube-chirality-and-transport)
 - [二次元p波磁性体のZak位相と同じ向きに進む逆スピン端状態](topic/2612/2026-12-17_zak-topology-in-p-wave-magnets)
 
 ### 2026年12月16日更新
-- [五角形を積む順序が光電流を変える　極性を持たないリン化ホウ素の結晶対称性](topic/2612/2026-12-16_chiral-boron-phosphide-nonlinear-optics)
+- [五角形を積む順序が光電流を変える――極性を持たないリン化ホウ素の結晶対称性](topic/2612/2026-12-16_chiral-boron-phosphide-nonlinear-optics)
 - [交替磁性の多極子は引力模型でどのような電荷秩序と対秩序になるか](topic/2612/2026-12-16_altermagnetic-multipoles-charge-and-pairing)
 - [結晶生成モデルは未知の原子配列をどれだけ見つけられるか](topic/2612/2026-12-16_benchmarking-new-crystal-prototype-discovery)
 - [平坦バンド超伝導体のギャップ内光吸収を生む位相振動](topic/2612/2026-12-16_flat-band-superconductors-subgap-phase-absorption)
@@ -61,7 +61,7 @@ hero:
 - [金電極上の分子膜で励起子はどう消えるか―励起子同士の消滅と界面への拡散](topic/2612/2026-12-15_exciton-decay-at-organic-metal-interfaces)
 
 ### 2026年12月14日更新
-- [平衡データなしで磁化の揺らぎを再現できるか　くりこみ群で学ぶ格子場の生成](topic/2612/2026-12-14_generative-sampling-with-functional-renormalization)
+- [平衡データなしで磁化の揺らぎを再現できるか――くりこみ群で学ぶ格子場の生成](topic/2612/2026-12-14_generative-sampling-with-functional-renormalization)
 - [軽水素を吸蔵したNi–Cu多層膜の異常発熱をどう読むか](topic/2612/2026-12-14_NiCu-hydrogen-excess-heat)
 
 ### 2026年6月9日更新

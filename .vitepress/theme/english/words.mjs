@@ -6,11 +6,13 @@ function pieces(s){
 }
 function makeEnglish(dict,missing=()=>{},found=()=>{}){
  function phrase(key){
+   if(key.match(/^arXiv 投稿日：/))return key.replace('arXiv 投稿日：','Submitted to arXiv · ')
+   if(key.match(/^記事公開日 \d{4}-/))return key.replace('記事公開日','Published')
    if(key==='DOI：')return 'DOI · '
    if(!japanese.test(key))return key==='Favorite'?'Favorites':key
    if(key.startsWith('/ '))return '/ '+translate(key.slice(2))
    let m
-   if(m=key.match(/^記事更新 (\d{4}-\d\d-\d\d)$/))return 'Updated '+m[1]
+   if(m=key.match(/^記事更新日? (\d{4}-\d\d-\d\d)$/))return 'Updated '+m[1]
    if(m=key.match(/^(\d+) 記事$/))return m[1]+' articles'
    if(m=key.match(/^(\d{4})年(\d+)月$/))return ['January','February','March','April','May','June','July','August','September','October','November','December'][+m[2]-1]+' '+m[1]
    if(m=key.match(/^(.+?) · 配位数 (\d+)$/))return m[1]+' · Coordination number '+m[2]
