@@ -23,7 +23,17 @@ html[lang=en] .vp-doc h1 {text-wrap:balance;line-height:1.2}
  .bussei-language {margin-right:6px;font-size:11px}
  .bussei-strip > div {gap:clamp(5px,1.9vw,12px);width:calc(100% - 20px)}
  .bussei-strip > div > a {font-size:12px}
- .bussei-strip > div > a:first-child {margin-right:0;font-size:15px}
+ .bussei-strip > div > a:first-child {position:relative;margin-right:10px;font-size:15px}
+ .bussei-strip > div > a:first-child::after {
+   content:"";
+   position:absolute;
+   right:calc(-5px - .9vw);
+   width:1px;
+   height:14px;
+   background:var(--vp-c-text-2);
+   opacity:.75;
+   pointer-events:none;
+ }
  html[lang=en] .VPHomeHero .tagline {font-size:clamp(14px,3.95vw,20px);max-width:100%}
  html[lang=en] .VPHomeHero .actions {flex-wrap:wrap}
  html[lang=en] .VPHomeHero .VPButton {min-width:unset;padding-inline:12px;font-size:13px}
