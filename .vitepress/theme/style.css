@@ -255,7 +255,7 @@
     inset: 0;
     z-index: -1;
     pointer-events: none;
-    background: url('./images/blue-ring-v2.webp') 64% center / cover no-repeat;
+    background: url('./images/blue-ring.png') 64% center / cover no-repeat;
     opacity: var(--article-image-opacity);
   }
 }

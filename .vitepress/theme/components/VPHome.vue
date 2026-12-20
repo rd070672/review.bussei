@@ -25,7 +25,7 @@ import { VPHomeHero } from 'vitepress/theme'
   background:
     linear-gradient(180deg, rgb(0 3 18 / 65%), transparent 18%, transparent 76%, #101010),
     linear-gradient(90deg, rgb(0 3 18 / 68%) 18%, transparent 62%),
-    #010415 url('../images/blue-ring-v2.webp') 64% center / cover no-repeat;
+    #010415 url('../images/blue-ring.png') 64% center / cover no-repeat;
 }
 @media (max-width: 1300px) {
   .home-hero-background {
@@ -33,7 +33,7 @@ import { VPHomeHero } from 'vitepress/theme'
     background:
       linear-gradient(180deg, #010415 18%, transparent 37%, transparent 80%, #101010),
       linear-gradient(90deg, rgb(0 3 18 / 72%) 20%, transparent 64%),
-      #010415 url('../images/blue-ring-v2.webp') 58% bottom / auto 82% no-repeat;
+      #010415 url('../images/blue-ring.png') 58% bottom / auto 82% no-repeat;
   }
 }
 @media (max-width: 959px) {
@@ -48,7 +48,8 @@ import { VPHomeHero } from 'vitepress/theme'
 
     background:
       linear-gradient(180deg, #010415b0 0%, #01041588 44%, transparent 85%, #101010),
-      #010415 url('../images/home-mobile.webp') center center / cover no-repeat;
+      linear-gradient(90deg, #010415cc, #01041573 65%, transparent 95%),
+      #010415 url('../images/home-mobile.webp') 87% center / cover no-repeat;
   }
 }
 .home-hero-background :deep(.VPHomeHero) {
