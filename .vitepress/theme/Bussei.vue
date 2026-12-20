@@ -10,14 +10,14 @@ const locale = computed(() => page.value.relativePath.startsWith('en/'))
 const switchPath = computed(() => {
   const path = '/' + page.value.relativePath.replace(/^(?:en\/)?/, '').replace(/(?:^|\/)index\.md$/, m => m.startsWith('/') ? '/' : '').replace(/\.md$/, '')
   const list = articles[address(current.value).slice(0, -1)]
-  if (!locale.value && list && /^\/(?:topic|focus|calc|exp|sys|data|lab|elem|other)\//.test(path) && !list.includes(path)) return '/en/'
+  if (!locale.value && list && /^\/(?:topic|focus|calc|exp|sys|data|lab|elem|other)\//.test(path) && !list.includes(path)) return null
   return locale.value ? path : '/en' + path
 })
 function switchLanguage(event) {
   if (event.currentTarget) event.currentTarget.href = switchPath.value + location.search + location.hash
 }
 const sites = ['Bussei','Review','Notes','Tools','Data & AI']
-const current = computed(() => site.value.title.split(' |')[0])
+const current = computed(() => site.value.title.split(' |')[0].replace(/^Bussei\.jp$/, 'Bussei'))
 const address = name => 'https://' + (name === 'Bussei' ? '' : (name==='Data & AI'?'ai':name.toLowerCase())+'.') + 'bussei.jp/'
 const slug = computed(() => frontmatter.value.articleLink || '/' + page.value.relativePath.replace(/^tool-/, 'tools/').replace(/\.md$/, ''))
 const related = computed(() => links[slug.value.replace(/^\/en\//, '/').replace(/\/index$/, '')] || [])
@@ -30,7 +30,8 @@ const related = computed(() => links[slug.value.replace(/^\/en\//, '/').replace(
       </a>
       <span class="bussei-controls">
         <span class="bussei-language" translate="no">
-          <a :href="switchPath" target="_self" :hreflang="locale?'ja':'en'" :aria-label="locale?'日本語':'English'" @click="switchLanguage">
+          <span v-if="!switchPath" class="unavailable" title="この記事は日本語のみです">JP | <span>EN 未翻訳</span></span>
+          <a v-else :href="switchPath" target="_self" :hreflang="locale?'ja':'en'" :aria-label="locale?'日本語':'English'" @click="switchLanguage">
             <span :class="{active:!locale}">JP</span><span aria-hidden="true"> | </span><span :class="{active:locale}">EN</span>
           </a>
         </span>
@@ -44,6 +45,17 @@ const related = computed(() => links[slug.value.replace(/^\/en\//, '/').replace(
       </span>
     </div>
   </nav>
+  <footer v-else-if="area==='footer'" class="site-links">
+    <nav aria-label="サイト情報">
+      <a href="https://bussei.jp/about">運営者情報</a>
+      <a href="https://bussei.jp/privacy">プライバシー</a>
+      <a href="https://bussei.jp/contact">お問い合わせ</a>
+    </nav>
+    <nav aria-label="関連サイト">
+      <a v-for="name in sites" :key="name" :href="address(name)">{{ name==='Bussei'?'Bussei.jp':name }}</a>
+    </nav>
+    <small>© 2026– Bussei.jp. All rights reserved.</small>
+  </footer>
   <nav v-else-if="area==='trail'" class="bussei-trail" aria-label="パンくず">
     <a href="https://bussei.jp/">Bussei.jp</a>
     <template v-if="current!=='Bussei'"> / <a href="/">{{ current }}</a></template>

@@ -3,7 +3,7 @@
 .bussei-language .active { color:var(--vp-c-brand-1);font-weight:750 }
 .bussei-language a:hover { text-decoration:underline }
 html[lang=en] .VPHomeHero .tagline { text-wrap:balance; line-height:1.4 }
-html[lang=en] :is(.bussei-frame,.vp-doc,.VPHome,.bussei-trail) :is(h1,h2,h3,h4,button,label,th,summary,a) {overflow-wrap:anywhere}
+html[lang=en] :is(.bussei-frame,.vp-doc,.VPHome,.bussei-trail) :is(h1,h2,h3,h4,button,label,th,summary,a) {word-break:normal;overflow-wrap:break-word}
 html[lang=en] :is(.lab-list,.tool-list) strong {line-height:1.3}
 html[lang=en] .VPNavBarMenuLink,html[lang=en] .VPNavBarMenuGroup .text {white-space:nowrap}
 html[lang=en] .VPSidebarItem .text {line-height:1.4}
@@ -60,7 +60,6 @@ html[lang=en] .vp-doc h1 {text-wrap:balance;line-height:1.2}
 html[lang=en] .directory .how a {display:inline-block; margin-left:.3em}
 html[lang=en] .directory .how {text-wrap:pretty}
 html[lang=en] .directory .find input {min-width:0}
-html[lang=en] .VPDoc .vp-doc :is(a,strong,em,code):not(.header-anchor) { margin-inline:.11em }
 html[lang=en] .VPDoc .vp-doc .header-anchor {overflow-wrap:normal}
 @media(max-width:560px){
  html[lang=en] .series-entrance .VPHome .VPHero .tagline,
@@ -87,3 +86,38 @@ html[lang=en] #新着記事 .day:not(:has(li a:not([data-japanese]))),
 html[lang=en] #recent ul:not(:has(a:not([data-japanese]))) {display:none !important}
 html[lang=en] #recent h3:has(+ ul li:first-child a[data-japanese]) {display:none}
 html[lang=en] .vp-doc a[data-japanese] {text-decoration-style:dotted}
+
+/* English titles need room for full words, particularly in narrow columns. */
+html[lang=en] :is(.VPDoc,.VPHome,.bussei-frame) :is(h1,h2,h3,h4,.headline,.related-title,.title,.tagline) {
+  text-wrap:balance;
+  word-break:normal;
+  letter-spacing:normal;
+  hyphens:manual;
+}
+html[lang=en] :is(.VPDoc,.VPHome,.bussei-frame) :is(p,li,td,.description,.related-description) {
+  text-wrap:pretty;
+  word-break:normal;
+}
+html[lang=en] .vp-doc :is(p,li,td) {overflow-wrap:break-word}
+html[lang=en] .vp-doc :is(a[href^="http"],code) {overflow-wrap:anywhere}
+html[lang=en] .VPDoc .vp-doc :is(h1,h2,h3,h4) {line-height:1.25}
+html[lang=en] .VPHome .portal :is(.entry .headline,.instruments .meta,.field,.landing p) {
+  display:block;
+  white-space:normal;
+  overflow:visible;
+  -webkit-line-clamp:unset;
+  letter-spacing:normal;
+  text-wrap:pretty;
+}
+html[lang=en] .VPHome .portal .meta {flex-wrap:wrap;row-gap:2px}
+html[lang=en] .VPHome .portal .landing p {text-align:center;text-wrap:balance}
+html[lang=en] .VPHome .portal header {flex-wrap:wrap;row-gap:0}
+html[lang=en] .VPHome .portal header button {white-space:nowrap}
+html[lang=en] .VPDoc .vp-doc .en-figure {display:block;cursor:zoom-in;margin:0}
+html[lang=en] .VPDoc .vp-doc .en-figure::after {display:none}
+@media(max-width:600px) {
+  html[lang=en] .VPDoc .vp-doc h1 {font-size:clamp(22px,5.9vw,27px)}
+  html[lang=en] .VPDoc .vp-doc h2 {font-size:21px}
+  html[lang=en] .VPDoc .vp-doc h3 {font-size:18px}
+  html[lang=en] .VPHome .portal .meta {column-gap:9px}
+}

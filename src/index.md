@@ -9,13 +9,13 @@ hero:
   tagline: "物性物理と材料科学の論文紹介\narXiv cond-mat の新着論文から"
   actions:
     - theme: brand
-      text: About
+      text: サイト案内
       link: /about
     - theme: brand
-      text: Latest
+      text: 新着記事
       link: /#recent
     - theme: brand
-      text: Favorite
+      text: お気に入り
       link: /favorites
 ---
 
@@ -53,7 +53,6 @@ hero:
 
 ### 2026年12月16日更新
 - [五角形を積む順序が光電流を変える　極性を持たないリン化ホウ素の結晶対称性](topic/2612/2026-12-16_chiral-boron-phosphide-nonlinear-optics)
-- [培地に酢酸がたまらなくても、細胞は酢酸を放出しているのか](topic/2612/2026-12-16_hidden-acetate-overflow-in-cell-populations)
 - [交替磁性の多極子は引力模型でどのような電荷秩序と対秩序になるか](topic/2612/2026-12-16_altermagnetic-multipoles-charge-and-pairing)
 - [結晶生成モデルは未知の原子配列をどれだけ見つけられるか](topic/2612/2026-12-16_benchmarking-new-crystal-prototype-discovery)
 - [平坦バンド超伝導体のギャップ内光吸収を生む位相振動](topic/2612/2026-12-16_flat-band-superconductors-subgap-phase-absorption)

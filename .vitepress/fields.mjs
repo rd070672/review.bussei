@@ -38,8 +38,11 @@ export function articleFields(slug, source) {
   // New articles, including handwritten ones, get labels without a database on CI.
   const title = source.match(/^# (.+)$/m)?.[1] ?? ''
   const tags = source.split('\n', 35).filter(l => /タグ|トピック|分野/.test(l)).join(' ')
+  // A technique or a probe does not determine the subject of a paper.
+  const context = text => text
+    .replace(/(?:ヘリウム|中性子|核)?スピンエコー(?:分光)?/g, '分光')
   const scores = fields.map(field => {
-    const hits = text => new Set(text.match(field.match)).size
+    const hits = text => new Set(context(text).match(field.match)).size
     return { field, score: 12 * hits(title) + 5 * hits(tags) + hits(source.slice(0, 4500)) }
   })
   // In sparse metadata, prefer broad fields to a highly specific subject.

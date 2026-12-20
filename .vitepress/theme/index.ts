@@ -31,14 +31,21 @@ export default {
       'doc-footer-before': () => {
         const path = page.value.relativePath.replace(/^en\//, '')
         return /^(topic|focus)\//.test(path)
-          ? h(ArticleHeart, { key: path, bottom: true })
+          ? [
+              h(ArticleHeart, { key: path, bottom: true }),
+              h('p', {class:'editorial-links'}, [
+                h('a', {href:'/about#editorial'}, '記事の作成方法'),
+                ' · ', h('a', {href:'/changelog#corrections'}, '訂正履歴'),
+                ' · ', h('a', {href:'https://bussei.jp/contact'}, '訂正のご連絡')
+              ])
+            ]
           : null
       },
       'layout-bottom': () => {
         const path = page.value.relativePath.replace(/^en\//, '')
-        return path === 'index.md' || /^(topic|focus)\//.test(path)
+        return [h(Bussei, {area:'footer'}), path === 'index.md' || /^(topic|focus)\//.test(path)
           ? h(PageScroll, { key: path })
-          : null
+          : null]
       }
     })
   },

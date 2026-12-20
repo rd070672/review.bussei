@@ -44,9 +44,10 @@ function activate(){
    return english(node.data)
  }
  function paint(node){
+   if(!node.isConnected)return
    if(node.nodeType===3){
      const text=node.data
-     if(!japanese.test(text)&&text.trim()!=='Favorite')return
+     if(!japanese.test(text)&&!['Favorite','DOI：'].includes(text.trim()))return
      if(node.parentElement?.closest(exclude))return
      const value=localText(node)
      if(value!==text)node.data=value
@@ -56,7 +57,7 @@ function activate(){
      while(iter.nextNode()){
        const el=iter.currentNode
        if(el.nodeType===1)change(el)
-       else if(japanese.test(el.data)||el.data.trim()==='Favorite'){
+       else if(japanese.test(el.data)||['Favorite','DOI：'].includes(el.data.trim())){
          const value=localText(el)
          if(value!==el.data)el.data=value
        }
@@ -76,7 +77,21 @@ function activate(){
  observer.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['href','alt','title','aria-label','placeholder']})
  const app=document.getElementById('app')
  // Hydrate the original shared Vue tree synchronously, then localize live labels.
+ const edited=new Map()
  window.__BUSSEI_EN__.prepare=()=>{
+   // Only static prose blocks are eligible. Preserve their translated nodes
+   // while Vue attaches the original component, then put them back together.
+   for(const el of app.querySelectorAll('[data-en-block]')){
+     const source=window.__BUSSEI_EN__.blocks?.[el.dataset.enBlock]
+     if(!source)continue
+     const template=document.createElement('template')
+     template.innerHTML=source
+     const equations=el.querySelectorAll('mjx-container')
+     template.content.querySelectorAll('[data-equation]').forEach((slot,i)=>slot.replaceWith(equations[i].cloneNode(true)))
+     edited.set(el,[...el.childNodes])
+     el.replaceChildren(template.content)
+   }
+   delete window.__BUSSEI_EN__.blocks
    const source=window.__BUSSEI_EN__.originals
    const nodes=document.createTreeWalker(app,NodeFilter.SHOW_TEXT)
    while(nodes.nextNode()){
@@ -87,7 +102,32 @@ function activate(){
    }
    delete window.__BUSSEI_EN__.originals
  }
- window.__BUSSEI_EN__.finish=()=>paint(app)
+ window.__BUSSEI_EN__.finish=()=>{
+   for(const [el,nodes] of edited){
+     el.replaceChildren(...nodes)
+     el.removeAttribute('data-en-block')
+   }
+   edited.clear()
+   paint(app)
+   const title=app.querySelector('main h1')?.textContent.replace(/\u200b/g,'').trim()
+   const trail=app.querySelector('.bussei-trail')
+   if(title&&trail?.lastChild?.nodeType===3)trail.lastChild.data=' / '+title
+   for(const el of app.querySelectorAll('.article-written time[datetime]')){
+     el.textContent=el.dateTime
+   }
+   // Open the vector original for close inspection on small screens.
+   for(const img of app.querySelectorAll('.vp-doc img[src^="/en/assets/"][src$=".svg"]')){
+     if(img.closest('a,button'))continue
+     const link=document.createElement('a')
+     link.className='en-figure'
+     link.href=img.src
+     link.target='_blank'
+     link.rel='noopener'
+     link.setAttribute('aria-label','Open full-size figure in a new tab: '+img.alt)
+     img.replaceWith(link)
+     link.append(img)
+   }
+ }
 
  function head(){
    document.documentElement.lang='en'

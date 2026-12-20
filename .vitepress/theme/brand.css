@@ -152,3 +152,20 @@ html { scroll-padding-top:calc(var(--vp-nav-height) + var(--vp-layout-top-height
  .bussei-strip > div > a:first-child { font-size:14px }
  .bussei-strip > div > a:first-child img { display:none }
 }
+.editorial-links {margin:18px 0;font-size:14px;line-height:1.8;color:var(--vp-c-text-2)}
+.editorial-links a {color:var(--vp-c-brand-1);display:inline-block}
+.editorial-links a:hover {text-decoration:underline}
+
+/* Keep reading surfaces opaque and navigation outside the text column. */
+.article-page .VPContent::before, .VPDoc:has(.article-heart)::before {display:none!important}
+.site-links {position:relative; z-index:1; margin-top:32px; padding:24px 16px 30px; border-top:1px solid var(--vp-c-divider); background:var(--vp-c-bg); text-align:center; color:var(--vp-c-text-2); font-size:14px}
+.site-links nav {display:flex; flex-wrap:wrap; gap:4px 20px; justify-content:center; margin-bottom:10px}
+.site-links a {white-space:nowrap; padding-block:4px}
+.site-links a:hover {color:var(--vp-c-brand-1);text-decoration:underline}
+.bussei-language .unavailable {white-space:nowrap;font-size:12px;cursor:default}
+.bussei-language .unavailable span {color:var(--vp-c-text-2)}
+@media(max-width:959px) {
+  .page-scroll {display:none!important}
+  .site-links nav {gap:3px 12px}
+  .bussei-language .unavailable {font-size:11px}
+}

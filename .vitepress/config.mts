@@ -133,7 +133,7 @@ export default defineConfig(withEnglish({
 
     sidebar: [
 
-      { text: 'December, 2026', collapsed: false, items: [
+      { text: '2026年12月', collapsed: false, items: [
         { text: '2026-12-21', collapsed: false, items: [
           { text: "キラルな粒状梁で弾性波の伝わる速さが逆転する仕組み", link: '/topic/2612/2026-12-21_chiral-granular-beam-wave-dispersion' },
         ]},
@@ -166,7 +166,6 @@ export default defineConfig(withEnglish({
         ]},
         { text: '2026-12-16', collapsed: false, items: [
           { text: "五角形を積む順序が光電流を変える　極性を持たないリン化ホウ素の結晶対称性", link: '/topic/2612/2026-12-16_chiral-boron-phosphide-nonlinear-optics' },
-          { text: "培地に酢酸がたまらなくても、細胞は酢酸を放出しているのか", link: '/topic/2612/2026-12-16_hidden-acetate-overflow-in-cell-populations' },
           { text: "交替磁性の多極子は引力模型でどのような電荷秩序と対秩序になるか", link: '/topic/2612/2026-12-16_altermagnetic-multipoles-charge-and-pairing' },
           { text: "結晶生成モデルは未知の原子配列をどれだけ見つけられるか", link: '/topic/2612/2026-12-16_benchmarking-new-crystal-prototype-discovery' },
           { text: "平坦バンド超伝導体のギャップ内光吸収を生む位相振動", link: '/topic/2612/2026-12-16_flat-band-superconductors-subgap-phase-absorption' },
@@ -180,7 +179,7 @@ export default defineConfig(withEnglish({
         ]},
       ]},
 
-      { text: 'June, 2026', collapsed: true, items: [
+      { text: '2026年6月', collapsed: true, items: [
         { text: '2026-06-09', collapsed: true, items: [
           { text: "機械学習原子間ポテンシャル（MLIP）の基盤モデルに残る6つの課題", link: '/topic/2606/2026-06-09_MLIP-foundation-models-open-questions' },
         ]},
@@ -199,7 +198,7 @@ export default defineConfig(withEnglish({
         ]},
       ]},
 
-      { text: 'May, 2026', collapsed: true, items: [
+      { text: '2026年5月', collapsed: true, items: [
         { text: '2026-05-30', collapsed: true, items: [
           { text: "粉末X線回折による第一原理的結晶構造の決定", link: '/topic/2605/2026-05-30_ab-initio-PXRD-crystal-structure' },
           { text: "スピンと格子をつなぐ第一原理動力学", link: '/topic/2605/2026-05-30_ab-initio-sld-magnetic-mlip' },
@@ -356,7 +355,7 @@ export default defineConfig(withEnglish({
         ]},
       ]},
 
-      { text: 'April, 2026', collapsed: true, items: [
+      { text: '2026年4月', collapsed: true, items: [
         { text: '2026-04-30', collapsed: true, items: [
           { text: "イットリア安定化正方晶ジルコニアの自己治癒機能", link: '/topic/2604/2026-04_self-healing-ceramic' },
         ]},
@@ -456,7 +455,7 @@ export default defineConfig(withEnglish({
         ]},
       ]},
 
-      { text: 'March, 2026', collapsed: true, items: [
+      { text: '2026年3月', collapsed: true, items: [
         { text: '2026-03-31', collapsed: true, items: [
           { text: "XMCDによる交替磁性体の研究", link: '/topic/2603/2026-03_XMCD-altermagnetism' },
           { text: "円偏光RIXSによるカイラルフォノン", link: '/topic/2603/2026-03_RIXS-chiral-phonon-BaTiO3' },
@@ -486,10 +485,6 @@ export default defineConfig(withEnglish({
       { icon: 'x', link: 'https://x.com/antimeron' },
       { icon: 'github', link: 'https://github.com/rd070672/review.bussei' }
     ],
-
-    footer: {
-      copyright: '© 2026– Bussei.jp. All rights reserved.',
-    },
   },
 
   // https://vitepress.dev/guide/extending-default-theme#overriding-internal-components

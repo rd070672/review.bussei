@@ -6,8 +6,15 @@ function pieces(s){
 }
 function makeEnglish(dict,missing=()=>{},found=()=>{}){
  function phrase(key){
+   if(key==='DOI：')return 'DOI · '
    if(!japanese.test(key))return key==='Favorite'?'Favorites':key
+   if(key.startsWith('/ '))return '/ '+translate(key.slice(2))
    let m
+   if(m=key.match(/^記事更新 (\d{4}-\d\d-\d\d)$/))return 'Updated '+m[1]
+   if(m=key.match(/^(\d+) 記事$/))return m[1]+' articles'
+   if(m=key.match(/^(\d{4})年(\d+)月$/))return ['January','February','March','April','May','June','July','August','September','October','November','December'][+m[2]-1]+' '+m[1]
+   if(m=key.match(/^(.+?) · 配位数 (\d+)$/))return m[1]+' · Coordination number '+m[2]
+   if(m=key.match(/^分野別記事 ([\d,]+)件 ・ 新しい順$/))return m[1]+' articles · Newest first'
    if(Object.hasOwn(dict,key)){found(key,dict[key]);return dict[key]}
    if(m=key.match(/^測定順のまま ([\d,]+) 点を結んでいます。$/))return 'The curve connects '+m[1]+' points in measurement order.'
    if(m=key.match(/^CSV の列名は T_K, x_(\w+), dG_eV_atom, phase。$/))return 'CSV columns: T_K, x_'+m[1]+', dG_eV_atom, phase.'
@@ -44,7 +51,7 @@ function makeEnglish(dict,missing=()=>{},found=()=>{}){
    if(m=key.match(/^下の解析対象は現在 ([\d,]+) 件です。$/))return m[1]+' spectra selected.'
    if(m=key.match(/^Permalink to "(.+)"$/))return 'Permalink to "'+translate(m[1])+'"'
    if(m=key.match(/^(\d{4})年(\d+)月(\d+)日(更新)?$/))return (m[4]?'Updated ':'')+['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+m[2]-1]+' '+Number(m[3])+', '+m[1]
-   if(m=key.match(/^([\d,]+(?:\s*\/\s*[\d,]+)?)\s*件$/))return m[1]+' results'
+   if(m=key.match(/^([\d,]+(?:\s*\/\s*[\d,]+)?)\s*件$/))return m[1]+(m[1]==='1'?' result':' results')
    if(m=key.match(/^(.+?)\s*([→↗])$/))return translate(m[1])+' '+m[2]
    if(m=key.match(/^(.+?)\s+\|\s+([^ぁ-ヶ一-龯]*Bussei[^ぁ-ヶ一-龯]*)$/))return translate(m[1])+' | '+m[2]
    if(m=key.match(/^(.+?)（(Materials Project [\d.]+)）$/))return translate(m[1])+' ('+m[2]+')'
@@ -55,9 +62,9 @@ function makeEnglish(dict,missing=()=>{},found=()=>{}){
    return key
  }
  function translate(s){
-   if(!japanese.test(s)&&s.trim()!=='Favorite')return s
+   if(!japanese.test(s)&&!['Favorite','DOI：'].includes(s.trim()))return s
    let key=normalize(s)
-   let value=Object.hasOwn(dict,key)?phrase(key):pieces(key).map(phrase).join(' ')
+   let value=Object.hasOwn(dict,key)||key.startsWith('/ ')?phrase(key):pieces(key).map(phrase).join(' ')
    value=value.replace(/\s+([.,;])/g,'$1')
    return s.match(/^\s*/)[0]+value+s.match(/\s*$/)[0]
  }

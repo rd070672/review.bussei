@@ -31,11 +31,22 @@ export function mergeEnglish(dest,old,selected=[]){
    copy('en')
  }
  else{
+   if(fs.existsSync(path.join(old,'en/social')))copy('en/social',false)
    if(fs.existsSync(path.join(old,'en/assets')))copy('en/assets',false)
    for(const [url] of pages)if(isArticle(url)&&!parts.has(url))copy(url.slice(1)+'.html')
  }
  // The pinned pages refer to the old content-addressed chunks and figures.
  copy('assets',false)
+ // A pinned edition may predate the site-wide English indexing policy.
+ for(const file of fs.readdirSync(path.join(dest,'en'),{recursive:true})){
+   if(!file.endsWith('.html'))continue
+   const target=path.join(dest,'en',file)
+   const html=fs.readFileSync(target,'utf8')
+   const safe=html.replace(/<link rel="alternate" hreflang="(?:ja|en)" [^>]+>/g,'')
+     .replace(/<meta name="robots" [^>]*>/g,'')
+     .replace('</head>','<meta name="robots" content="noindex,follow"></head>')
+   if(safe!==html)fs.writeFileSync(target,safe)
+ }
  fs.writeFileSync(path.join(dest,'en/search.json'),JSON.stringify(pages))
 }
 if(edition.revision && process.env.GITHUB_ACTIONS==='true'){
