@@ -12,6 +12,9 @@ function makeEnglish(dict,missing=()=>{},found=()=>{}){
    if(m=key.match(/^測定順のまま ([\d,]+) 点を結んでいます。$/))return 'The curve connects '+m[1]+' points in measurement order.'
    if(m=key.match(/^CSV の列名は T_K, x_(\w+), dG_eV_atom, phase。$/))return 'CSV columns: T_K, x_'+m[1]+', dG_eV_atom, phase.'
    if(m=key.match(/^matminer ([\d.]+) の組成特徴量を使用しました。$/))return 'Composition features use matminer '+m[1]+'.'
+   if(m=key.match(/^投稿日[：:]\s*(\d{4}-\d{2}-\d{2})$/))return 'Submitted '+m[1]
+   if(m=key.match(/^(\d{4})年(\d{1,2})月(\d{1,2})日\s+(\d{1,2}:\d{2})\s*集計（日本時間）$/))return 'Updated '+translate(m[1]+'年'+m[2]+'月'+m[3]+'日')+' at '+m[4]+' JST'
+   if(m=key.match(/^いいね\s*([\d,]+)\s*件$/))return m[1]+(m[1]==='1'?' like':' likes')
    if(m=key.match(/^(\d+)位$/))return '#'+m[1]
    if(m=key.match(/^(\d{4})年$/))return m[1]
    if(m=key.match(/^(?:表示中の)?([\d,]+)件をCSVで保存$/))return 'Export '+m[1]+' rows as CSV'
