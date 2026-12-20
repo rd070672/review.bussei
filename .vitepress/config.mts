@@ -134,6 +134,7 @@ export default defineConfig({
 
       { text: 'December, 2026', collapsed: false, items: [
         { text: '2026-12-20', collapsed: false, items: [
+          { text: "ベンゼンは原子一層の表面をどう移動するか――ほぼ同じ活性化エネルギーの背後にある跳躍経路の違い", link: '/topic/2612/2026-12-20_benzene-diffusion-on-supported-monolayers' },
           { text: "金属Ce₂Zn₁₇の隠れた反強磁性と蜂の巣格子に残る量子揺らぎの環", link: '/topic/2612/2026-12-20_hidden-order-honeycomb-lifshitz-magnet' },
         ]},
         { text: '2026-12-19', collapsed: false, items: [
