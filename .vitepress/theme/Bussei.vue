@@ -3,11 +3,14 @@ import { useData } from 'vitepress'
 import { VPSocialLink } from 'vitepress/theme'
 import { computed } from 'vue'
 import links from './connections.json'
+import articles from './english/articles.mjs'
 const props = defineProps({ area: String })
 const { site, page, frontmatter, theme, isDark } = useData()
 const locale = computed(() => page.value.relativePath.startsWith('en/'))
 const switchPath = computed(() => {
   const path = '/' + page.value.relativePath.replace(/^(?:en\/)?/, '').replace(/(?:^|\/)index\.md$/, m => m.startsWith('/') ? '/' : '').replace(/\.md$/, '')
+  const list = articles[address(current.value).slice(0, -1)]
+  if (!locale.value && list && /^\/(?:topic|focus|calc|exp|sys|data|lab|elem|other)\//.test(path) && !list.includes(path)) return '/en/'
   return locale.value ? path : '/en' + path
 })
 function switchLanguage(event) {
