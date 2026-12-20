@@ -134,6 +134,9 @@ export default defineConfig(withEnglish({
     sidebar: [
 
       { text: 'December, 2026', collapsed: false, items: [
+        { text: '2026-12-21', collapsed: false, items: [
+          { text: "キラルな粒状梁で弾性波の伝わる速さが逆転する仕組み", link: '/topic/2612/2026-12-21_chiral-granular-beam-wave-dispersion' },
+        ]},
         { text: '2026-12-20', collapsed: false, items: [
           { text: "高エントロピー合金の原子配置は電子の散乱と二次電子放出をどこまで変えるか", link: '/topic/2612/2026-12-20_disorder-electron-transport-high-entropy-alloys' },
           { text: "一次元フェルミ気体の強結合を対の揺らぎでどこまで記述できるか", link: '/topic/2612/2026-12-20_gaussian-pair-fluctuations-fermi-gas' },

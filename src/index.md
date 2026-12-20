@@ -21,6 +21,9 @@ hero:
 
 ## トピック記事
 
+### 2026年12月21日更新
+- [キラルな粒状梁で弾性波の伝わる速さが逆転する仕組み](topic/2612/2026-12-21_chiral-granular-beam-wave-dispersion)
+
 ### 2026年12月20日更新
 - [高エントロピー合金の原子配置は電子の散乱と二次電子放出をどこまで変えるか](topic/2612/2026-12-20_disorder-electron-transport-high-entropy-alloys)
 - [一次元フェルミ気体の強結合を対の揺らぎでどこまで記述できるか](topic/2612/2026-12-20_gaussian-pair-fluctuations-fermi-gas)
