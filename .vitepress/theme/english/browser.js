@@ -1,9 +1,21 @@
 function activate(){
  const {entries,search}=window.__BUSSEI_EN__
- const english=makeEnglish(entries)
+ const translate=makeEnglish(entries)
+ // Dynamic chart labels contain live values, units and chemical formulas.
+ // Translate their text only. Never round or rewrite their numeric fields.
+ function english(s){
+   const text=translate(s.replace(/。 +(?=\S)/g,'。'))
+   if(!japanese.test(text))return text
+   return text.replace(/[ぁ-ヶ一-龯ー々]+/gu,term=>{
+     const result=entries[term]
+     return result?' '+result+' ':term
+   }).replaceAll('（',' (').replaceAll('）',')').replaceAll('、',', ').replaceAll('。','. ')
+     .replaceAll('・',' · ').replaceAll('／','/').replaceAll('〜','–')
+     .replace(/[ \t]+/g,' ').replace(/ +([.,%)])/g,'$1').replace(/\( +/g,'(').trim()
+ }
  window.busseiEnglish=english
  document.documentElement.lang='en'
- const exclude='code,pre,style,script,math,mjx-container,textarea,kbd,[translate="no"],[contenteditable]'
+ const exclude='style,script,math,mjx-container,kbd,[translate="no"],[contenteditable]'
  function change(el){
    if(!el||el.matches(exclude))return
    if(el.matches('a[href]')){
@@ -23,12 +35,20 @@ function activate(){
      }
    }
  }
+ function localText(node){
+   if(node.parentElement?.closest('textarea'))return node.data
+   if(node.parentElement?.closest('pre,code')){
+     const key=normalize(node.data)
+     return entries[key]?node.data.replace(node.data.trim(),entries[key]):node.data
+   }
+   return english(node.data)
+ }
  function paint(node){
    if(node.nodeType===3){
      const text=node.data
      if(!japanese.test(text)&&text.trim()!=='Favorite')return
      if(node.parentElement?.closest(exclude))return
-     const value=english(text)
+     const value=localText(node)
      if(value!==text)node.data=value
    }else if(node.nodeType===1&&!node.closest(exclude)){
      change(node)
@@ -37,7 +57,7 @@ function activate(){
        const el=iter.currentNode
        if(el.nodeType===1)change(el)
        else if(japanese.test(el.data)||el.data.trim()==='Favorite'){
-         const value=english(el.data)
+         const value=localText(el)
          if(value!==el.data)el.data=value
        }
      }
@@ -61,6 +81,7 @@ function activate(){
    const nodes=document.createTreeWalker(app,NodeFilter.SHOW_TEXT)
    while(nodes.nextNode()){
      const text=nodes.currentNode
+     if(text.parentElement.closest('code,pre')&&!Object.hasOwn(source,text.data))continue
      if(text.parentElement.closest('.VPHero .actions')&&['About','Latest'].includes(text.data))continue
      if(Object.hasOwn(source,text.data)&&!text.parentElement.closest(exclude))text.data=source[text.data]
    }

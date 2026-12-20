@@ -8,6 +8,22 @@ function makeEnglish(dict,missing=()=>{},found=()=>{}){
  function phrase(key){
    if(!japanese.test(key))return key==='Favorite'?'Favorites':key
    let m
+   if(Object.hasOwn(dict,key)){found(key,dict[key]);return dict[key]}
+   if(m=key.match(/^測定順のまま ([\d,]+) 点を結んでいます。$/))return 'The curve connects '+m[1]+' points in measurement order.'
+   if(m=key.match(/^CSV の列名は T_K, x_(\w+), dG_eV_atom, phase。$/))return 'CSV columns: T_K, x_'+m[1]+', dG_eV_atom, phase.'
+   if(m=key.match(/^matminer ([\d.]+) の組成特徴量を使用しました。$/))return 'Composition features use matminer '+m[1]+'.'
+   if(m=key.match(/^(\d+)位$/))return '#'+m[1]
+   if(m=key.match(/^(\d{4})年$/))return m[1]
+   if(m=key.match(/^(?:表示中の)?([\d,]+)件をCSVで保存$/))return 'Export '+m[1]+' rows as CSV'
+   if(m=key.match(/^さらに\s*([\d,]+)\s*件を表示$/))return 'Show '+m[1]+' more'
+   if(m=key.match(/^(.+) ごと$/))return 'By '+translate(m[1])
+   if(m=key.match(/^(.+) のモル分率（%）$/))return 'Mole fraction of '+m[1]+' (%)'
+   if(m=key.match(/^(.+?) ペア ([\d,]+) 本（理想ランダム ([\d.]+) 本）$/))return m[1]+' pairs: '+m[2]+' (random: '+m[3]+')'
+   if(m=key.match(/^(\S+) の第(\d+)近接に (\S+) がある確率 (.+)$/))return 'P('+m[3]+' | '+m[1]+', shell '+m[2]+') = '+m[4]
+   if(m=key.match(/^シード値を指定（現在 (.+)）$/))return 'Set seed (current: '+m[1]+')'
+   if(m=key.match(/^(.+) の大きい順$/))return translate(m[1])+' (descending)'
+   if(m=key.match(/^(.+) の散布図。?$/))return 'Scatter plot: '+translate(m[1])
+   if(m=key.match(/^(.+) と (.+)$/))return translate(m[1])+' and '+translate(m[2])
    if(m=key.match(/^(.+?) ・ ([A-Za-z][\w.%-]+)$/))return translate(m[1])+' · '+m[2]
    if(m=key.match(/^説明変数と (.+) の相関を確認$/))return 'Feature correlations with '+m[1]
    if(m=key.match(/^説明変数を選ぶ ([\d,]+) 列$/))return 'Select features ('+m[1]+') '
@@ -27,12 +43,11 @@ function makeEnglish(dict,missing=()=>{},found=()=>{}){
    if(m=key.match(/^(\d{4})年(\d+)月(\d+)日(更新)?$/))return (m[4]?'Updated ':'')+['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+m[2]-1]+' '+Number(m[3])+', '+m[1]
    if(m=key.match(/^([\d,]+(?:\s*\/\s*[\d,]+)?)\s*件$/))return m[1]+' results'
    if(m=key.match(/^(.+?)\s*([→↗])$/))return translate(m[1])+' '+m[2]
-   if(m=key.match(/^(.+?)\s+\|\s+(.*Bussei.*)$/))return translate(m[1])+' | '+m[2]
+   if(m=key.match(/^(.+?)\s+\|\s+([^ぁ-ヶ一-龯]*Bussei[^ぁ-ヶ一-龯]*)$/))return translate(m[1])+' | '+m[2]
    if(m=key.match(/^(.+?)（(Materials Project [\d.]+)）$/))return translate(m[1])+' ('+m[2]+')'
    if(m=key.match(/^(.+?)から ([,\d]+) 行を引き継ぎました。$/))return 'Imported '+m[2]+' rows from '+translate(m[1])+'.'
    if(m=key.match(/^(.+?) ・ 選択した ([,\d]+) 行$/))return translate(m[1])+' · '+m[2]+' selected rows'
    if(m=key.match(/^(.+?) — (.+)$/))return translate(m[1])+' — '+translate(m[2])
-   if(Object.hasOwn(dict,key)){found(key,dict[key]);return dict[key]}
    missing(key)
    return key
  }

@@ -1,5 +1,6 @@
 """Publish site changes, or limit the update to existing articles in one month."""
 import argparse
+import os
 from contextlib import closing
 import catalog
 import hashlib
@@ -33,6 +34,8 @@ THEME = {'.vue', '.css', '.scss', '.ts', '.js', '.mjs'}
 
 
 def site_file(name):
+    if os.environ.get('BUSSEI_JA_ONLY') == '1' and name.startswith('.vitepress/theme/english/'):
+        return False
     if name in SITE_FILES:
         return True
     path = PurePosixPath(name)

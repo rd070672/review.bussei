@@ -4,6 +4,7 @@
     "vitepress": "^1.6.3"
   },
   "scripts": {
+    "postdocs:build": "node .vitepress/theme/english/preserve.mjs",
     "docs:dev": "vitepress dev",
     "docs:build": "node --max-old-space-size=8192 ./node_modules/vitepress/dist/node/cli.js build",
     "docs:preview": "vitepress preview",

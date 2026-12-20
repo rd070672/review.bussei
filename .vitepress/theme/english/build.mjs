@@ -11,17 +11,18 @@ const json=x=>JSON.stringify(x).replaceAll('<','\\u003c')
 const hash=x=>createHash('sha256').update(x).digest('hex').slice(0,12)
 const attributes=['alt','aria-label','title','placeholder','content']
 function walk(html,visit,open=()=>{}){
- let skip=0,stack=[]
+ let skip=0,sample=false,stack=[]
  const parser=new Parser({
   onopentag(tag,a){
-    stack.push(skip)
-    if(['code','pre','script','style','math','mjx-container','textarea','kbd'].includes(tag)||a.translate==='no')skip++
-    if(!skip||a.hreflang) open(tag,a,parser.startIndex,parser.endIndex)
+    stack.push([skip,sample])
+    if(tag==='pre'||tag==='code')sample=true
+    if(['script','style','math','mjx-container','textarea','kbd'].includes(tag)||a.translate==='no')skip++
+    if(!skip||a.hreflang||tag==='textarea') open(tag,a,parser.startIndex,parser.endIndex)
   },
   ontext(t){
-    if(!skip&&(japanese.test(t)||t.trim()==='Favorite'))visit(t,parser.startIndex,parser.endIndex)
+    if(!skip&&(japanese.test(t)||t.trim()==='Favorite'))visit(t,parser.startIndex,parser.endIndex,sample)
   },
-  onclosetag(){skip=stack.pop()||0}
+  onclosetag(){[skip,sample]=stack.pop()||[0,false]}
  },{decodeEntities:false})
  parser.end(html)
 }
@@ -46,10 +47,12 @@ function controls(root) {
  }
  return keys
 }
-function englishHTML(html,translate,originals,url,canonical) {
+function englishHTML(html,translate,originals,url,canonical,glossary) {
  const patches=[]
  const add=(start,end,s)=>patches.push([start,end,s])
- walk(html,(text,start,end)=>{
+ walk(html,(text,start,end,sample)=>{
+   // Translate only reviewed literal examples. Never run code through a translator.
+   if(sample&&!Object.hasOwn(glossary,normalize(text)))return
    const v=translate(text)
    if(v!==text){
      add(start,end,esc(v))
@@ -57,6 +60,7 @@ function englishHTML(html,translate,originals,url,canonical) {
    }
  },(tag,a,start,end)=>{
    let s=html.slice(start,end+1)
+   if(tag==='meta'&&a['http-equiv']==='refresh')s=s.replace('https://ai.bussei.jp/layered','https://ai.bussei.jp/en/layered')
    if(tag==='html')s=s.replace(/lang="[^"]*"/,'lang="en"')
    if(a.id==='app')s=s.replace('id="app"','id="app" data-allow-mismatch')
    if(tag==='img'&&/^\/assets\/[^/]+\.svg$/.test(a.src))s=s.replace('src="'+a.src+'"','src="/en'+a.src+'"')
@@ -115,6 +119,8 @@ export function withEnglish(config){
  const track=k=>{if(!Object.hasOwn(glossary,k))active.add(k)}
 
  const sync=process.env.BUSSEI_EN_PY
+ const requested=new Set(JSON.parse(process.env.BUSSEI_EN_ONLY||'[]'))
+ const matched=new Set()
 
  const index=[],retry=[],handoff={}
 
@@ -141,7 +147,7 @@ export function withEnglish(config){
       if(!Object.hasOwn(glossary,k))pageEntries[k]=v
    })
    const originals=Object.create(null)
-   let out=englishHTML(html,translate,originals,url,canonical)
+   let out=englishHTML(html,translate,originals,url,canonical,glossary)
    const title=translate(ctx.pageData.title||ctx.pageData.frontmatter?.title||ctx.page)
    const description=translate(ctx.pageData.description||ctx.pageData.frontmatter?.description||config.description||'')
    if(pending&&sync){
@@ -170,13 +176,19 @@ export function withEnglish(config){
    return html.replace('</head>',alternates+'</head>')
  }
  config.transformHtml=(html,file,ctx)=>{
+   if(requested.size){
+     const route='/'+ctx.page.replace(/\.md$/,'')
+     if(requested.has(route))matched.add(route)
+     else if(/^\/(?:focus|topic|calc|sys|data|elem|lab|exp|other)\//.test(route))return html
+   }
    if(ctx.page==='404.md'||ctx.pageData.isNotFound||!enabled('/'+ctx.page.replace(/\.md$/,'')))return html
    for(const m of html.matchAll(/src="\/assets\/([^"/]+\.svg)"/g))figures.add(m[1])
    return render(html,file,ctx)
  }
  config.buildEnd=async site=>{
    await prev?.(site)
-   collectUI()
+   if(requested.size!==matched.size)throw Error('Unknown article: '+[...requested].filter(x=>!matched.has(x)).join(', '))
+   if(!requested.size)collectUI()
    const diagrams=[]
    const translateSVG=makeEnglish(dict,k=>{missing.add(k);active.add(k)},track)
    const assetDir=path.join(site.outDir,'assets')
@@ -204,7 +216,7 @@ export function withEnglish(config){
     }
     if(missing.size||retry.length)throw Error('Incomplete English output')
     const entries=Object.fromEntries([...active].sort().map(k=>[k,dict[k]]))
-    const next=prefix+JSON.stringify(entries,null,1)+'\n'
+    const next=prefix+JSON.stringify(requested.size?{...memory,...entries}:entries,null,1)+'\n'
     if(!fs.existsSync(cache)||read(cache)!==next){write(cache+'.tmp',next);fs.renameSync(cache+'.tmp',cache)}
    }else if(missing.size)console.warn('English updates pending: '+missing.size+' segments. Run ./en.')
    const dest=site.outDir
