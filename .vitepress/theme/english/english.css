@@ -18,22 +18,25 @@ html[lang=en] .vp-doc h1 {text-wrap:balance;line-height:1.2}
 .en-search button {font-size:24px;padding:6px 10px}
 .en-search a {display:block;padding:12px;color:var(--vp-c-text-1);border-bottom:1px solid var(--vp-c-divider)}
 .en-search a:hover,.en-search a:focus {color:var(--vp-c-brand-1)}
+.bussei-strip > div > a:first-child {position:relative}
+.bussei-strip > div > a:first-child::after {
+  content:"";
+  position:absolute;
+  /* Center the rule in the logo margin plus the navigation gap. */
+  right:calc(-4px - clamp(7px,1.5vw,19px));
+  width:1px;
+  height:18px;
+  background:var(--vp-c-text-2);
+  opacity:.75;
+  pointer-events:none;
+}
 @media(max-width:670px) {
  .bussei-strip .bussei-controls .VPSocialLink,.bussei-strip .bussei-controls button::after {display:none}
  .bussei-language {margin-right:6px;font-size:11px}
  .bussei-strip > div {gap:clamp(5px,1.9vw,12px);width:calc(100% - 20px)}
  .bussei-strip > div > a {font-size:12px}
- .bussei-strip > div > a:first-child {position:relative;margin-right:10px;font-size:15px}
- .bussei-strip > div > a:first-child::after {
-   content:"";
-   position:absolute;
-   right:calc(-5px - .9vw);
-   width:1px;
-   height:14px;
-   background:var(--vp-c-text-2);
-   opacity:.75;
-   pointer-events:none;
- }
+ .bussei-strip > div > a:first-child {margin-right:10px;font-size:15px}
+ .bussei-strip > div > a:first-child::after {right:calc(-5px - .9vw);height:14px}
  html[lang=en] .VPHomeHero .tagline {font-size:clamp(14px,3.95vw,20px);max-width:100%}
  html[lang=en] .VPHomeHero .actions {flex-wrap:wrap}
  html[lang=en] .VPHomeHero .VPButton {min-width:unset;padding-inline:12px;font-size:13px}
