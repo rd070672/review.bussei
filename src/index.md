@@ -22,6 +22,7 @@ hero:
 ## トピック記事
 
 ### 2026年12月20日更新
+- [高エントロピー合金の原子配置は電子の散乱と二次電子放出をどこまで変えるか](topic/2612/2026-12-20_disorder-electron-transport-high-entropy-alloys)
 - [一次元フェルミ気体の強結合を対の揺らぎでどこまで記述できるか](topic/2612/2026-12-20_gaussian-pair-fluctuations-fermi-gas)
 - [ベンゼンは原子一層の表面をどう移動するか――ほぼ同じ活性化エネルギーの背後にある跳躍経路の違い](topic/2612/2026-12-20_benzene-diffusion-on-supported-monolayers)
 - [金属Ce₂Zn₁₇の隠れた反強磁性と蜂の巣格子に残る量子揺らぎの環](topic/2612/2026-12-20_hidden-order-honeycomb-lifshitz-magnet)
