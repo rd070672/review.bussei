@@ -435,3 +435,22 @@
     margin-left: var(--vp-sidebar-width);
   }
 }
+
+html[lang=en] .vp-doc li > a:has(> .field-badge + span) {
+  grid-template-columns: 8.8rem minmax(0, 1fr);
+  line-height: 1.55;
+}
+html[lang=en] .vp-doc li > a > .field-badge {
+  white-space: normal;
+  text-align: center;
+  padding: .15em .35em;
+  letter-spacing: normal;
+}
+@media (max-width: 600px) {
+  html[lang=en] .vp-doc li > a:has(> .field-badge + span) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .3em;
+    padding-block: .25em;
+  }
+  html[lang=en] .vp-doc li > a > .field-badge { justify-self: start; }
+}
