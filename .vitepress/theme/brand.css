@@ -141,3 +141,14 @@ html { scroll-padding-top:calc(var(--vp-nav-height) + var(--vp-layout-top-height
   .series-entrance .VPHome .VPHero {padding-bottom:84px}
   .series-entrance .VPHome .VPHero .tagline { font-size:clamp(15px,4.5vw,18px);line-height:1.65 }
 }
+.bussei-strip > div > a { white-space:nowrap }
+@media(max-width:540px) {
+ .bussei-strip > div { width:calc(100% - 20px); gap:clamp(6px,2vw,11px) }
+ .bussei-strip .bussei-controls .VPSocialLink { display:none }
+ .bussei-strip .bussei-controls button::after { display:none }
+}
+@media(max-width:385px) {
+ .bussei-strip > div > a { font-size:12px }
+ .bussei-strip > div > a:first-child { font-size:14px }
+ .bussei-strip > div > a:first-child img { display:none }
+}

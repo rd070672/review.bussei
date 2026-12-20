@@ -5,9 +5,9 @@ import { computed } from 'vue'
 import links from './connections.json'
 const props = defineProps({ area: String })
 const { site, page, frontmatter, theme, isDark } = useData()
-const sites = ['Bussei','Review','Notes','Tools','AI']
+const sites = ['Bussei','Review','Notes','Tools','Data & AI']
 const current = computed(() => site.value.title.split(' |')[0])
-const address = name => 'https://' + (name === 'Bussei' ? '' : name.toLowerCase()+'.') + 'bussei.jp/'
+const address = name => 'https://' + (name === 'Bussei' ? '' : (name==='Data & AI'?'ai':name.toLowerCase())+'.') + 'bussei.jp/'
 const slug = computed(() => frontmatter.value.articleLink || '/' + page.value.relativePath.replace(/^tool-/, 'tools/').replace(/\.md$/, ''))
 const related = computed(() => links[slug.value.replace(/\/index$/, '')] || [])
 </script>
@@ -35,7 +35,7 @@ const related = computed(() => links[slug.value.replace(/\/index$/, '')] || [])
   </nav>
   <section v-else-if="area==='related' && related.length" class="bussei-related" aria-label="関連コンテンツ">
     <a v-for="[section,title,url] of related" :key="url" :href="url">
-      <strong>{{ section }}</strong><span>{{ title }} ↗</span>
+      <strong>{{ section==='AI'?'Data & AI':section }}</strong><span>{{ title }} ↗</span>
     </a>
   </section>
   <div v-else-if="area==='404'" class="bussei-missing">
