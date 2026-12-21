@@ -1,7 +1,7 @@
 .bussei-language { display:flex; align-items:center; margin-right:14px; color: var(--vp-c-text-3); white-space:nowrap; font-size:12px; font-weight:500; }
 .bussei-language a { display:block; padding:10px 2px; color:var(--vp-c-text-2) }
 .bussei-language .active { color:var(--vp-c-brand-1);font-weight:750 }
-.bussei-language a:hover { text-decoration:underline }
+.bussei-language a:hover { text-decoration:none }
 html[lang=en] .VPHomeHero .tagline { text-wrap:balance; line-height:1.4 }
 html[lang=en] :is(.bussei-frame,.vp-doc,.VPHome,.bussei-trail) :is(h1,h2,h3,h4,button,label,th,summary,a) {word-break:normal;overflow-wrap:break-word}
 html[lang=en] :is(.lab-list,.tool-list) strong {line-height:1.3}
