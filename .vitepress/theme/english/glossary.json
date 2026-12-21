@@ -300,6 +300,12 @@
   "topic/2612/2026-12-16_altermagnetic-multipoles-charge-and-pairing"
  ],
  [
+  "パーコレーション",
+  "Percolation",
+  "局所的なつながりが広がり、系の一端から他端まで通じる経路が生じる現象。",
+  "topic/2612/2026-12-21_quantum-phase-space-lithography"
+ ],
+ [
   "バルクプラズモン",
   "Bulk plasmon",
   "固体の内部で多数の電子が集団として振動する励起である。",
@@ -452,8 +458,14 @@
  [
   "ランダウ準位",
   "Landau levels",
-  "磁場に垂直な面内で電子の旋回運動が量子化されて生じる離散的なエネルギー準位である。",
-  "topic/2612/2026-12-21_single-electron-squeezing-and-upconversion"
+  "一様な磁場中で荷電粒子の旋回運動が量子化されて生じる離散的なエネルギー準位。同じ準位に、案内中心の異なる多数の状態がある。",
+  "topic/2612/2026-12-21_quantum-phase-space-lithography"
+ ],
+ [
+  "ランダウ準位混合",
+  "Landau level mixing",
+  "外部電位などによって、異なるランダウ準位に属する状態が混ざり合う現象。",
+  "topic/2612/2026-12-21_quantum-phase-space-lithography"
  ],
  [
   "リー・ホアン・ヤン補正",
@@ -482,14 +494,26 @@
  [
   "案内中心",
   "Guiding center",
-  "速い旋回運動を平均して得られる軌道の中心をいう。",
-  "topic/2612/2026-12-21_single-electron-squeezing-and-upconversion"
+  "磁場中で荷電粒子が描く速い円運動の中心。粒子が旋回しながら、中心自体もゆっくり移動することがある。",
+  "topic/2612/2026-12-21_quantum-phase-space-lithography"
+ ],
+ [
+  "位相コヒーレンス",
+  "Phase coherence",
+  "異なる経路を進む量子状態の相対位相が保たれ、再び合流したときに干渉できる性質。",
+  "topic/2612/2026-12-21_quantum-phase-space-lithography"
  ],
  [
   "位相緩和率",
   "Dephasing rate",
   "散乱波の位相のそろい方が分子運動によって失われる速さを表す量。",
   "topic/2612/2026-12-20_benzene-diffusion-on-supported-monolayers"
+ ],
+ [
+  "位相空間",
+  "Phase space",
+  "位置と運動量のように、互いに共役な変数の組で系の状態を表す空間。一つのランダウ準位では、案内中心の二つの座標が位置と運動量の役割を果たす。",
+  "topic/2612/2026-12-21_quantum-phase-space-lithography"
  ],
  [
   "位相速度",
@@ -624,6 +648,12 @@
   "topic/2612/2026-12-18_hydrogen-scattering-from-tungsten-surfaces"
  ],
  [
+  "局在長",
+  "Localization length",
+  "局在した電子の波動関数の振幅が、距離とともに減衰する度合いを特徴づける長さ。",
+  "topic/2612/2026-12-21_quantum-phase-space-lithography"
+ ],
+ [
   "局所モーメント",
   "Local moment",
   "ある場所に電子のスピンが残り、磁場に応答できる状態。",
@@ -674,8 +704,8 @@
  [
   "形状因子",
   "Form factor",
-  "運動量や相対位置に応じた振幅の重み。",
-  "topic/2612/2026-12-16_altermagnetic-multipoles-charge-and-pairing"
+  "波数や相対位置に応じて振幅にかかる重みを表す係数。一つのランダウ準位に限ると、外部電位の各波数成分が案内中心に及ぼす効果を決める。",
+  "topic/2612/2026-12-21_quantum-phase-space-lithography"
  ],
  [
   "結合の偏極率",
@@ -884,8 +914,8 @@
  [
   "磁気長",
   "Magnetic length",
-  "磁場中で電子の量子運動の広がりを決める長さで、磁場の平方根に反比例する。",
-  "topic/2612/2026-12-21_single-electron-squeezing-and-upconversion"
+  "磁場中で電子の軌道運動が広がる範囲を特徴づける長さ。磁場の強さの平方根に反比例する。",
+  "topic/2612/2026-12-21_quantum-phase-space-lithography"
  ],
  [
   "磁区分率",
@@ -1516,6 +1546,12 @@
   "in-plane momentum transfer",
   "散乱の前後で変わる波数ベクトルのうち、試料表面に平行な成分の差を指す。",
   "topic/2612/2026-12-20_benzene-diffusion-on-supported-monolayers"
+ ],
+ [
+  "有限サイズスケーリング",
+  "Finite-size scaling",
+  "系の大きさによる観測量の変化を比較し、無限に大きな系での臨界挙動を推定する方法。",
+  "topic/2612/2026-12-21_quantum-phase-space-lithography"
  ],
  [
   "有効障害物剛性",

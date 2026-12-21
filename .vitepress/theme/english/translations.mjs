@@ -4413,5 +4413,7 @@ export default {
  "（本文11,879字・読了目安 約18分）": "Original Japanese article · 11,879 characters",
  "（本文11,921字・読了目安 約18分）": "Original Japanese article · 11,921 characters",
  "（本文11,973字・読了目安 約18分）": "Original Japanese article · 11,973 characters",
- "Ｌｉ電池材料": "Li batteries"
+ "Ｌｉ電池材料": "Li batteries",
+ "静電極で電子の位相空間を描く――量子ホール転移を一電子から検証する": "Mapping Phase Space with Electrostatic Gates to Probe the Quantum Hall Transition One Electron at a Time",
+ "対象と手法 半導体": "Topics and methods · Semiconductors"
 }

@@ -1272,5 +1272,11 @@
   "中間原子価": "Mixed valence",
   "粒子・正孔対称性": "Particle–hole symmetry",
   "数値繰り込み群": "Numerical renormalization group",
-  "電子スピン共鳴": "Electron spin resonance"
+  "電子スピン共鳴": "Electron spin resonance",
+  "位相空間": "Phase space",
+  "ランダウ準位混合": "Landau level mixing",
+  "パーコレーション": "Percolation",
+  "局在長": "Localization length",
+  "有限サイズスケーリング": "Finite-size scaling",
+  "位相コヒーレンス": "Phase coherence"
 }
