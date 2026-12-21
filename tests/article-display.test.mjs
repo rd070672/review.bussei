@@ -9,11 +9,11 @@ test('show the review date below the title, separately from the submission date 
   const slug = 'topic/2612/2026-12-17_identifying-layers-in-thermal-networks'
   const page = renderArticle(readFileSync('src/' + slug + '.md', 'utf8'), slug)
   const head = page.split(/^## /m)[0]
-  assert.ok(head.includes('- 投稿日：' + dates['2612.27123']))
-  assert.doesNotMatch(head, /- 執筆日|公開日/)
+  assert.ok(head.includes('- arXiv 投稿日：' + dates['2612.27123']))
+  assert.doesNotMatch(head, /- 執筆日|^- 公開日/m)
   assert.match(head, /- DOI：\[10\.48550\/arXiv\.2612\.27123\].*\n- ライセンス：\[非独占的配信許諾\]\(https:\/\/arxiv\.org\/licenses\/nonexclusive-distrib\/1\.0\/\)/)
   assert.match(head.trimEnd(), /- 掲載誌：IEEE Transactions on Power Electronics\n- DOI（掲載誌）：\[10\.1109\/TPEL\.2026\.3764583\].*$/)
-  assert.match(head, /^# [^\n]+\s*<div class="article-byline"><span class="article-written">執筆日：<time datetime="2026-12-17">2026\/12\/17<\/time><\/span><a class="article-share-x no-icon".*<\/a><\/div>\s*<ArticleHeart \/>/)
+  assert.match(head, /^# [^\n]+\s*<div class="article-byline"><span class="article-written">記事公開日：<time datetime="2026-12-17">2026-12-17<\/time><\/span><a class="article-share-x no-icon".*<\/a><\/div>\s*<ArticleHeart \/>/)
   assert.equal(page.match(/article-written/g)?.length, 1)
   // The second heart is in the theme footer, outside the Markdown content.
   assert.doesNotMatch(page, /<ArticleHeart bottom/)
@@ -25,7 +25,7 @@ test('a cited paper cannot supply a missing main paper date', () => {
   const page = renderArticle(article, 'focus/example')
   assert.doesNotMatch(page, /投稿日：|公開日：|掲載誌：/)
   assert.ok(page.includes(body))
-  assert.match(page, /執筆日：<time datetime="2026-04-02">2026\/4\/2<\/time>/)
+  assert.match(page, /執筆日：<time datetime="2026-04-02">2026-04-02<\/time>/)
 })
 
 test('each article shares its full title and canonical URL in a single X intent', () => {

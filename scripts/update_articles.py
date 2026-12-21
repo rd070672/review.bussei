@@ -20,6 +20,7 @@ def month_arg(value):
 
 
 SITE_FILES = (publish.SIDEBAR, '.vitepress/digest.mjs', '.vitepress/home-articles.mjs', '.vitepress/math-cache.mjs',
+              '.vitepress/markdown-display.mjs',
               '.vitepress/fields.mjs', '.vitepress/article-fields.json', '.vitepress/journals.json',
               '.vitepress/theme/connections.json', '.vitepress/theme/english/labels.json',
               '.vitepress/arxiv-dates.json', '.vitepress/related.mjs', '.vitepress/related-picks.json',
