@@ -48,9 +48,11 @@ html[lang=en] .vp-doc h1 {text-wrap:balance;line-height:1.2}
  .bussei-strip > div {width:calc(100% - 16px);gap:1.7vw}
 }
 @media(max-width:390px){
- .bussei-strip .bussei-controls button {display:none}
  .bussei-language {margin-right:0}
  .bussei-strip > div > a {font-size:11px}
+}
+@media(max-width:360px){
+ .bussei-language .unavailable {display:block;max-width:4em;white-space:normal;word-break:keep-all;text-align:center;line-height:1.3}
 }
 @media(max-width:340px){
  .bussei-strip > div {gap:4px}
