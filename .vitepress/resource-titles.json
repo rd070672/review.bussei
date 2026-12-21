@@ -14,7 +14,15 @@
     "/tools/tem": "TEM像と電子回折図形",
     "/tools/xafs": "XAFS測定用の試料厚さ",
     "/tools/xps": "XPS結合エネルギーの検索",
-    "/tools/xrd": "粉末X線回折（XRD）"
+    "/tools/xrd": "粉末X線回折（XRD）",
+    "/tools/trajectory": "分子動力学の軌跡解析",
+    "/tools/demag": "反磁場係数の計算",
+    "/tools/skin-depth": "表皮深さの計算",
+    "/tools/interface": "基板と薄膜の格子不整合の計算",
+    "/tools/pole-figure": "結晶方位と極点図",
+    "/tools/mean-free-path": "平均自由行程の計算",
+    "/tools/clebsch-gordan": "Clebsch–Gordan係数の計算",
+    "/tools/mixing": "混合エンタルピーの計算"
   },
   "ai": {
     "/dielectric": "無機結晶の誘電特性",
@@ -32,7 +40,13 @@
     "/supercon": "超伝導体の転移温度",
     "/thermoelectric": "熱電材料の性能指数",
     "/transport": "磁気抵抗とホール効果",
-    "/xanes": "Fe・Mn K端のXANES"
+    "/xanes": "Fe・Mn K端のXANES",
+    "/heusler": "ホイスラー合金の磁性",
+    "/layered": "二次元材料の探索",
+    "/tmd": "遷移金属ダイカルコゲナイドの探索",
+    "/piezo": "無機結晶の圧電特性",
+    "/glass": "三元合金の非晶質形成",
+    "/glassmd": "金属ガラスの局所構造"
   },
   "notes": {
     "/calc/calphad": "CALPHAD法（計算熱力学）による状態図・相平衡予測",

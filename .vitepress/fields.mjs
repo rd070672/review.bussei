@@ -139,7 +139,11 @@ function shareOnX(title, slug) {
 
 // Show the review date under the title, separately from the paper's submission date.
 export function renderArticle(source, slug) {
-  const article = labelArticle(source, slug)
+  // arXiv reference titles are HTML-escaped. Convert only unambiguous
+  // notation in link labels. Never decode arbitrary entities as markup.
+  const article = labelArticle(source, slug).replace(/\[[^\]\n]+?\]\(https:\/\/(?:arxiv\.org|doi\.org)\//g,
+    label => label.replace(/&#36;(&#95;(\d+)|s&#95;&#92;pm|[A-Za-zα-ω])&#36;/g,
+      (_, token, digits) => digits ? digits.replace(/\d/g, d => '₀₁₂₃₄₅₆₇₈₉'[d]) : token === 's&#95;&#92;pm' ? 's±' : token))
   const section = article.search(/^## /m)
   const header = article.slice(0, section < 0 ? article.length : section)
   const written = /^([-*] )?執筆日：(\d{4})[-年](\d{1,2})[-月](\d{1,2})日?[ \t]*$/m.exec(header)

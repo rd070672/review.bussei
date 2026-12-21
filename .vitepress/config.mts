@@ -14,6 +14,7 @@ import { fields, renderArticle, siteOrigin } from './fields.mjs'
 import { exploreArticle, saveResearch } from './research.mjs'
 import { groupHomeArticles } from './home-articles.mjs'
 import { addRelated, relatedArticles } from './related.mjs'
+import { articleEmphasis } from './markdown-display.mjs'
 import { mathRendering } from './math-cache.mjs'
 
 const math = mathRendering()
@@ -24,7 +25,7 @@ export default defineConfig(withEnglish({
   base: '/',
   sitemap: { hostname: siteOrigin },
   srcDir: 'src',
-  srcExclude: ['ARTICLE_GUIDE.md', 'index_old.md', '**/CLAUDE*.md', 'review/**', 'survey/**', 'summary/**'],
+  srcExclude: ['ARTICLE_GUIDE.md', 'index_old.md', '**/CLAUDE*.md', '**/README.md', 'review/**', 'survey/**', 'summary/**'],
   title: 'Review | Bussei.jp',
   description: "物性・材料科学の論文レビュー",
     
@@ -38,6 +39,7 @@ export default defineConfig(withEnglish({
     math: true,
     config(md) {
       math.config?.(md)
+      articleEmphasis(md)
       md.core.ruler.before('block', 'home-articles', (state) => {
         if (state.env.relativePath === 'index.md' && state.env.frontmatter?.layout === 'home') {
           state.src = groupHomeArticles(state.src, published).replace(/^### (\d+)年(\d+)月(\d+)日更新$/gm,
