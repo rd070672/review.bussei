@@ -148,6 +148,9 @@ export default defineConfig(withEnglish({
     sidebar: [
 
       { text: '2026年12月', collapsed: false, items: [
+        { text: '2026-12-22', collapsed: false, items: [
+          { text: "原子間のスピン軌道結合がバンドのトポロジーを変える条件", link: '/topic/2612/2026-12-22_intersite-spin-orbit-band-topology' },
+        ]},
         { text: '2026-12-21', collapsed: false, items: [
           { text: "極低温ジスプロシウムの複雑な共鳴からハロー分子を読み解く", link: '/topic/2612/2026-12-21_dysprosium-halo-states-feshbach-resonances' },
           { text: "静電極で電子の位相空間を描く――量子ホール転移を一電子から検証する", link: '/topic/2612/2026-12-21_quantum-phase-space-lithography' },
