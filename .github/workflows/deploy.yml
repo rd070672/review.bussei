@@ -94,7 +94,10 @@ jobs:
     if: >-
       needs.deploy.result == 'success' &&
       github.event_name == 'push' &&
-      startsWith(github.event.head_commit.message, 'Auto-publish arXiv topic ')
+      (startsWith(github.event.head_commit.message, 'Auto-publish arXiv topic ') ||
+       (startsWith(github.event.head_commit.message, 'Publish arXiv topic ') &&
+        contains(github.event.head_commit.message, 'Notify-Slack: once') &&
+        github.run_attempt == '1'))
     runs-on: ubuntu-latest
     name: Notify Slack
 
@@ -113,7 +116,7 @@ jobs:
         run: |
           set -euo pipefail
 
-          # Only include the automatic commit, even if the push also contains manual edits.
+          # Only include new articles from the opted-in tip of this push.
           FILES=$(git diff-tree --no-renames --no-commit-id --name-only --diff-filter=A -r "$GITHUB_SHA" -- ':(glob)src/topic/**/*.md')
 
           if [ -z "$FILES" ]; then

@@ -930,6 +930,29 @@ class DailyTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             publish.topic_path('2027-01-01','../bad')
 
+    def test_opt_in_for_one_manual_post_survives_push_retry(self):
+        self.init_git()
+        stamp = NOW.isoformat()
+        self.db.executemany(
+            "INSERT INTO runs(started_at,finished_at,state,query,automatic) VALUES(?,?,'pushed','test',?)",
+            [(stamp,stamp,auto) for auto in (0,0,0,1)])
+        notice = self.root/'data'/'notify-slack-2026-12-14-5.once'
+        notice.touch()
+        with patch.object(collect,'recent',return_value=[ITEM]), \
+                patch.object(collect,'generate',side_effect=sample_article) as generate:
+            with patch.object(publish,'push',side_effect=OSError('offline')):
+                with self.assertRaises(OSError):
+                    daily.run_day(self.db,SETTINGS,immediate=True)
+            sha = publish.git('rev-parse','HEAD')
+            self.assertFalse(notice.exists())
+            self.assertEqual(publish.git('log','-1','--format=%B'),
+                'Publish arXiv topic 2026-12-14_magnetic-thin-film-relaxation\n\nNotify-Slack: once')
+            daily.run_day(self.db,SETTINGS,immediate=True)
+            daily.run_day(self.db,SETTINGS,immediate=True)
+            generate.assert_called_once()
+        self.assertEqual(publish.git('ls-remote','origin','refs/heads/main').split()[0],sha)
+        self.assertEqual(daily.delivery_counts(self.db,'2026-12-14'),(5,5,1))
+
     @patch.object(collect,'generate',side_effect=sample_article)
     def test_safe_daily_push_and_recovery(self, llm):
         self.init_git()
@@ -953,6 +976,7 @@ class DailyTest(unittest.TestCase):
         changes = git('diff','--name-only','HEAD^','HEAD').splitlines()
         page = 'src/topic/2612/2026-12-14_magnetic-thin-film-relaxation.md'
         self.assertEqual(git('log','-1','--format=%s'),'Auto-publish arXiv topic '+Path(page).stem)
+        self.assertNotIn('Notify-Slack:',git('log','-1','--format=%B'))
         assets = ['src/topic/2612/figures/2612.00345/'+name for name in diagrams.FILES[:2]]
         self.assertEqual(set(changes),{page,*assets,publish.HOME,publish.SIDEBAR})
         for asset in assets:
@@ -979,6 +1003,7 @@ class DailyTest(unittest.TestCase):
         self.assertTrue(git('log','-1','--format=%s').startswith('Publish arXiv topic '))
         for name in diagrams.FILES:
             self.assertIn('<svg',git('show','HEAD:src/topic/2612/figures/2612.00888/'+name))
+        self.assertNotIn('Notify-Slack:',git('log','-1','--format=%B'))
         pages = self.db.execute('SELECT path FROM articles WHERE status=?',('pushed',)).fetchall()
         self.assertEqual(len(pages),2)
         for name,heading in [(publish.HOME,'2026年12月14日更新'), (publish.SIDEBAR,"text: '2026-12-14'")]:

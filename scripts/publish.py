@@ -84,7 +84,7 @@ def navigation(day, path, label):
     return result
 
 
-def commit(day, path, content, label, feature=None, *, automatic=False):
+def commit(day, path, content, label, feature=None, *, automatic=False, notify_once=False):
     if path != topic_path(day, path.split('_',1)[-1].removesuffix('.md')):
         raise ValueError('日付と記事のパスが一致しません')
     base, remote = preflight()
@@ -142,10 +142,11 @@ def commit(day, path, content, label, feature=None, *, automatic=False):
     tree = git('write-tree')
     if set(git('diff','--name-only',base,tree).splitlines()) != set(files):
         raise RuntimeError('公開対象外の差分があります')
-    # deploy.yml sends Slack notifications only for this explicit automatic prefix.
+    # Keep the subject stable for delivery_counts, even for an opted-in manual post.
     prefix = 'Auto-publish arXiv topic ' if automatic else 'Publish arXiv topic '
     message = prefix + path.split('/')[-1][:-3]
-    sha = git('commit-tree',tree,'-p',base,'-m',message)
+    trailer = ['-m', 'Notify-Slack: once'] if notify_once and not automatic else []
+    sha = git('commit-tree',tree,'-p',base,'-m',message,*trailer)
     git('update-ref','-m','commit: '+message,'refs/heads/main',sha,base)
     return sha
 

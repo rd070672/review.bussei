@@ -195,6 +195,12 @@ def run_day(db, settings, *, immediate=False):
             AND id > coalesce((SELECT max(id) FROM runs WHERE state='pushed'
                                AND substr(finished_at,1,10)=?),0)""", (day,day)).fetchone():
         return started.date()
+    # A local request is tied to one JST day and draw, even across retries.
+    notice = publish.ROOT / 'data' / f'notify-slack-{day}-{slot}.once'
+    notify_once = immediate and notice.is_file()
+    if immediate:
+        print('手動投稿の公開成功後にSlackへ通知します。' if notify_once else
+              '今回の手動投稿はSlackに通知しません。', flush=True)
     query = settings['daily_source']
     with db:
         run_id = db.execute("""INSERT INTO runs(started_at,state,query,automatic)
@@ -218,13 +224,19 @@ def run_day(db, settings, *, immediate=False):
         with db:
             refs = collect.article_refs(db,feature_row)
         sha = publish.commit(day,path,topic['content'],topic['title'],feature_row,
-                             automatic=not immediate)
+                             automatic=not immediate, notify_once=notify_once)
         with db:
             db.execute("""INSERT INTO articles(path,title,article_date,git_sha,status)
                           VALUES(?,?,?,?,'committed')""", (path,topic['title'],day,sha))
             db.executemany('INSERT INTO article_papers VALUES(?,?)',
                            [(path,pid) for pid in refs | {topic['paper_id']}])
             db.execute("UPDATE runs SET state='committed',article=? WHERE id=?", (path,run_id))
+        if notify_once:
+            # A pending push reuses this commit, including its notification trailer.
+            try:
+                notice.unlink(missing_ok=True)
+            except OSError:
+                print('使用済みの通知指定を削除できませんでした。', notice.name, flush=True)
         finalize(db,{'git_sha':sha,'path':path},end)
         print(f'GitHubへ送信しました（本日{sent+1}/{DAILY_LIMIT}本）',sha,flush=True)
     except collect.RepairLimit as exc:
@@ -265,7 +277,7 @@ def main():
         collect.codex_binary()
         if args.now:
             with single_instance():
-                print('手動で1本処理します。新規の手動投稿はGitHubに公開し、Slackには通知しません。',flush=True)
+                print('手動で1本処理し、GitHubへ送信します。',flush=True)
                 return run_day(db,settings,immediate=True)
         # A sleeping watcher must not block --now. Only one writer can draw or send.
         with single_instance('schedule.lock'):
