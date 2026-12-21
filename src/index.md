@@ -22,6 +22,7 @@ hero:
 ## トピック記事
 
 ### 2026年12月21日更新
+- [極低温ジスプロシウムの複雑な共鳴からハロー分子を読み解く](topic/2612/2026-12-21_dysprosium-halo-states-feshbach-resonances)
 - [静電極で電子の位相空間を描く――量子ホール転移を一電子から検証する](topic/2612/2026-12-21_quantum-phase-space-lithography)
 - [単一電子の交換磁場は電荷が揺らぐとどう変わるか](topic/2612/2026-12-21_exchange-field-and-charge-fluctuations)
 - [単電子を強磁場へ運ぶと量子数を保ったまま位置の揺らぎが縮む](topic/2612/2026-12-21_single-electron-squeezing-and-upconversion)
