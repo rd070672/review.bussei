@@ -2,10 +2,18 @@
 import {ref,computed,onMounted,onBeforeUnmount,nextTick,watch} from 'vue'
 import {useRoute} from 'vitepress'
 import terms from './glossary.json'
-const props=defineProps({list:Boolean})
+import articles from './articles.mjs'
+const props=defineProps({list:Boolean,definitions:Object})
+const review='https://review.bussei.jp'
+const translated=new Set(articles[review])
+const hasReview=path=>en.value&&translated.has('/'+path)
 const route=useRoute()
 const en=ref(false),query=ref(''),active=ref(null),panel=ref(null)
-const filtered=computed(()=>terms.filter(t=>t.slice(0,2).join(' ').toLowerCase().includes(query.value.trim().toLowerCase())))
+const ordered=computed(()=>en.value?[...terms].sort((a,b)=>a[1].localeCompare(b[1],'en')):terms)
+const filtered=computed(()=>{
+ const q=query.value.trim().toLowerCase()
+ return ordered.value.filter(([ja,english])=>ja.toLowerCase().includes(q)||english.toLowerCase().includes(q))
+})
 let anchor
 function dismiss(){active.value=null;anchor=null}
 function show(e){
@@ -66,10 +74,12 @@ onBeforeUnmount(()=>{for(const [k,f] of Object.entries(events))document.removeEv
 <template>
  <section v-if="list" class="word-index" translate="no">
   <input type="search" v-model="query" :placeholder="en?'Find a term in English or Japanese':'日本語・英語で用語を検索'" :aria-label="en?'Search terms':'用語を検索'">
-  <p>{{ filtered.length }} {{ en?'terms · Definitions in Japanese':'語' }}</p>
-  <dl lang="ja"><div v-for="[term,english,note,path] in filtered" :key="term">
-    <dt>{{ term }} <span lang="en">{{ english }}</span></dt>
-    <dd>{{ note }} <a :href="'https://review.bussei.jp/'+path">{{ en?'Read the review (JP)':'出典記事' }} →</a></dd>
+  <p role="status">{{ filtered.length }} {{ en?(filtered.length===1?'term':'terms'):'語' }}</p>
+  <dl><div v-for="[term,english,note,path] in filtered" :key="term">
+    <dt>{{ en?english:term }} <span :lang="en?'ja':'en'">{{ en?term:english }}</span></dt>
+    <dd><span v-if="en&&definitions?.[term]">{{ definitions[term] }}</span><span v-else lang="ja">{{ note }}</span>
+      <a :href="review+(hasReview(path)?'/en/':'/')+path">{{ en?(hasReview(path)?'Read the review':'Read the review (JP)'):'出典記事' }} →</a>
+    </dd>
   </div></dl>
  </section>
  <Teleport v-else-if="active" to="body"><aside class="term-definition" ref="panel" role="tooltip">
@@ -79,8 +89,10 @@ onBeforeUnmount(()=>{for(const [k,f] of Object.entries(events))document.removeEv
 <style>
 .vp-doc .term-hint{border-bottom:1px dotted var(--vp-c-brand-1);font:inherit;line-height:inherit;display:inline;cursor:help;white-space:normal;overflow-wrap:anywhere;color:inherit;text-align:inherit}
 .term-definition{position:fixed;z-index:200;background:var(--vp-c-bg);border:1px solid var(--vp-c-divider);box-shadow:var(--vp-shadow-3);width:min(345px,calc(100vw - 20px));padding:14px;border-radius:9px;font-size:14px;line-height:1.7;pointer-events:none;text-align:left;color:var(--vp-c-text-1)}
+.word-index{padding-top:14px}
 .word-index input{width:100%;border:1px solid var(--vp-c-divider);border-radius:7px;padding:12px}
-.word-index dt{font-weight:650}.word-index dt span{color:var(--vp-c-brand-1);margin-left:10px}
+.word-index dt{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 10px;font-weight:650;overflow-wrap:anywhere}.word-index dt span{color:var(--vp-c-brand-1)}
+.word-index dd a{display:inline-block;margin-inline-start:.4em}
 .word-index dl div{border-top:1px solid var(--vp-c-divider);padding:16px 0}
 .word-index dd{margin:6px 0;font-size:15px}
 @media print{.term-hint{border:none!important}.term-definition{display:none}}

@@ -84,6 +84,12 @@
   "topic/2612/2026-12-19_active-particle-transport-through-soft-obstacles"
  ],
  [
+  "アンダーソン不純物模型",
+  "Anderson impurity model",
+  "金属中の動き回る電子と、特定の場所にとどまりやすい電子が互いに移り合う系を表す模型。",
+  "topic/2612/2026-12-21_exchange-field-and-charge-fluctuations"
+ ],
+ [
   "アンドレーエフ反射",
   "Andreev reflection",
   "電子の入射に対して正孔が反射し、超伝導体へ電子対として電荷が移る過程。",
@@ -106,6 +112,12 @@
   "Gaussian pair fluctuations",
   "粒子対を表す場が平均場の解からずれる効果を、作用の二次の項まで取り入れる近似。",
   "topic/2612/2026-12-20_gaussian-pair-fluctuations-fermi-gas"
+ ],
+ [
+  "ガウス量子チャネル",
+  "Gaussian quantum channel",
+  "ガウス分布で表される量子状態をガウス状態へ移す変換で、平均値の線形変換と共分散への雑音の付加で記述できる。",
+  "topic/2612/2026-12-21_single-electron-squeezing-and-upconversion"
  ],
  [
   "キラリティー",
@@ -162,6 +174,12 @@
   "topic/2612/2026-12-20_gaussian-pair-fluctuations-fermi-gas"
  ],
  [
+  "サイクロトロン運動",
+  "Cyclotron motion",
+  "磁場中の荷電粒子が、速度に垂直なローレンツ力を受けて旋回する運動をいう。",
+  "topic/2612/2026-12-21_single-electron-squeezing-and-upconversion"
+ ],
+ [
   "シフト電流",
   "Shift current",
   "光によるバンド間遷移で電荷の分布の中心が移ることに伴う直流。",
@@ -182,8 +200,8 @@
  [
   "スクイージング",
   "Squeezing",
-  "互いに共役な二つの揺らぎの一方が小さくなり、もう一方が大きくなる現象。",
-  "topic/2612/2026-12-19_magnon-trapping-real-space-quantum-geometry"
+  "互いに共役な二つの物理量のうち、一方の揺らぎを基準となる真空揺らぎより小さくする操作をいう。",
+  "topic/2612/2026-12-21_single-electron-squeezing-and-upconversion"
  ],
  [
   "スピンアイス",
@@ -432,6 +450,12 @@
   "topic/2612/2026-12-17_carbon-nanotube-chirality-and-transport"
  ],
  [
+  "ランダウ準位",
+  "Landau levels",
+  "磁場に垂直な面内で電子の旋回運動が量子化されて生じる離散的なエネルギー準位である。",
+  "topic/2612/2026-12-21_single-electron-squeezing-and-upconversion"
+ ],
+ [
   "リー・ホアン・ヤン補正",
   "Lee–Huang–Yang correction",
   "弱く反発するボース気体で、集団励起の零点運動が平均場のエネルギーに加える主要な量子補正。",
@@ -444,10 +468,22 @@
   "topic/2612/2026-12-20_gaussian-pair-fluctuations-fermi-gas"
  ],
  [
+  "リフシッツ点",
+  "Lifshitz point",
+  "磁気秩序を緩やかにねじるエネルギーの二次の係数がゼロになり、エネルギーを最小にする波数が変わる境界。",
+  "topic/2612/2026-12-20_hidden-order-honeycomb-lifshitz-magnet"
+ ],
+ [
   "レゲットモード",
   "Leggett mode",
   "複数の凝縮成分の相対位相が揺れる集団振動。",
   "topic/2612/2026-12-16_flat-band-superconductors-subgap-phase-absorption"
+ ],
+ [
+  "案内中心",
+  "Guiding center",
+  "速い旋回運動を平均して得られる軌道の中心をいう。",
+  "topic/2612/2026-12-21_single-electron-squeezing-and-upconversion"
  ],
  [
   "位相緩和率",
@@ -588,6 +624,12 @@
   "topic/2612/2026-12-18_hydrogen-scattering-from-tungsten-surfaces"
  ],
  [
+  "局所モーメント",
+  "Local moment",
+  "ある場所に電子のスピンが残り、磁場に応答できる状態。",
+  "topic/2612/2026-12-21_exchange-field-and-charge-fluctuations"
+ ],
+ [
   "局所極小",
   "Local minimum",
   "周囲の微小な変形に対してエネルギーが高くなる配置。",
@@ -636,6 +678,12 @@
   "topic/2612/2026-12-16_altermagnetic-multipoles-charge-and-pairing"
  ],
  [
+  "結合の偏極率",
+  "Spin polarization of the coupling",
+  "上下のスピンで電極との結合がどれほど異なるかを表す無次元量。",
+  "topic/2612/2026-12-21_exchange-field-and-charge-fluctuations"
+ ],
+ [
   "結晶場",
   "Crystal field",
   "周囲の原子やイオンがつくる電場によって、磁性イオンの電子状態が結晶の方向に応じて異なるエネルギーをもつ効果。",
@@ -682,6 +730,12 @@
   "Frozen-phonon calculation",
   "振動モードに沿って原子を所定量だけずらし、その配置でエネルギーを求める計算。",
   "topic/2612/2026-12-17_resonant-phonons-select-spiral-domains"
+ ],
+ [
+  "交換磁場",
+  "Exchange field",
+  "周囲の電子との相互作用が、局在電子のスピンの向きによって異なるエネルギー変化を生む効果を磁場に換算したもの。",
+  "topic/2612/2026-12-21_exchange-field-and-charge-fluctuations"
  ],
  [
   "交換相互作用",
@@ -742,6 +796,12 @@
   "High-entropy alloy",
   "複数の主要元素を同程度の割合で混ぜた合金の総称である。",
   "topic/2612/2026-12-20_disorder-electron-transport-high-entropy-alloys"
+ ],
+ [
+  "混成幅",
+  "Hybridization width",
+  "局在軌道の電子が電極へ移れるために、軌道のエネルギー分布が広がる尺度。",
+  "topic/2612/2026-12-21_exchange-field-and-charge-fluctuations"
  ],
  [
   "差分反射分光",
@@ -822,6 +882,12 @@
   "topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy"
  ],
  [
+  "磁気長",
+  "Magnetic length",
+  "磁場中で電子の量子運動の広がりを決める長さで、磁場の平方根に反比例する。",
+  "topic/2612/2026-12-21_single-electron-squeezing-and-upconversion"
+ ],
+ [
   "磁区分率",
   "Domain fraction",
   "全Niサイトのうち、特定の縞方向の磁区に割り当てられたサイトの割合。",
@@ -850,6 +916,12 @@
   "Weak and strong novelty",
   "物理・材料同一性の条件を通った新材料を、学習集合に匿名一致があれば弱い新規性、なければ強い新規性と分類する。",
   "topic/2612/2026-12-16_benchmarking-new-crystal-prototype-discovery"
+ ],
+ [
+  "周波数上方変換",
+  "Frequency upconversion",
+  "低い周波数の励起を高い周波数の励起へ移し、量子一個当たりのエネルギーを増やす操作である。",
+  "topic/2612/2026-12-21_single-electron-squeezing-and-upconversion"
  ],
  [
   "充填率",
@@ -898,6 +970,12 @@
   "Hydrogen coverage",
   "表面にある吸着水素の量を、基準とする単層に対する比で表した量で、単位にはMLを用いる。",
   "topic/2612/2026-12-18_hydrogen-scattering-from-tungsten-surfaces"
+ ],
+ [
+  "数値繰り込み群",
+  "Numerical renormalization group",
+  "電極の電子状態をエネルギーの尺度ごとに分け、高いエネルギーから順に不純物との結合を取り込む計算法。",
+  "topic/2612/2026-12-21_exchange-field-and-charge-fluctuations"
  ],
  [
   "整合吸着層",
@@ -1002,6 +1080,12 @@
   "topic/2612/2026-12-16_altermagnetic-multipoles-charge-and-pairing"
  ],
  [
+  "待ち時間の生存関数",
+  "Waiting-time survival function",
+  "新しく始まった区間の長さが、指定した時間を超える確率。",
+  "topic/2612/2026-12-18_heavy-tailed-forcing-shapes-stationary-distributions"
+ ],
+ [
   "代表体積要素",
   "Representative volume element",
   "粒子の集団をひとまとめにして、その力学的な性質を連続体の一点に対応させるための小領域をいう。",
@@ -1030,6 +1114,18 @@
   "Unit cell",
   "並進によって結晶を繰り返し表現できる基本領域。",
   "topic/2612/2026-12-17_mattergen2-high-k-dielectrics"
+ ],
+ [
+  "断熱不変量",
+  "Adiabatic invariant",
+  "外部条件が運動の周期に比べてゆっくり変わるとき、ほぼ一定に保たれる量をいう。",
+  "topic/2612/2026-12-21_single-electron-squeezing-and-upconversion"
+ ],
+ [
+  "中間原子価",
+  "Mixed valence",
+  "原子や分子の局在軌道で、電子数の異なる状態が強く混ざる状況。",
+  "topic/2612/2026-12-21_exchange-field-and-charge-fluctuations"
  ],
  [
   "中間散乱関数",
@@ -1066,6 +1162,12 @@
   "Jump diffusion",
   "粒子が特定の安定位置の近くにしばらく滞在し、ときどき別の位置へ移る運動をいう。",
   "topic/2612/2026-12-20_benzene-diffusion-on-supported-monolayers"
+ ],
+ [
+  "直交位相成分",
+  "Quadratures",
+  "調和振動の状態を表す位置と運動量のように、互いに共役な二つの成分をいう。",
+  "topic/2612/2026-12-21_single-electron-squeezing-and-upconversion"
  ],
  [
   "直接ギャップ",
@@ -1116,6 +1218,12 @@
   "topic/2612/2026-12-15_exciton-decay-at-organic-metal-interfaces"
  ],
  [
+  "電荷縮退点",
+  "Charge degeneracy point",
+  "電子数の異なる二つの状態が同じエネルギーをもつ条件。",
+  "topic/2612/2026-12-21_exchange-field-and-charge-fluctuations"
+ ],
+ [
   "電荷密度波",
   "Charge density wave",
   "平均電子密度が空間的に周期変調した状態。",
@@ -1126,6 +1234,12 @@
   "Electron–hole pair",
   "金属中の電子が占有状態から空いた状態へ移ると、移った電子と元の状態にできた空きが一組生じる。",
   "topic/2612/2026-12-18_hydrogen-scattering-from-tungsten-surfaces"
+ ],
+ [
+  "電子スピン共鳴",
+  "Electron spin resonance",
+  "磁場中でエネルギーが分かれたスピン状態の間に、適切な周波数の電磁場を加えて遷移を起こす現象。",
+  "topic/2612/2026-12-21_exchange-field-and-charge-fluctuations"
  ],
  [
   "凍結不規則性",
@@ -1278,6 +1392,12 @@
   "topic/2612/2026-12-18_force-errors-and-crystal-relaxation"
  ],
  [
+  "付加雑音",
+  "Added noise",
+  "入力の揺らぎを理想的に変換した成分に加わる余分な揺らぎをいう。",
+  "topic/2612/2026-12-21_single-electron-squeezing-and-upconversion"
+ ],
+ [
   "副格子",
   "Sublattice",
   "格子内で繰り返し現れるサイトの組。",
@@ -1416,10 +1536,22 @@
   "topic/2612/2026-12-19_soft-glass-stochastic-equation-recovery"
  ],
  [
+  "粒子・正孔対称性",
+  "Particle–hole symmetry",
+  "電子を取り除いた空き状態を正孔と呼び、電子と正孔を入れ替えたときに物理法則が対応する性質。",
+  "topic/2612/2026-12-21_exchange-field-and-charge-fluctuations"
+ ],
+ [
   "量子計量",
   "Quantum metric",
   "運動量を少し変えたときにブロッホ状態の軌道構成がどれだけ変わるかを表す量。",
   "topic/2612/2026-12-16_flat-band-superconductors-subgap-phase-absorption"
+ ],
+ [
+  "臨界回転",
+  "Critical rotation",
+  "回転角周波数が面内の調和トラップの角周波数に等しくなり、遠心効果が面内の閉じ込めを打ち消す条件。",
+  "topic/2612/2026-12-18_self-bound-rotating-molecular-condensates"
  ],
  [
   "励起子同士の消滅",

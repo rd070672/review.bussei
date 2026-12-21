@@ -52,10 +52,9 @@ function controls(root) {
 // $ and ~ reuse the next equation and code span. [text] supplies link text,
 // and [] keeps an English source title. Never insert markup from the dictionary.
 export function editBlocks(html,edits,blocks=[],matched=new Set()){
- return html.replace(/<(p|li|td|th)>(.*?)<\/\1>/gs,(original,tag,body)=>{
-   if(!japanese.test(body))return original
-   if(tag==='li'&&body.startsWith('<p>'))return '<li>'+editBlocks(body,edits,blocks,matched)+'</li>'
-   if(body.includes('<p>'))return original
+ // Translate leaf blocks only. In nested lists an outer li must not consume
+ // the closing tag of its first child or split a paragraph from its equation.
+ return html.replace(/<(p|li|td|th)>((?:(?!<(?:li|p)>).)*?)<\/\1>/gs,(original,tag,body)=>{
    const slots={a:[],code:[],'mjx-container':[]}
    const key=body.replace(/<\/?strong>/g,'**').replace(/<(mjx-container|code|a)\b([^>]*)>(.*?)<\/\1>(<sup><a\b[^>]*>\[\d+\]<\/a><\/sup>)?/gs,(part,type,attrs,text,citation="")=>{
      slots[type].push({part,attrs,citation})
@@ -81,6 +80,22 @@ export function editBlocks(html,edits,blocks=[],matched=new Set()){
    const id=blocks.length
    blocks.push(body.replace(/<mjx-container\b.*?<\/mjx-container>/gs,'<i data-equation></i>'))
    return '<'+tag+' data-en-block="'+id+'">'+content+'</'+tag+'>'
+ })
+}
+// MathJax renders CJK annotations as one SVG text node per full-width
+// glyph. Translate the label as a unit, centered in its original space.
+// Leave the equation paths, coordinates and mathematical symbols intact.
+export function localizeMathLabels(html,translate) {
+ return html.replace(/<mjx-container\b[^>]*>.*?<\/mjx-container>/gs,eq=>{
+   if(!japanese.test(eq))return eq
+   return eq.replace(/(<g data-mml-node="mtext"[^>]*>)((?:<text\b[^>]*>[^<]+<\/text>)+)<\/g>/g,(whole,group,nodes)=>{
+     const label=nodes.replace(/<[^>]+>/g,'')
+     if(!japanese.test(label))return whole
+     const value=translate(label)
+     if(value===label)return whole
+     const center=Array.from(label).length*500
+     return group+'<text transform="scale(1,-1)" x="'+center+'" text-anchor="middle" font-size="760px" font-family="serif">'+esc(value)+'</text></g>'
+   }).replace(/<mtext>([^<]+)<\/mtext>/g,(whole,label)=>japanese.test(label)?'<mtext>'+esc(translate(label))+'</mtext>':whole)
  })
 }
 function englishHTML(html,translate,originals,url,canonical,glossary) {
@@ -219,7 +234,7 @@ export function withEnglish(config){
      if(process.env.BUSSEI_EN_CHECK||sync)throw Error(message)
      console.warn(message)
    }
-   let out=englishHTML(edited,translate,originals,url,canonical,glossary)
+   let out=englishHTML(localizeMathLabels(edited,translate),translate,originals,url,canonical,glossary)
      .replace(/([a-zA-Z.,])(<a\b[^>]*>[a-zA-Z])/g,'$1 $2')
      .replace(/([a-zA-Z]<\/a>)([a-zA-Z])/g,'$1 $2')
    const title=translate(ctx.pageData.title||ctx.pageData.frontmatter?.title||ctx.page)
