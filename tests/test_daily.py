@@ -930,6 +930,22 @@ class DailyTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             publish.topic_path('2027-01-01','../bad')
 
+    def test_explicit_manual_choices_and_disabled_scheduler(self):
+        settings = dict(SETTINGS,auto_limit=0)
+        (self.root/'data'/'notify-slack-2026-12-14-1.once').touch()
+        batch = [dict(ITEM,arxiv_id=f'2612.{i:05}',doi=None) for i in range(1,6)]
+        with patch.object(collect,'recent',return_value=batch) as listing, \
+                patch.object(collect,'generate',side_effect=sample_article), \
+                patch.object(publish,'commit',return_value='sha') as commit, \
+                patch.object(publish,'push'):
+            daily.run_day(self.db,settings)
+            listing.assert_not_called()
+            for choice in (False,True,None):
+                daily.run_day(self.db,settings,immediate=True,notify=choice)
+        self.assertEqual([c.kwargs['notify_once'] for c in commit.call_args_list],[False,True,False])
+        self.assertTrue(all(not c.kwargs['automatic'] for c in commit.call_args_list))
+        self.assertEqual(daily.delivery_counts(self.db,'2026-12-14'),(3,3,0))
+
     def test_opt_in_for_one_manual_post_survives_push_retry(self):
         self.init_git()
         stamp = NOW.isoformat()

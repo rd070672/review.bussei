@@ -5,5 +5,5 @@
   "prepare_jst": "10:30",
   "push_jst": "10:54",
   "stop_jst": "24:00",
-  "auto_limit": 1
+  "auto_limit": 0
 }

@@ -14,6 +14,9 @@ import daily
 
 def run():
     settings = daily.read_settings()
+    if settings['auto_limit'] == 0:
+        print('手動投稿のみの設定です。定期投稿は行いません。')
+        return
     today = daily.now().date()
     start, _, end = daily.schedule(settings, today)
     if not start <= daily.now() < end:

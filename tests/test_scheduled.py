@@ -24,6 +24,8 @@ class ScheduleTests(TestCase):
         self.mock(catalog,'DATABASE',db)
         self.connect = self.mock(catalog,'connect',side_effect=lambda:real_connect(db))
         self.current = datetime(2026,12,18,10,30,tzinfo=daily.JST)
+        self.settings = dict(daily.read_settings(), auto_limit=1)
+        self.mock(daily,'read_settings',return_value=self.settings)
         self.clock = self.mock(daily,'now',return_value=self.current)
         self.runner = self.mock(daily,'run_day',return_value=self.current.date())
         self.sleep = self.mock(daily,'sleep',side_effect=AssertionError('unexpected wait'))
@@ -32,6 +34,13 @@ class ScheduleTests(TestCase):
         obj = patch.object(*args,**kwargs)
         self.addCleanup(obj.stop)
         return obj.start()
+
+    def test_manual_only_ignores_old_scheduled_tasks(self):
+        self.settings['auto_limit'] = 0
+        scheduled.run()
+        self.connect.assert_not_called()
+        self.runner.assert_not_called()
+        self.sleep.assert_not_called()
 
     def test_running_watch_does_not_touch_db(self):
         with daily.single_instance('schedule.lock'):

@@ -120,8 +120,8 @@ def read_settings():
         raise ValueError('daily.json の generator に codex を指定してください')
     if s.get('daily_source') != collect.RECENT:
         raise ValueError('daily_source に cond-mat の先頭50件を指定してください')
-    if type(s.get('auto_limit')) is not int or not 1 <= s['auto_limit'] <= DAILY_LIMIT:
-        raise ValueError('auto_limit は1〜5の整数で指定してください')
+    if type(s.get('auto_limit')) is not int or not 0 <= s['auto_limit'] <= DAILY_LIMIT:
+        raise ValueError('auto_limit は0〜5の整数で指定してください（0は手動のみ）')
     schedule(s,now().date())
     return s
 
@@ -163,8 +163,10 @@ def delivery_counts(db, day):
     return len(runs), len(runs) + missing, automatic
 
 
-def run_day(db, settings, *, immediate=False):
+def run_day(db, settings, *, immediate=False, notify=None):
     started = now()
+    if not immediate and settings['auto_limit'] == 0:
+        return started.date()
     start, target, end = schedule(settings,started.date())
     if immediate:
         # Use the same daily draw and retry rules, without waiting for the watch window.
@@ -195,11 +197,11 @@ def run_day(db, settings, *, immediate=False):
             AND id > coalesce((SELECT max(id) FROM runs WHERE state='pushed'
                                AND substr(finished_at,1,10)=?),0)""", (day,day)).fetchone():
         return started.date()
-    # A local request is tied to one JST day and draw, even across retries.
+    # An explicit choice overrides an existing one-off request for this draw.
     notice = publish.ROOT / 'data' / f'notify-slack-{day}-{slot}.once'
-    notify_once = immediate and notice.is_file()
+    notify_once = immediate and (notice.is_file() if notify is None else notify)
     if immediate:
-        print('手動投稿の公開成功後にSlackへ通知します。' if notify_once else
+        print(f'公開成功後、{day}の更新記事をまとめてSlackに1通送信します。' if notify_once else
               '今回の手動投稿はSlackに通知しません。', flush=True)
     query = settings['daily_source']
     with db:
@@ -231,7 +233,7 @@ def run_day(db, settings, *, immediate=False):
             db.executemany('INSERT INTO article_papers VALUES(?,?)',
                            [(path,pid) for pid in refs | {topic['paper_id']}])
             db.execute("UPDATE runs SET state='committed',article=? WHERE id=?", (path,run_id))
-        if notify_once:
+        if immediate and notice.is_file():
             # A pending push reuses this commit, including its notification trailer.
             try:
                 notice.unlink(missing_ok=True)
@@ -256,32 +258,50 @@ def main():
     parser = argparse.ArgumentParser()
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument('--now',action='store_true',help='今すぐ1本処理し、GitHubへ送信して終了')
+    mode.add_argument('--menu',action='store_true',help='通知の有無を選んで1本投稿')
     mode.add_argument('--watch',action='store_true',help='この画面を開いている間のみ実行')
     mode.add_argument('--check-source',action='store_true',help='一覧と既報件数を確認。抽選・生成・投稿なし')
+    parser.add_argument('--notify',action=argparse.BooleanOptionalAction,default=None,
+                        help='手動投稿の公開成功後に当日分をまとめてSlackに通知')
     args = parser.parse_args()
+    if args.notify is not None and not args.now:
+        parser.error('通知の指定は --now と一緒に使用してください。')
+    if args.menu:
+        print('1  新しい記事を1本公開（Slack通知なし）')
+        print('2  新しい記事を1本公開（当日分をまとめてSlackに通知）')
+        try:
+            choice = input('番号を選択してください（Enterで終了） > ').strip()
+        except EOFError:
+            return
+        if choice not in ('1','2'):
+            print('投稿せずに終了します。')
+            return
+        args.now, args.notify = True, choice == '2'
     settings = read_settings()
+    if args.watch and settings['auto_limit'] == 0:
+        print('手動投稿のみの設定です。自動投稿は開始しません。')
+        return
     if not catalog.DATABASE.is_file():
         raise SystemExit('先に scripts/catalog.py でCSVを移行してください')
     with closing(catalog.connect()) as db:
         print('登録済み論文',db.execute('SELECT count(*) FROM papers').fetchone()[0])
-        print('日本時間',settings['prepare_jst'],'収集開始',settings['push_jst'],'以降にGitHubへ送信、',settings['stop_jst'],'終了')
-        print(f"新規記事は自動・手動合わせて1日最大{DAILY_LIMIT}本。残り枠の範囲で自動投稿は1日最大{settings['auto_limit']}本です。")
+        print(f'新規記事は日本時間で1日最大{DAILY_LIMIT}本です。')
         if args.check_source:
             items = collect.recent()
             print('取得',len(items),'件　未掲載',len(collect.candidates(db,items)),'件')
             return
         if not args.watch and not args.now:
-            print('設定確認のみ。自動投稿を行う場合は --watch を指定してください。')
+            print('設定確認のみ。投稿する場合は --now または --now --notify を指定してください。')
             return
         catalog.sync_published(db, publish.ROOT)
         collect.codex_binary()
         if args.now:
             with single_instance():
                 print('手動で1本処理し、GitHubへ送信します。',flush=True)
-                return run_day(db,settings,immediate=True)
+                return run_day(db,settings,immediate=True,notify=args.notify)
         # A sleeping watcher must not block --now. Only one writer can draw or send.
         with single_instance('schedule.lock'):
-            print('日次処理を開始しました。GitHub公開・Slack通知が有効です。Ctrl+C で終了します。',flush=True)
+            print('日次処理を開始しました。Ctrl+C で終了します。',flush=True)
             while True:
                 try:
                     with single_instance(skip_busy=True) as acquired:

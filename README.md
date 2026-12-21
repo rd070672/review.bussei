@@ -10,8 +10,10 @@
 
 - 手書きの原稿は src/topic/YYMM/YYYY-MM-DD_slug.md に置き、src/index.md と .vitepress/config.mts に登録します。執筆要領は src/ARTICLE_GUIDE.md です。
 - PowerShell で `.\up --check` により対象確認、`.\up` でサイトを送信します。`.\up 2612` は該当月の追跡済み原稿だけを送信します。運用スクリプト自体の変更は別途 git add と commit が必要です。
-- 論文の選定・生成にはローカルの Python、Codex と [従来の運用手順](AUTOMATION.md) を使用します。`.\Start-Arxiv.cmd --check-source` で取得を確認します。`.\Start-Arxiv.cmd` は定時実行、--now は即時投稿です。原本側のタスクと重ねて動かさないでください。data/ の SQLite、ログ、作業用ファイルは送信しません。
-- ランキングは毎日 05:23 JST と手動実行時に更新します。自動投稿後の Slack 通知には Settings → Secrets and variables → Actions で SLACK_WEBHOOK_URL の登録が必要です。未設定時は通知をスキップします。
+- 新しい論文レビューは手動投稿のみです。`.\Start-Arxiv.cmd` を起動して、1（通知なし）か2（当日の更新記事をまとめてSlackに通知）を選びます。Enterで終了します。
+- 直接実行する場合、通知なしは `.\Start-Arxiv.cmd --now --no-notify`、通知ありは `.\Start-Arxiv.cmd --now --notify` です。どちらも1本を生成して公開します。通知ありをその日の最後に選ぶと、それまでの通知なしの記事も1通にまとまります。
+- `.\Start-Arxiv.cmd --check-source` は取得確認のみです。手順と再送時の扱いは [投稿の運用手順](AUTOMATION.md) にあります。data/ の SQLite、ログ、作業用ファイルは送信しません。
+- ランキングの更新は毎日05:23 JSTと手動実行時です。記事の生成やSlack通知は行いません。Slackの送信先はGitHub Actionsのリポジトリシークレット `SLACK_WEBHOOK_URL` です。
 
 ## 既存記事の修正と演習の追加
 
