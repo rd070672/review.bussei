@@ -22,6 +22,7 @@ hero:
 ## トピック記事
 
 ### 2026年12月21日更新
+- [単一電子の交換磁場は電荷が揺らぐとどう変わるか](topic/2612/2026-12-21_exchange-field-and-charge-fluctuations)
 - [単電子を強磁場へ運ぶと量子数を保ったまま位置の揺らぎが縮む](topic/2612/2026-12-21_single-electron-squeezing-and-upconversion)
 - [キラルな粒状梁で弾性波の伝わる速さが逆転する仕組み](topic/2612/2026-12-21_chiral-granular-beam-wave-dispersion)
 
