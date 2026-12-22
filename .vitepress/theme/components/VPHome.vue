@@ -167,17 +167,20 @@ import { VPHomeHero } from 'vitepress/theme'
 }
 .home-articles :deep(details.custom-block[open]) { padding-bottom: 16px; }
 @media (min-width: 760px) {
+  .home-articles {
+    --date-column: 12rem;
+  }
   .home-articles :deep(h3) {
     float: left;
     clear: left;
     margin: 0;
-    padding-top: 16px;
+    width: var(--date-column);
+    padding: 30px 0 0 20px;
   }
-  .home-articles :deep(ul) {
-    padding: 8px 0 8px 164px;
-    border-bottom: 1px solid var(--vp-c-divider);
+  /* Reserve the date column for every row, including rows below the float. */
+  .home-articles.vp-doc :deep(h3 + ul:has(.field-badge)) {
+    padding-inline-start: var(--date-column);
   }
-  .home-articles :deep(ul:last-child) { border-bottom: none; }
   .home-articles :deep(li a) { padding: 5px 0; }
 }
 </style>

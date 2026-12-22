@@ -49,24 +49,25 @@ const { error, setFavorite } = useFavorites(() => {
   color: var(--vp-c-text-2);
   font-size: 14px;
 }
-.favorites ul {
-  padding: 0;
-  list-style: none;
-  border-top: 1px solid var(--vp-c-divider);
-}
+/* The shared article card supplies padding and a single divider between rows. */
 .favorites li {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  margin: 0;
-  padding: 18px 0;
-  border-bottom: 1px solid var(--vp-c-divider);
 }
-time { margin-left: 12px; vertical-align: middle; }
+.favorites li > div {
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+}
+.favorites .field-badge { max-width: 100%; white-space: normal; }
+time { white-space: nowrap; }
 li a {
-  display: block;
-  margin-top: 6px;
+  flex-basis: 100%;
+  min-width: 0;
   font-weight: 600;
   text-decoration: none;
   color: var(--vp-c-text-1);
