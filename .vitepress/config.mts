@@ -11,7 +11,7 @@ import published from './published.json'
 import { fileURLToPath, URL } from 'node:url'
 import { defineConfig } from 'vitepress'
 import { fields, renderArticle, siteOrigin } from './fields.mjs'
-import { exploreArticle, saveResearch } from './research.mjs'
+import { addResearchLinks } from './research.mjs'
 import { groupHomeArticles } from './home-articles.mjs'
 import { addRelated, relatedArticles } from './related.mjs'
 import { articleEmphasis } from './markdown-display.mjs'
@@ -46,7 +46,7 @@ export default defineConfig(withEnglish({
             (_, y, m, d) => '### 記事公開日 ' + y + '-' + m.padStart(2,'0') + '-' + d.padStart(2,'0'))
         } else if (/^(topic|focus)\//.test(state.env.relativePath ?? '')) {
           const slug = state.env.relativePath.replace(/\.md$/, '')
-          state.src = addRelated(renderArticle(exploreArticle(state.src, slug), slug), relatedArticles().get(slug))
+          state.src = addRelated(renderArticle(addResearchLinks(state.src), slug), relatedArticles().get(slug))
         }
       })
     },
@@ -79,7 +79,7 @@ export default defineConfig(withEnglish({
     ]
   },
 
-  async buildEnd(site) { await math.buildEnd(site); saveResearch(site) },
+  buildEnd: math.buildEnd,
 
   head: [
     ['script', {}, analyticsScript(siteOrigin)],
@@ -127,7 +127,6 @@ export default defineConfig(withEnglish({
     nav: [
       { text: 'ホーム', link: '/' },
       { text: '最新記事', link: '/#recent' },
-      { text: '論文を探す', link: '/explore' },
       {
         text: '分野別記事',
         activeMatch: '^/fields/',

@@ -1,6 +1,3 @@
-import {readFileSync,writeFileSync} from 'node:fs'
-import {join} from 'node:path'
-import published from './published.json' with {type:'json'}
 import titles from './resource-titles.json' with {type:'json'}
 // Only classify the featured work. Related studies and references are excluded.
 const methods=[
@@ -85,11 +82,8 @@ export function classify(source){
  })
  return {material,method,quantity,links}
 }
-const records=new Map()
-export function exploreArticle(source,slug){
+export function addResearchLinks(source){
  const data=classify(source)
- const title=source.match(/^# (.*)$/m)?.[1]
- if(title&&published[slug])records.set(slug,{slug,title,date:published[slug],...data})
  if(!Object.keys(data.links).length)return source
  const items=sites.filter(site=>data.links[site]).map(site=>{
   const path=data.links[site]
@@ -98,7 +92,4 @@ export function exploreArticle(source,slug){
  const panel='<aside class="research-links"><strong>この記事を理解・再現するには</strong>'+items.join('')+'</aside>\n\n'
  const match=source.match(/^## (?:7[.．]|8[.．]|参考文献)/m)
  return match?source.slice(0,match.index)+panel+source.slice(match.index):source+'\n\n'+panel
-}
-export function saveResearch(site){
- writeFileSync(join(site.outDir,'research-index.json'),JSON.stringify([...records.values()].sort((a,b)=>b.date.localeCompare(a.date))))
 }

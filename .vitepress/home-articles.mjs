@@ -43,7 +43,6 @@ export function groupHomeArticles(source, published = {}) {
     months.get(entry.month).push(entry)
   }
   const sections = [
-    '<div class="explore-links"><a href="/explore">物質・手法・測定量で探す</a><a href="/explore#arxiv">arXiv 新着論文をすべて見る</a></div>\n',
     '<details id="recent" class="recent-articles" open>',
     '<summary>最新記事</summary>\n',
     renderLinks(entries.slice(0, RECENT_COUNT))
