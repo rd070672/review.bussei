@@ -22,6 +22,7 @@ hero:
 ## トピック記事
 
 ### 2026年12月22日更新
+- [必ず元に戻る古典多体系のカオスを周期軌道から読み解く](topic/2612/2026-12-22_spectral-chaos-classical-permutation-circuits)
 - [原子間のスピン軌道結合がバンドのトポロジーを変える条件](topic/2612/2026-12-22_intersite-spin-orbit-band-topology)
 
 ### 2026年12月21日更新
