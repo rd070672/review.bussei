@@ -17,7 +17,7 @@ const switchPath = computed(() => {
 function switchLanguage(event) {
   if (event.currentTarget) event.currentTarget.href = switchPath.value + location.search + location.hash
 }
-const sites = ['Bussei','Review','Notes','Tools','Data & AI']
+const sites = ['Bussei','Review','Notes','Tools','Data & AI','LLM']
 const current = computed(() => site.value.title.split(' |')[0].replace(/^Bussei\.jp$/, 'Bussei'))
 const address = name => 'https://' + (name === 'Bussei' ? '' : (name==='Data & AI'?'ai':name.toLowerCase())+'.') + 'bussei.jp/'
 const slug = computed(() => frontmatter.value.articleLink || '/' + page.value.relativePath.replace(/^tool-/, 'tools/').replace(/\.md$/, ''))

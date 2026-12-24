@@ -80,7 +80,7 @@ function hasEnglish(url){
  return !list||!/^\/(?:focus|topic|calc|sys|data|elem|lab|exp|other)\//.test(url.pathname)||list.includes(url.pathname.replace(/\/$/,''))
 }
 function localizeLink(href){
- if(!href||!/^\/(?!\/)|^https:\/\/(?:(?:notes|review|tools|ai)\.)?bussei\.jp(?:\/|$)/i.test(href))return href
+ if(!href||!/^\/(?!\/)|^https:\/\/(?:(?:notes|review|tools|ai|llm)\.)?bussei\.jp(?:\/|$)/i.test(href))return href
  const url=new URL(href,currentOrigin||'https://bussei.jp')
  if(!hasEnglish(url))return href
  if(/^\/(?:en|images|assets|thermo|downloads|figures)(\/|$)|\.[a-z0-9]{1,8}$/i.test(url.pathname))return href
