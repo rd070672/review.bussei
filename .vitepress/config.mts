@@ -148,6 +148,7 @@ export default defineConfig(withEnglish({
 
       { text: '2026年12月', collapsed: false, items: [
         { text: '2026-12-24', collapsed: false, items: [
+          { text: "分極と層のずれが決めるNbOCl₂のフォノンの回転", link: '/topic/2612/2026-12-24_polarization-stacking-chiral-phonons-nbocl2' },
           { text: "量子渦はどれほどの確率で不安定になるか――音波との共鳴をランダム行列で読む", link: '/topic/2612/2026-12-24_quantum-vortex-instability-random-matrices' },
         ]},
         { text: '2026-12-23', collapsed: false, items: [
