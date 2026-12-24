@@ -147,6 +147,9 @@ export default defineConfig(withEnglish({
     sidebar: [
 
       { text: '2026年12月', collapsed: false, items: [
+        { text: '2026-12-24', collapsed: false, items: [
+          { text: "量子渦はどれほどの確率で不安定になるか――音波との共鳴をランダム行列で読む", link: '/topic/2612/2026-12-24_quantum-vortex-instability-random-matrices' },
+        ]},
         { text: '2026-12-23', collapsed: false, items: [
           { text: "乱れた超伝導体で光子の信号が急速に減衰する理由", link: '/topic/2612/2026-12-23_quasiparticle-recombination-disordered-superconductors' },
         ]},
