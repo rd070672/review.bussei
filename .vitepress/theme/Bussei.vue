@@ -27,7 +27,7 @@ const related = computed(() => links[slug.value.replace(/^\/en\//, '/').replace(
   <nav v-if="area==='top'" class="bussei-strip" aria-label="Bussei サイト一覧">
     <div>
       <a v-for="name in sites" :key="name" :href="address(name)" :aria-current="name===current?'site':undefined">
-        <img v-if="name==='Bussei'" width="24" height="24" src="/bussei.svg" alt="">{{ name==='Bussei'?'Bussei.jp':name }}
+        <img v-if="name==='Bussei'" width="24" height="24" src="/bussei.svg" alt="">{{ name==='Bussei'?'Bussei.jp':name==='Data & AI'?'AI':name }}
       </a>
       <span class="bussei-controls">
         <span class="bussei-language" translate="no">
@@ -55,7 +55,7 @@ const related = computed(() => links[slug.value.replace(/^\/en\//, '/').replace(
       <a href="https://bussei.jp/contact">お問い合わせ</a>
     </nav>
     <nav aria-label="関連サイト">
-      <a v-for="name in sites" :key="name" :href="address(name)">{{ name==='Bussei'?'Bussei.jp':name }}</a>
+      <a v-for="name in sites" :key="name" :href="address(name)">{{ name==='Bussei'?'Bussei.jp':name==='Data & AI'?'AI':name }}</a>
     </nav>
     <small>© 2026– Bussei.jp. All rights reserved.</small>
   </footer>

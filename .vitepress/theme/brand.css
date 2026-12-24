@@ -198,16 +198,50 @@ html { scroll-padding-top:calc(var(--vp-nav-height) + var(--vp-layout-top-height
 .vp-doc .research-links a{text-decoration:none;font-size:15px;overflow-wrap:anywhere}
 .research-links b{display:inline-block;margin-right:8px;color:var(--vp-c-text-2);font-weight:600}
 
-/* Keep all six destinations and language/theme controls accessible. */
-@media (max-width:780px){
- .bussei-strip > div {width:calc(100% - 24px);gap:clamp(7px,1.5vw,12px)}
- .bussei-strip .bussei-controls .VPSocialLink {display:none}
+/* Single-row site navigation. Each site shares the same width thresholds. */
+:root .bussei-strip > div { --gap:clamp(14px,3vw,38px); display:flex; flex-wrap:nowrap; gap:var(--gap); font-size:15px }
+:root .bussei-strip > div > a { font-size:inherit; flex:none; white-space:nowrap }
+:root .bussei-strip > div > a:first-child { font-size:19px; margin-right:8px }
+:root .bussei-strip > div > a:first-child::after { right:calc(-4px - var(--gap) / 2) }
+:root .bussei-language {font-size:13px}
+.site-links nav {font-size:15px}
+@media(max-width:850px){
+ :root .bussei-strip > div {width:calc(100% - 32px);--gap:clamp(10px,2vw,15px)}
+ :root .bussei-strip .bussei-controls .VPSocialLink,:root .bussei-strip .bussei-controls button::after {display:none}
 }
-@media (max-width:510px){
- :root {--vp-layout-top-height:74px}
- .bussei-strip > div {display:grid;grid-template-columns:repeat(5,auto);grid-template-rows:38px 36px;gap:0;justify-content:space-between}
- .bussei-strip > div > a {font-size:13px;justify-content:center}
- .bussei-strip > div > a:first-child {grid-column:1/3;grid-row:1;justify-self:start;font-size:16px}
- .bussei-strip > div > a:first-child img {display:block;width:20px;height:20px}
- .bussei-strip .bussei-controls {grid-column:3/6;grid-row:1;justify-self:end}
+@media(max-width:600px){
+ :root .bussei-strip > div {width:calc(100% - 20px);--gap:clamp(7px,2.2vw,12px)}
+ :root .bussei-strip > div > a:first-child {font-size:17px;margin-right:4px}
+ :root .bussei-strip > div > a:first-child::after {right:calc(-2px - var(--gap) / 2)}
+ :root .bussei-language {font-size:12px;margin-right:4px}
+ :root .bussei-strip .bussei-controls button {width:28px;justify-content:center}
+ :root .bussei-slider {width:26px;height:26px;padding:0;background:none;border:0}
+ :root .bussei-slider > span {width:26px;height:26px;background:transparent;box-shadow:none;color:var(--vp-c-text-2)}
+ :root .bussei-slider i {width:18px;height:18px}
+ .site-links nav {font-size:14px;column-gap:12px}
+}
+@media(max-width:460px){
+ :root .bussei-strip > div {width:calc(100% - 16px);--gap:clamp(6px,2.4vw,11px)}
+ :root .bussei-strip > div > a:first-child {font-size:16px}
+ :root .bussei-strip > div > a:first-child img {display:none}
+ :root .bussei-language {font-size:11px;margin-right:1px}
+ .site-links nav {font-size:13px;column-gap:10px}
+}
+@media(max-width:400px){
+ :root .bussei-strip > div {font-size:14px;--gap:9px}
+ :root .bussei-strip > div > a:first-child {font-size:15px}
+}
+@media(max-width:369px){
+ :root .bussei-strip > div {font-size:13px;--gap:8px}
+ :root .bussei-strip > div > a:first-child {font-size:14px}
+ :root .bussei-language {margin:0}
+ :root .site-links nav {font-size:12px;column-gap:8px}
+}
+@media(max-width:339px){
+ :root .bussei-strip > div {font-size:12px;--gap:7px}
+ :root .bussei-strip > div > a:first-child {font-size:13px}
+ :root .bussei-language {font-size:10px}
+}
+@media(max-width:419px){
+ :root .bussei-language .unavailable {display:block;white-space:normal;max-width:4em;text-align:center;line-height:1.25;word-break:keep-all}
 }
