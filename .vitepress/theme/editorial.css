@@ -1,0 +1,12 @@
+.review-evidence {
+  margin: 2rem 0 1rem;
+  border-left: 3px solid var(--vp-c-brand-1);
+  padding: 1.15rem 1.3rem;
+  background: var(--vp-c-bg-soft);
+  overflow-wrap: anywhere;
+  line-height: 1.85;
+}
+.review-evidence h2 { font-weight: 650; font-size: 1.1rem; }
+.review-evidence p { color: var(--vp-c-text-2); font-size: .9rem; }
+.review-evidence dt { margin-top: .7rem; font-weight: 600; }
+.review-evidence dd { margin: 0; }

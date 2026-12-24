@@ -1,5 +1,6 @@
 import { withEnglish } from './theme/english/build.mjs'
 import { analyticsScript } from './theme/analytics.mjs'
+import { verifiedArticle } from './theme/verified-article.mjs'
 import { execFileSync } from 'node:child_process'
 // 移行コミットの日付で旧記事の更新日が上書きされるのを防ぐ。
 const first = new Set(execFileSync('git', ['log','--format=%ct','--grep=^Migrate Bussei ','-1'], {encoding:'utf8'}).trim().split('\n').map(s => Number(s)*1000))
@@ -57,6 +58,7 @@ export default defineConfig(withEnglish({
   },
 
   transformPageData(page) {
+    page.editorialReview = verifiedArticle(fileURLToPath(new URL('../', import.meta.url)), page.relativePath)
     originalUpdate(page, dates.updated[page.relativePath])
     if (/^(topic|focus)\//.test(page.relativePath)) {
       page.frontmatter.lastUpdated = false
@@ -83,11 +85,6 @@ export default defineConfig(withEnglish({
 
   head: [
     ['script', {}, analyticsScript(siteOrigin)],
-    ['script', {
-      async: '',
-      src: 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7426633673243107',
-      crossorigin: 'anonymous'
-    }],
 
     ["link", { rel: "icon", type: "image/svg+xml", href: "/bussei.svg" }],
     ['link', { 
