@@ -245,3 +245,6 @@ html { scroll-padding-top:calc(var(--vp-nav-height) + var(--vp-layout-top-height
 @media(max-width:419px){
  :root .bussei-language .unavailable {display:block;white-space:normal;max-width:4em;text-align:center;line-height:1.25;word-break:keep-all}
 }
+@media(max-width:767px){
+ .bussei-strip .ai-prefix {display:none}
+}
