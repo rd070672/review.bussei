@@ -36,6 +36,7 @@
 .bussei-missing a,.VPFooter a { margin-inline:8px }
 .VPHomeHero { --bussei-teal: #afceff; --bussei-teal-light: #d5e6ff; --bussei-teal-deep: #2563eb; --wiki-lavender:#99ede3; --wiki-lavender-hover:#c2f9f2; --wiki-lavender-pressed:#6ed7cb }
 .VPButton,.VPFeature,.VPNavBarSearch .DocSearch-Button { border-radius:12px }
+.VPNavBar .VPNavBarSearch.search { display:none }
 .vp-doc p,.vp-doc li { line-height:1.9; overflow-wrap:anywhere }
 .vp-doc :is(table,pre), mjx-container[display="true"] { max-width:100%; overflow-x:auto }
 .vp-doc [class*="language-"] { border-radius:10px }
