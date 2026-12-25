@@ -144,6 +144,9 @@ export default defineConfig(withEnglish({
     sidebar: [
 
       { text: '2026年12月', collapsed: false, items: [
+        { text: '2026-12-25', collapsed: false, items: [
+          { text: "柱の上を細くして粒子の詰まりを防ぐ――微小流路で粒径分離を保つ条件", link: '/topic/2612/2026-12-25_clogging-free-lateral-particle-separation' },
+        ]},
         { text: '2026-12-24', collapsed: false, items: [
           { text: "分極と層のずれが決めるNbOCl₂のフォノンの回転", link: '/topic/2612/2026-12-24_polarization-stacking-chiral-phonons-nbocl2' },
           { text: "量子渦はどれほどの確率で不安定になるか――音波との共鳴をランダム行列で読む", link: '/topic/2612/2026-12-24_quantum-vortex-instability-random-matrices' },
