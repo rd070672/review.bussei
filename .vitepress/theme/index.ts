@@ -59,12 +59,7 @@ export default {
             ]
           : null
       },
-      'layout-bottom': () => {
-        const path = page.value.relativePath.replace(/^en\//, '')
-        return [h(Bussei, {area:'footer'}), path === 'index.md' || /^(topic|focus)\//.test(path)
-          ? h(PageScroll, { key: path })
-          : null]
-      }
+      'layout-bottom': () => [h(Bussei, {area:'footer'}), h(PageScroll)]
     })
   },
   enhanceApp({ app }) {

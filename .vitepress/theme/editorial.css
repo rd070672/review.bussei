@@ -10,3 +10,24 @@
 .review-evidence p { color: var(--vp-c-text-2); font-size: .9rem; }
 .review-evidence dt { margin-top: .7rem; font-weight: 600; }
 .review-evidence dd { margin: 0; }
+
+.editorial-links {margin:18px 0;font-size:14px;line-height:1.8;color:var(--vp-c-text-2)}
+.editorial-links a {color:var(--vp-c-brand-1);display:inline-block}
+.editorial-links a:hover {text-decoration:underline}
+.vp-doc .findings, .vp-doc :is(ul,p):has(.field-badge) {
+  padding:16px 20px; margin:20px 0; border-radius:10px;
+  background:var(--vp-c-bg-soft); border:1px solid var(--vp-c-divider);
+  overflow-wrap:anywhere;
+}
+.vp-doc .findings {border-inline-start:4px solid var(--vp-c-brand-1)}
+.vp-doc .findings p, .vp-doc .findings ul {margin:0}
+.vp-doc .findings li {margin-top:6px;line-height:1.75}
+.vp-doc :is(ul,p):has(.field-badge) {list-style:none;font-size:.92rem}
+.vp-doc ul:has(.field-badge) li {margin:0; padding:6px 0; line-height:1.7}
+.vp-doc ul:has(.field-badge) li + li {border-top:1px solid var(--vp-c-divider)}
+@media(max-width:600px){.vp-doc .findings,.vp-doc :is(ul,p):has(.field-badge){padding:12px 14px}}
+
+.research-links{gap:10px 20px;line-height:1.7;margin-bottom:16px}
+.vp-doc .research-links{display:grid;border:1px solid var(--vp-c-divider);background:var(--vp-c-bg-soft);border-radius:10px;margin-top:30px;padding:18px}
+.vp-doc .research-links a{text-decoration:none;font-size:15px;overflow-wrap:anywhere}
+.research-links b{display:inline-block;margin-right:8px;color:var(--vp-c-text-2);font-weight:600}

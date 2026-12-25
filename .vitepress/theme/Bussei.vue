@@ -2,11 +2,15 @@
 import Glossary from './english/Glossary.vue'
 import { useData } from 'vitepress'
 import { VPSocialLink } from 'vitepress/theme'
-import { computed } from 'vue'
+import { computed, onMounted, ref } from 'vue'
 import links from './connections.json'
 import articles from './english/articles.mjs'
 const props = defineProps({ area: String })
 const { site, page, frontmatter, theme, isDark } = useData()
+// Apply the browser's saved preference after hydrating the static light-mode markup.
+const mounted = ref(false)
+onMounted(() => { mounted.value = true })
+const darkActive = computed(() => mounted.value && isDark.value)
 const locale = computed(() => page.value.relativePath.startsWith('en/'))
 const switchPath = computed(() => {
   const path = '/' + page.value.relativePath.replace(/^(?:en\/)?/, '').replace(/(?:^|\/)index\.md$/, m => m.startsWith('/') ? '/' : '').replace(/\.md$/, '')
@@ -36,8 +40,8 @@ const related = computed(() => links[slug.value.replace(/^\/en\//, '/').replace(
             <span :class="{active:!locale}">JP</span><span aria-hidden="true"> | </span><span :class="{active:locale}">EN</span>
           </a>
         </span>
-        <button type="button" role="switch" aria-label="ダークモード" :aria-checked="isDark"
-          :title="isDark ? 'ライトモードに切り替え' : 'ダークモードに切り替え'"
+        <button type="button" role="switch" :aria-label="locale?'Dark mode':'ダークモード'" :aria-checked="darkActive"
+          :title="locale ? (darkActive?'Switch to light mode':'Switch to dark mode') : (darkActive?'ライトモードに切り替え':'ダークモードに切り替え')"
           @click="isDark = !isDark">
           <span class="bussei-slider"><span><i class="vpi-sun" /><i class="vpi-moon" /></span></span>
         </button>
