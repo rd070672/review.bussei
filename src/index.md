@@ -21,6 +21,9 @@ hero:
 
 ## トピック記事
 
+### 2026年12月26日更新
+- [Ni置換で超伝導が消えても温度に比例する抵抗率が残る理由をCeCoIn₅の電子構造から探る](topic/2612/2026-12-26_hybridization-planckian-metallicity-cecoin5)
+
 ### 2026年12月25日更新
 - [柱の上を細くして粒子の詰まりを防ぐ――微小流路で粒径分離を保つ条件](topic/2612/2026-12-25_clogging-free-lateral-particle-separation)
 

@@ -144,6 +144,9 @@ export default defineConfig(withEnglish({
     sidebar: [
 
       { text: '2026年12月', collapsed: false, items: [
+        { text: '2026-12-26', collapsed: false, items: [
+          { text: "Ni置換で超伝導が消えても温度に比例する抵抗率が残る理由をCeCoIn₅の電子構造から探る", link: '/topic/2612/2026-12-26_hybridization-planckian-metallicity-cecoin5' },
+        ]},
         { text: '2026-12-25', collapsed: false, items: [
           { text: "柱の上を細くして粒子の詰まりを防ぐ――微小流路で粒径分離を保つ条件", link: '/topic/2612/2026-12-25_clogging-free-lateral-particle-separation' },
         ]},
