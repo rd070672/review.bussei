@@ -6,7 +6,7 @@
   - main-area: Computation and Theory
   - sub-area: Surrogate Modeling; Defects and Impurities; Thin Films and Interfaces
   - method-tag: Machine Learning; Molecular Dynamics
-- **anchor論文**: [Prototype-Guided Latent Alignment for Data-Efficient Fine-Tuning of Molecular Foundation Models](https://arxiv.org/abs/2605.29969) (arXiv:2605.29969)
+- **注目論文**: [Prototype-Guided Latent Alignment for Data-Efficient Fine-Tuning of Molecular Foundation Models](https://arxiv.org/abs/2605.29969) (arXiv:2605.29969)
 - DOI（arXiv版）　[10.48550/arXiv.2605.29969](https://doi.org/10.48550/arXiv.2605.29969)
 - ライセンス（[arXiv:2605.29969v1](https://arxiv.org/abs/2605.29969v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照論文数**: 7本

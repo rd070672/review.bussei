@@ -36,7 +36,7 @@
 
 ### 問い②：多次元パラメータ空間における設計則の一般化
 
-HIF 材料のスイッチング障壁は、A サイトカチオンの種類（イオン半径、価数）、B/B' サイトの組み合わせ、エピタキシャル歪み、結晶温度など複数の変数が複雑に絡み合う。ランドウ理論のような現象論的モデルは定性的理解を与えるが、新規組成の定量的予測には限界がある。一方で DFT は精度が高いが計算コストが高く、広大な組成空間を網羅することはできない。「どの変数を、どの方向に、どれだけ変えれば障壁が下がるか」を少ない DFT 計算で効率的に解明する手法が求められている。
+HIF 材料のスイッチング障壁は、A サイトカチオンの種類（イオン半径、価数）、B/B' サイトの組み合わせ、エピタキシャル歪み、結晶温度など複数の変数が複雑に絡み合う。ランドウ理論のような現象論的モデルは定性的理解を与えるが、新規組成の定量的予測には限界がある。一方で DFT は精度が高いが計算コストが高く、広大な組成空間を網羅できない。「どの変数を、どの方向に、どれだけ変えれば障壁が下がるか」を少ない DFT 計算で効率的に解明する手法が求められている。
 
 ### 問い③：物理知識と因果グラフをどう統合するか
 
@@ -127,7 +127,7 @@ Ghosh ら（2512.02916）が採用した LiNGAM アプローチの信頼性を�
 
 ### SHAP vs. do-SHAP：因果構造を意識した特徴帰属
 
-Parafita ら（2509.20211）の do-SHAP 研究は、材料 ML への因果推論導入という観点から重要な文脈を与える。通常の SHAP 値は、「モデルの予測への貢献度」という観点から特徴量を順位付けする際、因果グラフ上の祖先関係を無視して周辺分布を使う（marginal SHAP）か、交絡因子も含めた条件分布を使う（conditional SHAP）かという2通りの実装があるが、いずれも因果的に正しい特徴量の寄与を保証しない。do-SHAP では、do 演算子 $P(Y | \text{do}(X_S = x_S))$ に基づく **介入的クエリ** を用いることで、観察されたデータ分布ではなく介入後の分布において特徴量の貢献度を評価する。
+Parafita ら（2509.20211）の do-SHAP 研究は、材料 ML への因果推論導入という観点から重要な文脈を与える。通常の SHAP 値は、「モデルの予測への貢献度」という観点から特徴量を順位付けする際、因果グラフ上の祖先関係を無視して周辺分布を使う（marginal SHAP）か、交絡因子も含めた条件分布を使う（conditional SHAP）かという2通りの実装があるが、いずれも因果的に正しい特徴量の寄与を保証しない。do-SHAP では、do 演算子 $P(Y | \text{do}(X_S = x_S))$ に基づく **介入的クエリ** を用いれば、観察されたデータ分布ではなく介入後の分布において特徴量の貢献度を評価する。
 
 この理論的精緻化は重要であるが、Parafita らが認めるように、実際の材料データへの適用には SCM（構造因果モデル）のある程度の事前知識が必要であり、すべての材料問題に即座に適用できるわけではない。現実的な提案として、Ghosh ら（2512.02916）のように LiNGAM で因果グラフを構築した後、do-SHAP 型の評価でその信頼性を高めるというパイプラインが今後の有力な方向性といえる。
 
@@ -261,7 +261,7 @@ BaTiO₃ のように単一の極性変位が直接分極を生む「固有型�
 
 ## 参考論文一覧
 
-1. **[anchor]** Ghosh, A., Gayathri, P., Buvaneswaran, S., & Ghosh, S. (2025). *Intervention Strategies for Polarization Switching in Hybrid Improper Ferroelectrics.* arXiv:2512.02916. [https://arxiv.org/abs/2512.02916](https://arxiv.org/abs/2512.02916)  
+1. **[注目論文]** Ghosh, A., Gayathri, P., Buvaneswaran, S., & Ghosh, S. (2025). *Intervention Strategies for Polarization Switching in Hybrid Improper Ferroelectrics.* arXiv:2512.02916. [https://arxiv.org/abs/2512.02916](https://arxiv.org/abs/2512.02916)\
    LiNGAMを用いた因果探索とDFT介入計算により、ハイブリッド非固有型強誘電体の分極スイッチング障壁を制御する構造パラメータと歪み設計指針を解明した論文。
 
 2. **[background]** Ziatdinov, M., Nelson, C., Zhang, X., Vasudevan, R., Eliseev, E., Morozovska, A. N., Takeuchi, I., & Kalinin, S. V. (2020). *Causal analysis of competing atomistic mechanisms in ferroelectric materials from high-resolution Scanning Transmission Electron Microscopy data.* arXiv:2002.04245. [https://arxiv.org/abs/2002.04245](https://arxiv.org/abs/2002.04245)  

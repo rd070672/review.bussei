@@ -3,7 +3,7 @@
 - **執筆日**: 2026-05-30
 - **要旨**: 「より革新的なアイデアを」と明示的に指示されているにもかかわらず、AI研究エージェントが生成する研究アイデアは人間の後続研究より意味的に集中している（コサイン類似度 0.82〜0.84 vs 0.77）、種文献の近傍に留まっている（種との類似度 0.92 vs 人間後続研究の 0.88）、低インパクト領域に偏っている（平均引用数 50.4 vs ベースライン 54.9、p < 0.001）、差異の源泉が「新しい問い」ではなく「手法の再組み合わせ」にある（研究課題の 85.1% が種文献に既存）——本論文（arXiv:2605.27905）は 4 フレームワーク × 6 LLM × 37,802 件の生成実験から、これら 4 つのパターンを全条件で安定的に再現した。AIが科学フォーカスを縮小するという問題は、フレームワーク設計の巧緻化（自己反省・多段階検証・マルチエージェント討論）によっても解消されない。
 - **タグ**: `main-area: AI-for-science-meta-analysis` / `sub-area: scientific-exploration; diversity; LLM-agent` / `method-tag: semantic-embedding; cosine-similarity; bibliographic-coupling`
-- **anchor 論文**: [arXiv:2605.27905](https://arxiv.org/abs/2605.27905) — Yixuan Tang, Yi Yang (HKUST), 2026-05-27
+- **注目論文**: [arXiv:2605.27905](https://arxiv.org/abs/2605.27905) — Yixuan Tang, Yi Yang (HKUST), 2026-05-27
 - DOI（arXiv版）　[10.48550/arXiv.2605.27905](https://doi.org/10.48550/arXiv.2605.27905)
 - ライセンス（[arXiv:2605.27905v2](https://arxiv.org/abs/2605.27905v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照論文数**: 7本
@@ -275,7 +275,7 @@ AI for Science が加速する今、「AI は何を探索しているか、そ�
 ## 参考論文一覧
 
 1. **[arXiv:2605.27905](https://arxiv.org/abs/2605.27905)** — Tang, Yang "AI Research Agents Narrow Scientific Exploration" (2026年5月, CC BY 4.0, HKUST)  
-   **本記事の anchor 論文**。4 フレームワーク × 6 LLM × 37,802 件の大規模実験から AI 研究アイデアの意味的集中・種文献近傍留まり・低引用偏り・手法再組み合わせという 4 パターンを示した。
+   **注目論文**。4 フレームワーク × 6 LLM × 37,802 件の大規模実験から AI 研究アイデアの意味的集中・種文献近傍留まり・低引用偏り・手法再組み合わせという 4 パターンを示した。
 
 2. **[arXiv:2412.07727](https://arxiv.org/abs/2412.07727)** — "Artificial Intelligence Tools Expand Scientists' Impact but Contract Science's Focus" (2024, Nature 受理)  
    **実証的背景**。4130 万本論文の分析から「AI で個人の生産性は向上するが科学全体の探索幅が縮小する」という非対称性を実証した大規模研究。本論文の集団的損失の観察と上流段階で整合する。

@@ -6,7 +6,7 @@ description: arXiv の新着論文から、物性物理と材料科学の研究�
 
 hero:
   text: "Bussei Review"
-  tagline: "物性物理と材料科学の論文紹介\narXiv cond-mat の新着論文から"
+  tagline: "物性物理と材料科学の最新論文\n研究の背景と新たな発見を知る"
   actions:
     - theme: brand
       text: サイト案内

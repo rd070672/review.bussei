@@ -4,7 +4,7 @@
 - 要旨：機械学習原子間ポテンシャル（MLIP）の「基盤モデル」が急速に普及しつつある。MACE-MP-0のような汎用モデルは、幅広い元素の組み合わせを扱える。一方で、未知の材料にどこまで適用できるかは課題として残る。本稿は、2026年6月に公開されたレビュー論文「Six Open Questions in Machine-Learned Interatomic Potential Foundation Models」を軸に、（1）基盤モデルの定義と条件、（2）データ・モデル・スケールの設計方針、（3）長距離相互作用の扱い、（4）新しい物理の発見可能性、（5）大規模シミュレーションへのスケーラビリティ、（6）信頼できるベンチマークとは何か、という6つの問いを学部4年生向けに解説する。それぞれの問いは独立した話題ではなく、原子シミュレーション用AIが「本当に使える道具」になるための相互依存した課題群である。
 
 - AI-for-science, MLIP-foundation-model, universal-potential, long-range-interaction, benchmark, OOD-generalization, scalability, Matbench-Discovery
-- anchor論文：[Six Open Questions in Machine-Learned Interatomic Potential Foundation Models](https://arxiv.org/abs/2606.07327)
+- 注目論文：[Six Open Questions in Machine-Learned Interatomic Potential Foundation Models](https://arxiv.org/abs/2606.07327)
 - DOI（arXiv版）　[10.48550/arXiv.2606.07327](https://doi.org/10.48550/arXiv.2606.07327)
 - ライセンス（[arXiv:2606.07327v2](https://arxiv.org/abs/2606.07327v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：8本
@@ -90,7 +90,7 @@ Yuan et al.（2503.10538）による視点論文はMLIPの基盤モデルの現�
 
 ## 5. 知見の一般性と展開可能性
 
-2606.07327が提示する6つの問いは、MLIPに固有のものではなく、科学用AIの汎用的課題として読むことができる。たとえば「長距離相互作用を扱えるか」は、タンパク質のフォールディングや分子の反応ダイナミクスにも直接的に関わる問いであり、たんぱく質言語モデル（ESM3, AlphaFold3など）でも同様の課題が存在する。また「データか、モデルか」の議論は、機械学習一般のスケーリング則の議論と接続しており、材料系固有の物理的制約がどの程度「役に立つ帰納バイアス」を与えるかは、より広い機械学習研究に示唆を与える。
+2606.07327が提示する6つの問いは、MLIPに固有のものではなく、科学用AIの汎用的課題として読める。たとえば「長距離相互作用を扱えるか」は、タンパク質のフォールディングや分子の反応ダイナミクスにも直接的に関わる問いであり、たんぱく質言語モデル（ESM3, AlphaFold3など）でも同様の課題が存在する。また「データか、モデルか」の議論は、機械学習一般のスケーリング則の議論と接続しており、材料系固有の物理的制約がどの程度「役に立つ帰納バイアス」を与えるかは、より広い機械学習研究に示唆を与える。
 
 MLIPの基盤モデルから一般的な設計原理として導出できるのは、以下の命題である。第一に、幅広い元素を扱えるという「汎用性」と、特定材料系の精度という「専門性」は根本的にトレードオフである。第二に、エネルギー・力の精度が高いことと、導出量（フォノン、弾性定数、自由エネルギー）の精度が高いことは別の話であり、後者にはより高次の精度と局所的な物理の整合性が求められる。第三に、ベンチマークの設計は評価対象の応用と対応していなければならず、単一指標のリーダーボードは誤った安心感を与えうる。
 
@@ -174,7 +174,7 @@ Emergent capability（新興能力）：大規模なモデルが訓練データ�
 
 ## 9. まとめ
 
-MLIPの基盤モデルは、原子シミュレーションのあり方を根本的に変えた。MACE-MP-0の登場が示したように、単一モデルが事前訓練なしに広範な材料に適用できる時代が現実のものとなりつつあり、創薬・触媒設計・材料探索におけるデータ生成のコストを劇的に下げる可能性を持つ。2606.07327が示すように、この分野はすでに黎明期を脱し、「使えるモデルをどう作り、どう評価し、どう応用するか」という実践的問いに直面している。
+MLIPの基盤モデルは、原子シミュレーションのあり方を根本的に変えた。MACE-MP-0の登場が示したように、単一モデルが事前訓練なしに広範な材料に適用できる時代が現実のものとなりつつあり、創薬・触媒設計・材料探索におけるデータ生成のコストを大きく下げる可能性を持つ。2606.07327が示すように、この分野はすでに黎明期を脱し、「使えるモデルをどう作り、どう評価し、どう応用するか」という実践的問いに直面している。
 
 しかし依然として多くの根本的問いが未解決である。長距離相互作用の扱い方は系に依存しており、イオン液体・タンパク質-材料界面・極性表面など長距離効果が支配的な系では、現状の基盤モデルが信頼できる結果を出す保証はない。また、新しい化学空間——既存データベースには存在しないメタ安定相や高エントロピー合金、欠陥濃度の高い非平衡構造——へのOOD汎化は未検証の領域が広く残る。「モデルが正しいかどうか知る方法」すなわち不確かさ定量化とベンチマークの問いは、実応用においてとりわけ重要であり、エネルギーMAEという単一指標から実践的な多指標評価への移行が急務である。
 
@@ -184,7 +184,7 @@ MLIPの基盤モデルは、原子シミュレーションのあり方を根本�
 
 ## 参考論文一覧
 
-1. **[anchor]** Creed et al., "Six Open Questions in Machine-Learned Interatomic Potential Foundation Models," arXiv:2606.07327 (2026). [https://arxiv.org/abs/2606.07327](https://arxiv.org/abs/2606.07327)
+1. **[注目論文]** Creed et al., "Six Open Questions in Machine-Learned Interatomic Potential Foundation Models," arXiv:2606.07327 (2026). [https://arxiv.org/abs/2606.07327](https://arxiv.org/abs/2606.07327)
    — 本稿の軸となる視点論文。MLIPの基盤モデルの定義と6つの根本的未解決問題を整理し、分野のロードマップとして機能する。
 
 2. **[background]** Batatia et al., "A foundation model for atomistic materials chemistry (MACE-MP-0)," arXiv:2401.00096 (2024). [https://arxiv.org/abs/2401.00096](https://arxiv.org/abs/2401.00096)
@@ -194,13 +194,13 @@ MLIPの基盤モデルは、原子シミュレーションのあり方を根本�
    — MLIP基盤モデルの現状を網羅的にレビューし、スケーリング・アーキテクチャ・OOD汎化の課題を整理した視点論文。
 
 4. **[benchmark/support]** Riebesell et al., "Matbench Discovery — A framework to evaluate ML crystal stability predictions," arXiv:2308.14920 (2023). [https://arxiv.org/abs/2308.14920](https://arxiv.org/abs/2308.14920)
-   — 熱力学的安定性予測という実践的タスクでMLIPを評価するベンチマーク枠組み。アンカー論文の第6問「どう評価するか」の中心的参照文献。
+   — 熱力学的安定性予測という実践的タスクでMLIPを評価するベンチマーク枠組み。注目論文の第6問「どう評価するか」の中心的参照文献。
 
 5. **[benchmark/support]** Anam et al., "A Comprehensive Assessment and Benchmark Study of Large Atomistic Foundation Models for Phonons," arXiv:2509.03401 (2025). [https://arxiv.org/abs/2509.03401](https://arxiv.org/abs/2509.03401)
    — EquiformerV2・MatterSim・MACE・CHGNetをフォノン計算で系統的に評価。基盤モデルでも精密なフォノン特性には限界があることを示した。
 
 6. **[comparison/limitation]** Grasselli et al., "Long-range electrostatics in atomistic machine learning: a physical perspective," arXiv:2602.11071 (2026). [https://arxiv.org/abs/2602.11071](https://arxiv.org/abs/2602.11071)
-   — 長距離静電相互作用をMLIPに取り込む際の物理的根拠と方法論を整理。アンカー論文の第3問と直接対応する論文。
+   — 長距離静電相互作用をMLIPに取り込む際の物理的根拠と方法論を整理。注目論文の第3問と直接対応する論文。
 
 7. **[new application]** Zhang et al., "Multi-task Fine-Tuning Enables Robust OOD Generalization in Atomistic Models," arXiv:2601.08486 (2026). [https://arxiv.org/abs/2601.08486](https://arxiv.org/abs/2601.08486)
    — ファインチューニング時の表現崩壊を発見し、マルチタスクファインチューニング（MFT）でOOD性能を改善した論文。第4問（新しい物理）と第2問（モデル設計）に関係する。

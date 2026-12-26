@@ -6,7 +6,7 @@
   - main-area: Measurement and Spectroscopy
   - sub-area: Structure and Microstructure; Phase Transitions
   - method-tag: Machine Learning; First-Principles Calculations
-- **anchor論文**: [Ab-initio Crystal Structure Determination from Powder X-Ray Diffraction](https://arxiv.org/abs/2605.24594) (arXiv:2605.24594)
+- **注目論文**: [Ab-initio Crystal Structure Determination from Powder X-Ray Diffraction](https://arxiv.org/abs/2605.24594) (arXiv:2605.24594)
 - DOI（arXiv版）　[10.48550/arXiv.2605.24594](https://doi.org/10.48550/arXiv.2605.24594)
 - ライセンス（[arXiv:2605.24594v2](https://arxiv.org/abs/2605.24594v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照論文数**: 7本
@@ -64,7 +64,7 @@ PXRD は試料を微粉末として測定するため、単結晶で得られる
 
 本論文の最も重要な設計判断は「AI を構造の直接生成に使わず、物理的に正しい探索空間を定義するために使う」という発想の転換である。
 
-結晶構造は数学的に厳密な対称性制約——230 種の空間群——に支配されている。空間群が決まれば、単位胞内の原子位置はウィコフ位置（Wyckoff positions）によって体系的に分類され、独立なパラメータ数が劇的に減少する。例えばある空間群では 100 個の原子が 5 つの独立なウィコフ位置パラメータで完全に記述できる場合がある。
+結晶構造は数学的に厳密な対称性制約——230 種の空間群——に支配されている。空間群が決まれば、単位胞内の原子位置はウィコフ位置（Wyckoff positions）によって体系的に分類され、独立なパラメータ数が大幅に減少する。例えばある空間群では 100 個の原子が 5 つの独立なウィコフ位置パラメータで完全に記述できる場合がある。
 
 このウィコフ位置による「探索空間の圧縮」を最初から組み込むことで、AI が自由な高次元空間を探索する問題を、物理的に意味のある構造のみが含まれる低次元空間での探索問題に変換できる。
 
@@ -232,7 +232,7 @@ $$y_i^{\rm calc} = S \sum_{hkl} L_K |F_K|^2 \phi(2\theta_i - 2\theta_K) P_K A + 
 
 **粉末 X 線回折（PXRD）**: 粉末状の多結晶試料に X 線を照射して 2θ-強度プロファイルを測定する回折手法。単結晶 XRD と違い良質な単結晶が不要。ピーク重複による情報損失が構造解析を困難にする。
 
-**ウィコフ位置（Wyckoff Position）**: 特定の空間群において、対称操作で互いに関連づけられる結晶格子点の集合。各位置は重複度（等価点の数）と自由座標数（0〜3）を持つ。原子をウィコフ位置に割り当てることで独立パラメータ数が劇的に削減される。
+**ウィコフ位置（Wyckoff Position）**: 特定の空間群において、対称操作で互いに関連づけられる結晶格子点の集合。各位置は重複度（等価点の数）と自由座標数（0〜3）を持つ。原子をウィコフ位置に割り当てることで独立パラメータ数が大幅に削減される。
 
 **230 種の空間群（Space Groups）**: 3 次元結晶の対称性を分類する 230 種の群。並進対称性（格子）と点群対称性（回転・反転など）の組み合わせで構成される。結晶が持ちうる対称性はすべてこの 230 種のいずれかに属する。
 

@@ -6,7 +6,7 @@
   - main-area: Devices and Functional Materials
   - sub-area: Phase Transitions; Nonequilibrium and Dynamic Response; Thin Films and Interfaces
   - method-tag: Machine Learning; Molecular Dynamics
-- **anchor論文**: [Anisotropic Crystallization Kinetics and Interfacial Dynamics of Phase-Change Material Sb2S3 from Machine Learning Force Field Simulations](https://arxiv.org/abs/2605.20785) (arXiv:2605.20785)
+- **注目論文**: [Anisotropic Crystallization Kinetics and Interfacial Dynamics of Phase-Change Material Sb2S3 from Machine Learning Force Field Simulations](https://arxiv.org/abs/2605.20785) (arXiv:2605.20785)
 - DOI（arXiv版）　[10.48550/arXiv.2605.20785](https://doi.org/10.48550/arXiv.2605.20785)
 - DOI（掲載誌）　[10.1039/D6MA01400C](https://doi.org/10.1039/D6MA01400C)
 - ライセンス（[arXiv:2605.20785v2](https://arxiv.org/abs/2605.20785v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
@@ -205,7 +205,7 @@ $$E_i = \sum_{\alpha} \xi_\alpha M_\alpha(\mathbf{n}_i)$$
 
 ## 参考論文一覧
 
-1. **[arXiv:2605.20785](https://arxiv.org/abs/2605.20785)** (anchor) — Souvik Chakraborty et al., "Anisotropic Crystallization Kinetics and Interfacial Dynamics of Phase-Change Material Sb2S3 from Machine Learning Force Field Simulations" (2026). MTP-MLFF で Sb2S3 の異方的結晶成長と界面律速を初実証した本記事のアンカー論文。
+1. **[arXiv:2605.20785](https://arxiv.org/abs/2605.20785)** (anchor) — Souvik Chakraborty et al., "Anisotropic Crystallization Kinetics and Interfacial Dynamics of Phase-Change Material Sb2S3 from Machine Learning Force Field Simulations" (2026). MTP-MLFF で Sb2S3 の異方的結晶成長と界面律速を初実証した本記事の注目論文。
 
 2. **[arXiv:2304.03109](https://arxiv.org/abs/2304.03109)** (直接比較・方法論基盤) — Omar Abou El Kheir, Marco Bernasconi et al., "Unraveling the Crystallization Kinetics of the Ge2Sb2Te5 Phase Change Compound with a Machine-Learned Interatomic Potential" (2024, npj Comp. Mat.). GST225 に同手法を適用した最も重要な先行研究。拡散律速という Sb2S3 との対比を与える。
 

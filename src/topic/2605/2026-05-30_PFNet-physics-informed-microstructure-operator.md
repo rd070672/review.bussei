@@ -6,7 +6,7 @@
   - main-area: Computation and Theory
   - sub-area: Phase Transitions; Nonequilibrium and Dynamic Response; Structure and Microstructure
   - method-tag: Machine Learning; Phase-Field Method; Surrogate Modeling
-- **anchor論文**: [Physics-informed operator learning for transferable energy-dissipative microstructure dynamics](https://arxiv.org/abs/2605.07279) (arXiv:2605.07279)
+- **注目論文**: [Physics-informed operator learning for transferable energy-dissipative microstructure dynamics](https://arxiv.org/abs/2605.07279) (arXiv:2605.07279)
 - DOI（arXiv版）　[10.48550/arXiv.2605.07279](https://doi.org/10.48550/arXiv.2605.07279)
 - ライセンス（[arXiv:2605.07279v1](https://arxiv.org/abs/2605.07279v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照論文数**: 7本
@@ -202,7 +202,7 @@ Cahn-Hilliard ダイナミクスは粗大化の進行とともに定性的に変
 
 PFNet（arXiv:2605.07279）は「条件付き発展演算子の学習」という枠組みで、Cahn-Hilliard 粗大化の物理拘束付きサロゲートを実現した。エントロピーベースの状態条件付けと熱力学パラメータ変調という設計により、訓練パラメータから外れた組成・勾配エネルギー係数・形態クラスへの汎化と安定した長時間ロールアウトを達成している。
 
-同時期の競合研究 PF-PINO（2603.09693）は支配方程式残差の陽な組み込みという異なる物理拘束アプローチを採用しており、両手法の直接比較・統合は今後の重要課題である。トポロジー変化（界面の消滅・合体）への対処、多場結合系への拡張、実験データとの統合も残された問いである。相場シミュレーションのサロゲート化は材料設計の計算コストを劇的に削減する可能性を持ち、この分野は急速に成熟している。
+同時期の競合研究 PF-PINO（2603.09693）は支配方程式残差の陽な組み込みという異なる物理拘束アプローチを採用しており、両手法の直接比較・統合は今後の重要課題である。トポロジー変化（界面の消滅・合体）への対処、多場結合系への拡張、実験データとの統合も残された問いである。相場シミュレーションのサロゲート化は材料設計の計算コストを大幅に削減する可能性を持ち、この分野は急速に成熟している。
 
 ---
 

@@ -167,7 +167,7 @@ OpenAaaS のアーキテクチャが材料科学を超えて一般化できる�
 
 現代の材料インフォマティクスを支える基盤は、公開材料データベースだ。Materials Project は 15 万件超の無機化合物の DFT 計算結果（バンド構造・状態密度・弾性定数・電子構造など）を API で提供する。AFLOW は DFT ワークフローの自動管理に特化し、熱力学的安定性の高精度計算を強みとする。OQMD（Open Quantum Materials Database）は生成エネルギーの精度に注力し、機械学習ポテンシャルの学習データとして広く使われる。
 
-これらのデータベースの構築・運用指針となる概念が FAIR 原則だ。FAIR は Findable（発見可能）・Accessible（アクセス可能）・Interoperable（相互運用可能）・Reusable（再利用可能）の頭文字だ。しかし現実には、多くの高価値な実験データ——特に産業界や軍事研究から生まれるもの——は FAIR に公開することができない。OpenAaaS は「FAIR を守りながら Accessible を限定する」という新しい均衡点を、near-data execution によって実現しようとする。
+これらのデータベースの構築・運用指針となる概念が FAIR 原則だ。FAIR は Findable（発見可能）・Accessible（アクセス可能）・Interoperable（相互運用可能）・Reusable（再利用可能）の頭文字だ。しかし現実には、多くの高価値な実験データ——特に産業界や軍事研究から生まれるもの——は FAIR に公開できない。OpenAaaS は「FAIR を守りながら Accessible を限定する」という新しい均衡点を、near-data execution によって実現しようとする。
 
 ### RAG（Retrieval-Augmented Generation）の基礎
 

@@ -103,7 +103,7 @@ GPAWコードを用いた計算ではLDAに基づく交換相関汎関数を用�
 
 Skovhus & Olsenのグループ（DTU：デンマーク工科大学）はGPAWコードに基づくLR-TDDFT実装を発展させ、2021年の論文（arXiv:2110.07282）でMnBiに対してDFT+Uを含むLR-TDDFT計算を行い、実験マグノン分散との良好な一致を示した。このMnBi研究では、強相関効果を取り込むためにHubbard U補正を加え、その際の交換相関カーネルのリスケーリング手法を確立した。ストーナー連続体とマグノン分散のデリケートなバランスが、適切なカーネル処理により維持されることを示した点が重要であった。
 
-一方、2024年のSkovhus & Olsen（arXiv:2403.00525、PRB 110, 165155）では、2次元磁性体Fe₃GeTe₂の単層においてLR-TDDFTを用い、「少数マグノン」（minority magnon：磁気モーメントを増加させる非通常型の準粒子）の存在を予測した。通常のマグノンが磁気モーメントを下げる（スピン↑を↓に転換する）のに対し、少数マグノンは逆にモーメントを増加させる（スピン↓を↑に転換する）という非自明な集団励起であり、Fe₃GeTe₂の非自明なフェロ磁性バンド構造に起因する。ΓのΓ−分析（$\chi^{-+}$の解析）によりこれをコヒーレントな集団励起として同定した。この研究で導入されたモード解析ツールが、本注目論文（2604.22484）でFe・Ni・Coという元素物質に適用されたものへと洗練されている。
+一方、2024年のSkovhus & Olsen（arXiv:2403.00525、PRB 110, 165155）では、2次元磁性体Fe₃GeTe₂の単層においてLR-TDDFTを用い、「少数マグノン」（minority magnon：磁気モーメントを増加させる非通常型の準粒子）の存在を予測した。通常のマグノンが磁気モーメントを下げる（スピン↑を↓に転換する）のに対し、少数マグノンは逆にモーメントを増加させる（スピン↓を↑に転換する）という非自明な集団励起であり、Fe₃GeTe₂の非自明なフェロ磁性バンド構造に起因する。ΓのΓ−分析（$\chi^{-+}$の解析）によりこれをコヒーレントな集団励起として同定した。この研究で導入されたモード解析ツールが、注目論文（2604.22484）でFe・Ni・Coという元素物質に適用されたものへと洗練されている。
 
 **非コリニア磁性体への拡張**という観点では、2026年3月投稿のEilmsteiner, Ernst, Buczek（arXiv:2603.04111, CC BY 4.0）が、カゴメ型反強磁性体Mn₃RhについてLR-TDDFTで磁気励起スペクトルを計算した。非コリニアKKRグリーン関数法と記号代数を組み合わせた新たなスキームを提示し、非コリニア電子‐正孔（ストーナー）対へのランダウ崩壊を取り扱えることを示した。Mn₃Rhでは長波長では3つのゴールドストーンモードが線形分散を持ち、BZの中心から遠ざかるにつれてランダウ減衰が顕著になる。注目すべき発見として、同じ波数・エネルギーのマグノンでも、チラリティ（spiral winding）が異なるだけで減衰率が大きく異なることが示された。これは遍歴非コリニア磁性体特有の効果であり、Skovhus & Olsenの研究との重要な相補関係を示している。
 
@@ -250,11 +250,11 @@ Skovhus & Olsenの研究（2604.22484）は、LR-TDDFTにおけるマグノン�
 
 2. **D. Eilmsteiner, A. Ernst, P. A. Buczek**, "Dispersion and lifetimes of magnons in non-collinear magnets from time dependent density functional theory," [arXiv:2603.04111](https://arxiv.org/abs/2603.04111) (2026, CC BY 4.0). カゴメ反強磁性体Mn₃RhについてLR-TDDFT+KKR法で非コリニア遍歴磁性体のマグノンを計算し、チラリティによるランダウ減衰の非対称性を発見した論文。
 
-3. **T. Skovhus, T. Olsen**, "Minority magnons and mode branching in monolayer Fe₃GeTe₂," [arXiv:2403.00525](https://arxiv.org/abs/2403.00525), Phys. Rev. B **110**, 165155 (2024). 2次元磁性体Fe₃GeTe₂において「マグノンが磁気モーメントを増加させる」という少数マグノンを第一原理予測した論文。本注目論文のモード解析手法の直接的前作にあたる。
+3. **T. Skovhus, T. Olsen**, "Minority magnons and mode branching in monolayer Fe₃GeTe₂," [arXiv:2403.00525](https://arxiv.org/abs/2403.00525), Phys. Rev. B **110**, 165155 (2024). 2次元磁性体Fe₃GeTe₂において「マグノンが磁気モーメントを増加させる」という少数マグノンを第一原理予測した論文。注目論文のモード解析手法の直接的前作にあたる。
 
 4. **T. Skovhus, T. Olsen**, "Beyond the random phase approximation for calculating Curie temperatures in ferromagnets: application to Fe, Ni, Co and monolayer CrI₃," [arXiv:2405.00477](https://arxiv.org/abs/2405.00477) (2024). LR-TDDFTをRPA超の精度でキュリー温度計算へと拡張し、Fe・Ni・Co・CrI₃の磁気相転移温度を第一原理的に求めた論文。スピンMCへの接続点を論じている。
 
-5. **T. Skovhus, T. Olsen, H. M. Rønnow**, "Influence of static correlation on the magnon dynamics of an itinerant ferromagnet with competing exchange interactions — a first principles study of MnBi," [arXiv:2110.07282](https://arxiv.org/abs/2110.07282), Phys. Rev. Materials **6**, 054402 (2022). MnBiにDFT+UベースのLR-TDDFTを適用し、静的相関効果がマグノン分散を大きく変えることを示した論文。本注目論文グループの方法論確立に貢献した先行研究。
+5. **T. Skovhus, T. Olsen, H. M. Rønnow**, "Influence of static correlation on the magnon dynamics of an itinerant ferromagnet with competing exchange interactions — a first principles study of MnBi," [arXiv:2110.07282](https://arxiv.org/abs/2110.07282), Phys. Rev. Materials **6**, 054402 (2022). MnBiにDFT+UベースのLR-TDDFTを適用し、静的相関効果がマグノン分散を大きく変えることを示した論文。注目論文グループの方法論確立に貢献した先行研究。
 
 6. **S. V. Halilov, H. Eschrig, A. Y. Perlov, P. M. Oppeneer**, "Adiabatic spin dynamics from spin-density-functional theory: Application to Fe, Co, and Ni," Phys. Rev. B **58**, 293 (1998). 断熱スピン密度汎関数理論を用いてFe・Co・Niのスピン波剛性とキュリー温度を計算し、遍歴磁性体の磁気励起の断熱アプローチを確立した先駆的論文。LR-TDDFTとの比較基準となる。
 

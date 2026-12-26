@@ -5,7 +5,7 @@
 
 タグ: AI-for-science, solid-state-synthesis, machine-learning-interatomic-potential, Onsager-transport, ion-correlations, cellular-automaton, Ba-Ti-O, kinetic-selectivity
 
-- アンカー論文：[Ion correlations explain kinetic selectivity in diffusion-limited solid-state synthesis reactions (Nature Materials 2026)](https://doi.org/10.1038/s41563-026-02596-5)、arXiv版：[arXiv:2501.08560](https://arxiv.org/abs/2501.08560)
+- 注目論文：[Ion correlations explain kinetic selectivity in diffusion-limited solid-state synthesis reactions (Nature Materials 2026)](https://doi.org/10.1038/s41563-026-02596-5)、arXiv版：[arXiv:2501.08560](https://arxiv.org/abs/2501.08560)
 - DOI（arXiv版）　[10.48550/arXiv.2501.08560](https://doi.org/10.48550/arXiv.2501.08560)
 - DOI（掲載誌）　[10.1038/s41563-026-02596-5](https://doi.org/10.1038/s41563-026-02596-5)
 - ライセンス（[arXiv:2501.08560v2](https://arxiv.org/abs/2501.08560v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
@@ -134,7 +134,7 @@ Karan et al.の框架は「実験前にシミュレーションで合成結果�
 
 ### 高throughput固相合成スクリーニング
 
-著者らも指摘するように、本框架はハイスループット計算として活用できる。多数の合成レシピ（前駆体比・加熱プロファイルの組み合わせ）に対してReactCAシミュレーションを並列実行することで、DFT計算のコストなしに最適合成条件を探索できる。未実現材料（計算で安定だが未合成の材料）に対しても、速度論的制約から合成のしやすさを事前評価することが可能になる。
+著者らも指摘するように、本框架はハイスループット計算として活用できる。多数の合成レシピ（前駆体比・加熱プロファイルの組み合わせ）に対してReactCAシミュレーションを並列実行することで、DFT計算のコストなしに最適合成条件を探索できる。未実現材料（計算で安定だが未合成の材料）に対しても、速度論的制約から合成のしやすさを事前評価できるようになる。
 
 ### 液体様界面相モデルの検証
 
@@ -212,7 +212,7 @@ MPMorphワークフロー: Machine Learning Potential Morphologyの略で、pack
 
 ## 参考論文一覧
 
-1. **[アンカー論文]** V. Karan, M.C. Gallant, Y. Fei, G. Ceder, K.A. Persson, "Ion correlations explain kinetic selectivity in diffusion-limited solid-state synthesis reactions," Nature Materials (2026). DOI: [10.1038/s41563-026-02596-5](https://doi.org/10.1038/s41563-026-02596-5)、arXiv:[2501.08560](https://arxiv.org/abs/2501.08560)
+1. **[注目論文]** V. Karan, M.C. Gallant, Y. Fei, G. Ceder, K.A. Persson, "Ion correlations explain kinetic selectivity in diffusion-limited solid-state synthesis reactions," Nature Materials (2026). DOI: [10.1038/s41563-026-02596-5](https://doi.org/10.1038/s41563-026-02596-5)、arXiv:[2501.08560](https://arxiv.org/abs/2501.08560)
    — 本記事の中心。Ba–Ti–O系固相合成において、MLIPで計算したOnsager輸送行列（非対角成分を含む）をReactCAに組み込み、4実験を定量的再現。CC BY 4.0。
 
 2. **[方法的基盤：ReactCA]** M.C. Gallant et al., "ReactCA: A Cellular Automaton for Predicting Phase Evolution in Solid-State Reactions," arXiv:2407.19124 (2024). [https://arxiv.org/abs/2407.19124](https://arxiv.org/abs/2407.19124)

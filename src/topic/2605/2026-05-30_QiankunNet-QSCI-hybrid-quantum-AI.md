@@ -6,7 +6,7 @@
   - main-area: Computation and Theory
   - sub-area: Spin Liquids and Quantum Many-Body Systems; Electronic Structure; Devices and Functional Materials
   - method-tag: Machine Learning; Variational Monte Carlo; Neural Quantum States
-- **anchor論文**: [Transformer refined quantum sampling for strongly correlated electronic structure](https://arxiv.org/abs/2605.24617) (arXiv:2605.24617)
+- **注目論文**: [Transformer refined quantum sampling for strongly correlated electronic structure](https://arxiv.org/abs/2605.24617) (arXiv:2605.24617)
 - DOI（arXiv版）　[10.48550/arXiv.2605.24617](https://doi.org/10.48550/arXiv.2605.24617)
 - ライセンス（[arXiv:2605.24617v1](https://arxiv.org/abs/2605.24617v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照論文数**: 7本
@@ -114,7 +114,7 @@ NISQ デバイス特有の課題として、量子ゲートエラーによるサ
 
 ### 次世代量子ハードウェアとの相乗効果
 
-現在の祖冲之 3.1 プロセッサは ~100 量子ビット規模の NISQ デバイスであるが、誤り訂正付き量子コンピュータ（FT-QC）が実用化されれば USCI サンプリングの質が劇的に向上する。FT-QC 時代には 100〜200 量子ビットの高品質な量子サンプリングが可能になり、ニトロゲナーゼ P クラスターを超える系（MoFe タンパク質の FeMo コファクター、[8Fe-8S] P クラスター）への適用が視野に入る。AI による波動関数再構成は量子ハードウェアの改善と相乗効果を発揮するアーキテクチャである。
+現在の祖冲之 3.1 プロセッサは ~100 量子ビット規模の NISQ デバイスであるが、誤り訂正付き量子コンピュータ（FT-QC）が実用化されれば USCI サンプリングの質が大幅に向上する。FT-QC 時代には 100〜200 量子ビットの高品質な量子サンプリングが可能になり、ニトロゲナーゼ P クラスターを超える系（MoFe タンパク質の FeMo コファクター、[8Fe-8S] P クラスター）への適用が視野に入る。AI による波動関数再構成は量子ハードウェアの改善と相乗効果を発揮するアーキテクチャである。
 
 ---
 
@@ -130,7 +130,7 @@ NISQ デバイス特有の課題として、量子ゲートエラーによるサ
 
 ### より大規模な活性部位への挑戦
 
-ニトロゲナーゼの本当の活性部位は FeMoco（MoFe コファクター：7Fe-Mo-9S-C）であり、本論文の P クラスターはその前クラスターである。FeMoco のシミュレーションには ~100 軌道規模の活性空間が必要とされており、これは現在の技術では非常に困難である。2411.07218 は量子シミュレーションベースの QSCI でこの規模に向けたアプローチを検討しており、次の数年でどこまで到達できるかが注目される。
+ニトロゲナーゼの本当の活性部位は FeMoco（MoFe コファクター：7Fe-Mo-9S-C）であり、本論文の P クラスターはその前クラスターである。FeMoco のシミュレーションには ~100 軌道規模の活性空間が必要とされており、これは現在の技術では困難である。2411.07218 は量子シミュレーションベースの QSCI でこの規模に向けたアプローチを検討しており、次の数年でどこまで到達できるかが注目される。
 
 ### 開殻系・スピン状態の精密計算
 
@@ -148,7 +148,7 @@ $$\hat{H} = -\sum_i \frac{\nabla_i^2}{2} - \sum_{i,A} \frac{Z_A}{r_{iA}} + \sum_
 
 の固有値（エネルギー）と固有状態（波動関数）を求めることである。最初の項は電子の運動エネルギー、第2項は核–電子引力（$Z_A$ は核電荷）、最後の項が**電子–電子反発**（電子相関）を表す。
 
-「弱相関系」では電子は比較的独立に動き、ハートリー–フォック法（HF）や DFT が良い近似を与える。しかし「強相関系」では複数の電子配置が同程度の重みで基底状態に寄与し、どれか一つの配置（HF 配置）を基準に摂動展開することができない。鉄–硫黄クラスターはまさにこのような系であり、複数の d 電子が強く絡み合っている。
+「弱相関系」では電子は比較的独立に動き、ハートリー–フォック法（HF）や DFT が良い近似を与える。しかし「強相関系」では複数の電子配置が同程度の重みで基底状態に寄与し、どれか一つの配置（HF 配置）を基準に摂動展開できない。鉄–硫黄クラスターはまさにこのような系であり、複数の d 電子が強く絡み合っている。
 
 ### Slater 行列式と配置間相互作用（CI）
 
@@ -212,7 +212,7 @@ QiankunNet-QSCI（arXiv:2605.24617）は量子プロセッサ（祖冲之 3.1）
 
 ## 参考論文一覧
 
-1. **[arXiv:2605.24617](https://arxiv.org/abs/2605.24617)** (anchor) — "Transformer refined quantum sampling for strongly correlated electronic structure" (2026). QiankunNet-QSCI フレームワークの提案。[2Fe-2S] でケミカル精度、ニトロゲナーゼ P クラスターで 12 mHa 一致を達成。本記事のアンカー論文。
+1. **[arXiv:2605.24617](https://arxiv.org/abs/2605.24617)** (anchor) — "Transformer refined quantum sampling for strongly correlated electronic structure" (2026). QiankunNet-QSCI フレームワークの提案。[2Fe-2S] でケミカル精度、ニトロゲナーゼ P クラスターで 12 mHa 一致を達成。本記事の注目論文。
 
 2. **[arXiv:2405.09164](https://arxiv.org/abs/2405.09164)** (前身研究) — "Rapidly Achieving Chemical Accuracy with Quantum Computing Enforced Language Model" (2024). 同グループによる QiankunNet-VQE の先行研究。12 量子ビットでケミカル精度を示した初期実証。
 

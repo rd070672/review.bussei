@@ -6,7 +6,7 @@
   - main-area: Computation and Theory
   - sub-area: Defects and Impurities; Low-Dimensional Materials; Surrogate Modeling
   - method-tag: Machine Learning; Molecular Dynamics; Variational Monte Carlo
-- **anchor論文**: [Upscaling DFT-trained machine-learning interatomic potential toward Quantum Monte Carlo accuracy: Sulfur-vacancy migration in monolayer MoS2 as a testbed](https://arxiv.org/abs/2605.22601) (arXiv:2605.22601)
+- **注目論文**: [Upscaling DFT-trained machine-learning interatomic potential toward Quantum Monte Carlo accuracy: Sulfur-vacancy migration in monolayer MoS2 as a testbed](https://arxiv.org/abs/2605.22601) (arXiv:2605.22601)
 - DOI（arXiv版）　[10.48550/arXiv.2605.22601](https://doi.org/10.48550/arXiv.2605.22601)
 - ライセンス（[arXiv:2605.22601v1](https://arxiv.org/abs/2605.22601v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照論文数**: 7本
@@ -232,7 +232,7 @@ MoS2 は Mo 原子層を上下から S 原子層が挟むサンドイッチ構�
 
 ## 参考論文一覧
 
-1. **[arXiv:2605.22601](https://arxiv.org/abs/2605.22601)** (anchor) — "Upscaling DFT-trained machine-learning interatomic potential toward Quantum Monte Carlo accuracy: Sulfur-vacancy migration in monolayer MoS₂ as a testbed" (2026). DFT力+QMCエネルギーの多階層学習でMACEをQMC精度まで微調整する手法の提案と実証。本記事のアンカー論文。
+1. **[arXiv:2605.22601](https://arxiv.org/abs/2605.22601)** (anchor) — "Upscaling DFT-trained machine-learning interatomic potential toward Quantum Monte Carlo accuracy: Sulfur-vacancy migration in monolayer MoS₂ as a testbed" (2026). DFT力+QMCエネルギーの多階層学習でMACEをQMC精度まで微調整する手法の提案と実証。本記事の注目論文。
 
 2. **[arXiv:2505.01590](https://arxiv.org/abs/2505.01590)** (概念的基盤) — "Multi-fidelity learning for interatomic potentials: Low-level forces and high-level energies are all you need" (2025). 低レベル力と高レベルエネルギーの組み合わせで十分であるという多階層学習の基本指針を確立した論文。本論文の方法論的基盤。
 

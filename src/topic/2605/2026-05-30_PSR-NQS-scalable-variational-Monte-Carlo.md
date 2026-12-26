@@ -6,7 +6,7 @@
   - main-area: Computation and Theory
   - sub-area: Spin Liquids and Quantum Many-Body Systems; Phase Transitions
   - method-tag: Neural Quantum States; Variational Monte Carlo; Machine Learning
-- **anchor論文**: [Parallel Scan Recurrent Neural Quantum States for Scalable Variational Monte Carlo](https://arxiv.org/abs/2605.13807) (arXiv:2605.13807)
+- **注目論文**: [Parallel Scan Recurrent Neural Quantum States for Scalable Variational Monte Carlo](https://arxiv.org/abs/2605.13807) (arXiv:2605.13807)
 - DOI（arXiv版）　[10.48550/arXiv.2605.13807](https://doi.org/10.48550/arXiv.2605.13807)
 - ライセンス（[arXiv:2605.13807v1](https://arxiv.org/abs/2605.13807v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照論文数**: 7本

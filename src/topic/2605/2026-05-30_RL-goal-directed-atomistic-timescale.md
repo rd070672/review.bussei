@@ -6,7 +6,7 @@
   - main-area: Computation and Theory
   - sub-area: Nonequilibrium and Dynamic Response; Thin Films and Interfaces; Defects and Impurities
   - method-tag: Machine Learning; Molecular Dynamics; Surrogate Modeling
-- **anchor論文**: [Bridging Atomistic Simulation and Experimental Processing Timescales with Goal-Directed Deep Reinforcement Learning](https://arxiv.org/abs/2605.16214) (arXiv:2605.16214)
+- **注目論文**: [Bridging Atomistic Simulation and Experimental Processing Timescales with Goal-Directed Deep Reinforcement Learning](https://arxiv.org/abs/2605.16214) (arXiv:2605.16214)
 - DOI（arXiv版）　[10.48550/arXiv.2605.16214](https://doi.org/10.48550/arXiv.2605.16214)
 - ライセンス（[arXiv:2605.16214v1](https://arxiv.org/abs/2605.16214v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照論文数**: 7本
@@ -52,7 +52,7 @@ RL の基本枠組みは**エージェント**・**環境**・**報酬**の三�
 
 ### シリコン乾式酸化への適用
 
-O2 分子のシリコン乾式酸化は半導体デバイス製造の中核プロセスであり、MOSFET ゲート酸化膜・三次元 NAND のトンネル酸化膜など現代の半導体デバイスはすべてこのプロセスに依存している。薄膜化（gate oxide が 1 nm 以下）が進む中、原子スケールの酸化機構の精密な理解は極めて重要である。
+O2 分子のシリコン乾式酸化は半導体デバイス製造の中核プロセスであり、MOSFET ゲート酸化膜・三次元 NAND のトンネル酸化膜など現代の半導体デバイスはすべてこのプロセスに依存している。薄膜化（gate oxide が 1 nm 以下）が進む中、原子スケールの酸化機構の精密な理解は重要である。
 
 1210.7899 が示したように、Si 熱酸化には O2 分子（molecular mechanism）と O 原子（atomic mechanism）が競合し、界面では Si/SiO2 の複雑な移行領域が形成される。この反応の多くは非晶質 SiO2 のランダムな構造の中で起きる稀なイベントであり、通常の MD ではほぼアクセスできない。
 
@@ -166,7 +166,7 @@ $$G_t = \sum_{k=0}^{\infty} \gamma^k R(s_{t+k}, a_{t+k})$$
 
 ### 等変性の重要性
 
-等変ネットワークの要求は「入力に対称変換を施すと出力も対応して変換される」ことである。MLIP においては「原子配置を回転させてもエネルギー（スカラー）は不変、力（ベクトル）は同じ回転で変換される」ことが要求される。
+等変ネットワークの要求は「入力に対称変換を施すと出力も対応して変換される」ことである。MLIP では「原子配置を回転させてもエネルギー（スカラー）は不変、力（ベクトル）は同じ回転で変換される」ことが要求される。
 
 RL の方策ネットワークでは「状態（原子環境）を回転させると行動（O2 の変位方向）も同じ回転で変換される」ことが物理的に要求される。これを保証しない通常のニューラルネットワークでは、「北に移動する」という学習を「東に移動する」に適用できず、方向依存のバイアスが生じる。等変 RL は訓練データ内の方向多様性を自動的に活用し、より少ないデータで汎化する。
 
@@ -206,7 +206,7 @@ arXiv:2605.16214 は深層 RL の等変フレームワークを原子スケー�
 
 ## 参考論文一覧
 
-1. **[arXiv:2605.16214](https://arxiv.org/abs/2605.16214)** (anchor) — "Bridging Atomistic Simulation and Experimental Processing Timescales with Goal-Directed Deep Reinforcement Learning" (2026). E(3)等変深層RLによる稀な反応経路の自律発見フレームワーク。シリコン乾式酸化をベンチマークとして実証。本記事のアンカー論文。
+1. **[arXiv:2605.16214](https://arxiv.org/abs/2605.16214)** (anchor) — "Bridging Atomistic Simulation and Experimental Processing Timescales with Goal-Directed Deep Reinforcement Learning" (2026). E(3)等変深層RLによる稀な反応経路の自律発見フレームワーク。シリコン乾式酸化をベンチマークとして実証。本記事の注目論文。
 
 2. **[arXiv:2307.05394](https://arxiv.org/abs/2307.05394)** (前身研究) — Hao Tang, Ju Li et al., "Reinforcement learning-guided long-timescale simulation of hydrogen transport in metals" (2023). RL で金属中の水素長時間拡散を記述した直接の先行研究。実験と整合する拡散係数を得た。本論文の RL 材料シミュレーション枠組みの出発点。
 

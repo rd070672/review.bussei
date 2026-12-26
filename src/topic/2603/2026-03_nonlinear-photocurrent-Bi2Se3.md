@@ -16,7 +16,7 @@
 
 BPVE の実現には一つの条件がある。材料が**反転対称性**を持たないこと、すなわち点群に反転操作 $i$ が含まれないことが必要である。なぜなら、反転対称性が存在すると2次非線形光学応答のテンソルが恒等的にゼロになってしまうからだ（後述の「基礎から理解する」節を参照）。この制約は材料選択の幅を大幅に狭める。自然界に存在する非中心対称結晶は限られており、しかも BPVE が十分大きく、かつ薄膜・デバイス実装に適した材料はさらに少ない。
 
-ここに2D 材料・ファン・デル・ワールス（vdW）物質の視点が加わる。2D 材料は単層では積層に依存した対称性を持つが、二層・多層になると**積層方式によって対称性が劇的に変化する**ことが知られている。さらに最近、二つの層を相対的にひねって重ねる「モワレ工学」や、欠陥の導入、ゲート電場印加といった手法で、もともと中心対称な材料であっても反転対称性を破ることができると理解されてきた。2D 材料の BPVE研究は、MoS₂ や WS₂ などの遷移金属ダイカルコゲナイドを中心に急速に発展し、2025 年以降には理論・実験の両面で成果が相次いでいる。
+ここに2D 材料・ファン・デル・ワールス（vdW）物質の視点が加わる。2D 材料は単層では積層に依存した対称性を持つが、二層・多層になると**積層方式によって対称性が大きく変化する**ことが知られている。さらに最近、二つの層を相対的にひねって重ねる「モワレ工学」や、欠陥の導入、ゲート電場印加といった手法で、もともと中心対称な材料であっても反転対称性を破ることができると理解されてきた。2D 材料の BPVE研究は、MoS₂ や WS₂ などの遷移金属ダイカルコゲナイドを中心に急速に発展し、2025 年以降には理論・実験の両面で成果が相次いでいる。
 
 そこにトポロジカル絶縁体（TI）の視点が加わると、さらに豊かな物理が現れる。Bi₂Se₃ に代表される TI は、バルクはバンドギャップを持つ絶縁体でありながら、表面にはトポロジーに保護されたディラック型のギャップレス状態が存在する。この表面ディラックフェルミオンは強いスピン軌道相互作用を持ち、量子幾何学的な性質が特に豊かである。バルク Bi₂Se₃ は空間群 $R\bar{3}m$（中心対称）であるが、**表面では反転対称性が自然に破れており**、非線形光応答が期待される。実際、2024 年に発表された実験研究（arXiv:2301.05271）は、Bi₂Se₃ 薄膜から THz 第二高調波が発生することを世界で初めて実証し、その起源が表面のディラックフェルミオンにあることを明らかにした。
 
@@ -266,7 +266,7 @@ $D_{ab} = \int \frac{d^dk}{(2\pi)^d} \sum_n f_n \partial_{k_a} \Omega_n^c(\mathb
 スピン軌道相互作用（SOC）と反転対称性の破れが共存する系で、$\mathbf{k}$ 点でのスピン縮退がリフトされ、スピン方向と運動量方向が対応する現象。ハミルトニアンは $H_R = \alpha_R (\hat{z} \times \mathbf{k}) \cdot \boldsymbol{\sigma}$ で表される。$\alpha_R$ がラシュバパラメータで、原子番号の大きい元素系（Bi、Pb 等）では大きい。有限 BCD の発現に直接関係する。
 
 **⑥ モワレ工学（Moiré Engineering）**
-van der Waals 二層の相対ひねり角を制御して、長周期のモワレ超格子を形成する手法。ひねり角によって対称性、バンド構造（平坦バンドの出現など）、電子相関が劇的に変化する。魔法角ツイスト二層グラフェン（MATBG）での強い相関超伝導の発見（2018年）以来、急速に発展した。
+van der Waals 二層の相対ひねり角を制御して、長周期のモワレ超格子を形成する手法。ひねり角によって対称性、バンド構造（平坦バンドの出現など）、電子相関が大きく変化する。魔法角ツイスト二層グラフェン（MATBG）での強い相関超伝導の発見（2018年）以来、急速に発展した。
 
 **⑦ ベリー接続とシフトベクトル（Berry Connection and Shift Vector）**
 ブロッホ波動関数 $|u_{n\mathbf{k}}\rangle$ に対してベリー接続は $A_n^a(\mathbf{k}) = -i \langle u_{n\mathbf{k}} | \partial_{k_a} u_{n\mathbf{k}} \rangle$ で定義される。シフトベクトル $R_{mn}^a = \partial_{k_a} \phi_{mn} - A_{mm}^a + A_{nn}^a$（$\phi_{mn}$：遷移行列要素の位相）は、バンド間遷移において電子波束が実空間で移動する距離を表す。シフト電流の強度は $|R_{mn}|^2$ に比例する。
@@ -292,7 +292,7 @@ $Q_{ab}^n(\mathbf{k}) = \langle \partial_{k_a} u_{n\mathbf{k}} | (1 - P_n) | \pa
 
 ## 参考論文一覧
 
-1. **[anchor]** Vineet Kumar Sharma, Alana Okullo, Barun Ghosh, Arun Bansil, and Sugata Chowdhury, "Engineering Nonlinear Optical Responses via Inversion Symmetry Breaking in Bilayer Bi₂Se₃," arXiv:2603.24834 (2026). [CC BY 4.0]
+1. **[注目論文]** Vineet Kumar Sharma, Alana Okullo, Barun Ghosh, Arun Bansil, and Sugata Chowdhury, "Engineering Nonlinear Optical Responses via Inversion Symmetry Breaking in Bilayer Bi₂Se₃," arXiv:2603.24834 (2026). [CC BY 4.0]
 
 2. Jonathan Stensberg et al., "Observation of terahertz second harmonic generation from Dirac surface states in the topological insulator Bi₂Se₃," arXiv:2301.05271; Phys. Rev. B **109**, 245112 (2024). [CC BY 4.0] — 実験的背景：Bi₂Se₃ 表面での THz-SHG 初観測
 

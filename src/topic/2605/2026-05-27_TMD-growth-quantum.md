@@ -187,7 +187,7 @@ n_eq = N_sites · exp(- E_f / kT)
 
 TMD は一般式 MX₂ で表される層状化合物である。遷移金属 M の原子面が上下をカルコゲン原子 X で挟まれた「X-M-X」サンドイッチ構造が単位層をなし、層内は強い共有結合（M-X 間の混成軌道）で保たれる。隣接層はファンデルワールス力で結合しており、その弱い力を利用して機械的剥離（スコッチテープ法）で原子 1 層を取り出すことができる。
 
-各層の配位環境によって結晶構造（多型）が区別される。M 原子が三角柱配位（trigonal prismatic）をとるのが 2H 相または 1H 相（単層の場合は 1H と表記）であり、八面体配位（octahedral）をとるのが 1T 相である。さらに 1T 相が対称性を自発的に低下させ、2×1 の周期構造をとるものを 1T' 相と呼ぶ。同じ化学組成でも多型が異なれば電子状態は劇的に変わる：2H-MoS₂ は半導体（バンドギャップ約 1.8 eV）、1T-MoS₂ は金属的、1T'-WTe₂ はワイル半金属（トポロジカル）という具合である。
+各層の配位環境によって結晶構造（多型）が区別される。M 原子が三角柱配位（trigonal prismatic）をとるのが 2H 相または 1H 相（単層の場合は 1H と表記）であり、八面体配位（octahedral）をとるのが 1T 相である。さらに 1T 相が対称性を自発的に低下させ、2×1 の周期構造をとるものを 1T' 相と呼ぶ。同じ化学組成でも多型が異なれば電子状態は大きく変わる：2H-MoS₂ は半導体（バンドギャップ約 1.8 eV）、1T-MoS₂ は金属的、1T'-WTe₂ はワイル半金属（トポロジカル）という具合である。
 
 ### 7.2 ギブスエネルギーと相安定性
 
@@ -290,7 +290,7 @@ TMD 合成の熱力学・速度論フレームワーク（2604.19110）が確立
 
 ## 参考論文一覧
 
-1. [arXiv:2604.19110](https://arxiv.org/abs/2604.19110) — Anzar Ali et al., "Controlling Quantum Materials by Growth: Thermodynamics, Kinetics, and Defect Engineering in Transition Metal Dichalcogenides" (2026). 化学ポテンシャル・過飽和度・欠陥工学の統合フレームワークでTMD合成の全手法を横断的に整理した包括的レビュー。【アンカー論文】
+1. [arXiv:2604.19110](https://arxiv.org/abs/2604.19110) — Anzar Ali et al., "Controlling Quantum Materials by Growth: Thermodynamics, Kinetics, and Defect Engineering in Transition Metal Dichalcogenides" (2026). 化学ポテンシャル・過飽和度・欠陥工学の統合フレームワークでTMD合成の全手法を横断的に整理した包括的レビュー。【注目論文】
 
 2. [arXiv:2311.15007](https://arxiv.org/abs/2311.15007) — Voronenkov et al., "Guiding principles for the design of a chemical vapor deposition process for highly crystalline transition metal dichalcogenides" (2023). 前駆体吸着の可逆性をパラメータとするCVD核形成の解析モデルを構築し、低過飽和条件が大粒径結晶をもたらす原理的指針を示した。
 

@@ -3,7 +3,7 @@
 - **執筆日**: 2026-06-01
 - **要旨**: 熱電変換材料の探索や電子デバイスの熱管理において、格子熱伝導率 $\kappa_{\text{lat}}$ の高精度予測は中心的な課題である。第一原理計算による $\kappa_{\text{lat}}$ 評価は非調和相互作用の処理が必要で計算コストが高く、生成モデルが生み出す膨大な候補材料をスクリーニングするには不向きである。本論文（arXiv:2605.11610）は、非調和フォノン特性の第一原理データ6,966件を収録したPhonixデータベースを用いて、物理特徴量モデル・深層ニューラルネットワーク・汎用MLIPエンベディング活用モデルという三類の15サロゲートモデルを包括的にベンチマークした。ランダム分割ではMLIPエンベディングモデルが最良、しかし低 $\kappa_{\text{lat}}$ 材料の分布外（OOD）予測ではそれが最悪の部類に転落する——この逆転が示す問いこそが本記事の核心である。
 - **タグ**: `main-area: materials-informatics` / `sub-area: lattice-thermal-conductivity; phonon; thermoelectrics` / `method-tag: surrogate-model-benchmark; graph-neural-network; MLIP-embedding`
-- **anchor 論文**: [arXiv:2605.11610](https://arxiv.org/abs/2605.11610) — Wang, Yamazaki, Petersen, Ohnishi, Hippalgaonkar, Shiomi et al. (東大・NTU・BEARS), 2026-05-12
+- **注目論文**: [arXiv:2605.11610](https://arxiv.org/abs/2605.11610) — Wang, Yamazaki, Petersen, Ohnishi, Hippalgaonkar, Shiomi et al. (東大・NTU・BEARS), 2026-05-12
 - DOI（arXiv版）　[10.48550/arXiv.2605.11610](https://doi.org/10.48550/arXiv.2605.11610)
 - ライセンス（[arXiv:2605.11610v1](https://arxiv.org/abs/2605.11610v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照論文数**: 6本
@@ -220,7 +220,7 @@ Atomistic Line Equivariant Graph Neural Network の略称。本論文で最高�
 ## 参考論文一覧
 
 1. **[arXiv:2605.11610](https://arxiv.org/abs/2605.11610)** — Wang, Yamazaki, Petersen, Ohnishi, Hippalgaonkar, Shiomi et al. "Fast and Accurate Prediction of Lattice Thermal Conductivity via Machine Learning Surrogates" (2026年5月12日, CC BY 4.0)  
-   **本記事の anchor 論文**。Phonixデータベースを用いた15サロゲートモデルの包括ベンチマーク。OODでのMLIPエンベディング劣化という核心的知見を報告。
+   **注目論文**。Phonixデータベースを用いた15サロゲートモデルの包括ベンチマーク。OODでのMLIPエンベディング劣化という核心的知見を報告。
 
 2. **Ohnishi et al. (2026) npj Computational Materials** — "Phonix Database: Anharmonic Phonon Properties from First Principles" (2026)  
    **背景**。Phonix データベースの構築論文。6,966件の無機結晶の非調和フォノン特性を自動化ワークフローで計算し、本論文ベンチマークの基盤を提供。

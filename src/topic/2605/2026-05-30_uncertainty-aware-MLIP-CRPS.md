@@ -6,7 +6,7 @@
   - main-area: Computation and Theory
   - sub-area: Surrogate Modeling; Defects and Impurities; Nonequilibrium and Dynamic Response
   - method-tag: Machine Learning; Molecular Dynamics; Surrogate Modeling
-- **anchor論文**: [Uncertainty-aware Machine Learning Interatomic Potentials via Learned Functional Perturbations](https://arxiv.org/abs/2605.19939) (arXiv:2605.19939)
+- **注目論文**: [Uncertainty-aware Machine Learning Interatomic Potentials via Learned Functional Perturbations](https://arxiv.org/abs/2605.19939) (arXiv:2605.19939)
 - DOI（arXiv版）　[10.48550/arXiv.2605.19939](https://doi.org/10.48550/arXiv.2605.19939)
 - ライセンス（[arXiv:2605.19939v2](https://arxiv.org/abs/2605.19939v2)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照論文数**: 7本
@@ -200,7 +200,7 @@ arXiv:2605.19939 は気象予報の確率的モデリング技術（LFP + CRPS�
 
 ## 参考論文一覧
 
-1. **[arXiv:2605.19939](https://arxiv.org/abs/2605.19939)** (anchor) — Olga Zaghen et al., "Uncertainty-aware Machine Learning Interatomic Potentials via Learned Functional Perturbations" (2026). LFP + CRPS によるアンサンブルフリーの確率的 MLIP の提案と実証。本記事のアンカー論文。
+1. **[arXiv:2605.19939](https://arxiv.org/abs/2605.19939)** (anchor) — Olga Zaghen et al., "Uncertainty-aware Machine Learning Interatomic Potentials via Learned Functional Perturbations" (2026). LFP + CRPS によるアンサンブルフリーの確率的 MLIP の提案と実証。本記事の注目論文。
 
 2. **[arXiv:2603.12183](https://arxiv.org/abs/2603.12183)** (問題の実証) — Abhinaba Basu et al., "Proof-Carrying Materials: Falsifiable Safety Certificates for Machine-Learned Interatomic Potentials" (2026). 既存 MLIP（CHGNet, TensorNet, MACE）が安定性フィルタとして 93% のリコール欠損を示すことを実証し、形式的安全証明の必要性を訴えた論文。
 

@@ -3,7 +3,7 @@
 - **執筆日**: 2026-05-30
 - **要旨**: 機械学習粗視化分子動力学（MLCG-MD）の標準的な訓練法「力マッチング（FM）」は自由エネルギー面の勾配（一階微分）しか拘束せず、曲率（ヘッセ行列、二階微分）が未拘束のため、メタ安定状態の再現性・転移可能性・長時間ダイナミクスに根本的問題を抱えていた。本論文（arXiv:2605.12823）は CG ヘッセ行列を「モデル非依存の投影 AA ヘッセ行列（Term 1）」と「モデル依存の共分散補正（Term 2）」に分解し、ランダムプローブベクトルを使ったヘッセ行列–ベクトル積（HVP）の確率的推定で完全ヘッセ行列を構築せずに曲率情報を学習する「HVP マッチング」フレームワークを提案した。訓練に使っていない 9 種の速折れタンパク質（Chignolin～Lambda repressor）のベンチマークで、HVP マッチングは 8/9 タンパク質で力マッチングより優れた遅い集団モード（TICA）の再現性を示し、最大タンパク質 Lambda repressor（N=80 ビーズ）では TIC 0 の KL ダイバージェンスが 10.19 から 1.49 へと 85% 改善した。
 - **タグ**: `main-area: computational-biophysics` / `sub-area: coarse-grained-MD; protein-folding; free-energy-surface` / `method-tag: Hessian-matching; HVP; force-matching; TICA`
-- **anchor 論文**: [arXiv:2605.12823](https://arxiv.org/abs/2605.12823) — Murdeshwar, Shashi, Bachelor, Noid, Lokapally, Marinescu（UC Santa Cruz / GiwoTech / Penn State）, 2026, CC BY 4.0
+- **注目論文**: [arXiv:2605.12823](https://arxiv.org/abs/2605.12823) — Murdeshwar, Shashi, Bachelor, Noid, Lokapally, Marinescu（UC Santa Cruz / GiwoTech / Penn State）, 2026, CC BY 4.0
 - DOI（arXiv版）　[10.48550/arXiv.2605.12823](https://doi.org/10.48550/arXiv.2605.12823)
 - ライセンス（[arXiv:2605.12823v2](https://arxiv.org/abs/2605.12823v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照論文数**: 7本
@@ -97,7 +97,7 @@ HVP マッチングが力マッチングを遅いモード指標で上回った�
 - TICA 2D W1: 1.347 → 1.085 → **0.794**
 
 **Protein B（N=47）**：
-- FM TICA 2D W1: 0.905 → FM+AAp: 1.128（悪化！）→ FM+AAp+Cov: **0.640**
+- TICA の二次元分布に対するワッサースタイン距離は、FM の 0.905 から FM+AAp で 1.128 に増え、FM+AAp+Cov で 0.640 に下がった。この指標では値が小さいほど参照分布に近い。
 - この例は Term 1 のみが逆効果で Term 2（共分散補正）の追加が回復に不可欠であることを示す
 
 **Chignolin（N=10、最小タンパク質）**：
@@ -260,7 +260,7 @@ arXiv:2605.12823 は CG ヘッセ行列を「モデル非依存の投影 AA ヘ�
 ## 参考論文一覧
 
 1. **[arXiv:2605.12823](https://arxiv.org/abs/2605.12823)** — Murdeshwar, Shashi, Bachelor, Noid, Lokapally, Marinescu "Hessian Matching for Machine-Learned Coarse-Grained Molecular Dynamics" (2026, CC BY 4.0)  
-   **本記事の anchor 論文**。Blue Moon アンサンブルによる CG ヘッセ分解（Term 1+2）と HVP マッチングフレームワークを確立。9 種タンパク質ベンチマークで 8/9 改善、Lambda repressor で 85% KL 削減。
+   **注目論文**。Blue Moon アンサンブルによる CG ヘッセ分解（Term 1+2）と HVP マッチングフレームワークを確立。9 種タンパク質ベンチマークで 8/9 改善、Lambda repressor で 85% KL 削減。
 
 2. **[arXiv:2403.17513](https://arxiv.org/abs/2403.17513)** — "A unified framework for coarse grained molecular dynamics of proteins with high-fidelity reconstruction" (2024)  
    **先行・相補的フレームワーク**。SDE ベースの CG-MD で全原子精度の再構成を実現し 2 万倍の速度向上を達成。本論文との組み合わせが「正確な熱力学＋正確な動力学」の実現に期待される。

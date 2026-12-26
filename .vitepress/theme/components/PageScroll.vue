@@ -1,12 +1,19 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
-import { useData } from 'vitepress'
+import { useData, useRoute } from 'vitepress'
 
 defineProps<{ widget?: boolean }>()
 const { page } = useData()
 // The English edition hydrates the original Japanese template first.
 const ready = ref(false)
 const en = computed(() => ready.value && page.value.relativePath.startsWith('en/'))
+const route = useRoute()
+const askLink = computed(() => {
+  const home = en.value ? 'https://llm.bussei.jp/en/' : 'https://llm.bussei.jp/'
+  // Only the published path crosses sites. Never include form values or query strings.
+  const path = route.path.split(/[?#]/)[0].replace(/^\/en\//, '/').replace(/\.html$/, '')
+  return home + '?from=review&path=' + encodeURIComponent(path) + '#ask'
+})
 const embedded = ref(false)
 const controls = [
   { direction: 'up', label: 'ページの先頭へ', english: 'Top' },
@@ -63,7 +70,7 @@ onBeforeUnmount(() => {
         <path d="M12 4v16m-7-7 7 7 7-7" />
       </svg>
     </button>
-    <a v-if="!widget" class="ask-site" :href="en?'https://llm.bussei.jp/en/#ask':'https://llm.bussei.jp/#ask'">
+    <a v-if="!widget" class="ask-site" :href="askLink">
       <i aria-hidden="true"></i><span translate="no">{{ en?'Ask Bussei.jp':'質問する' }}</span>
     </a>
   </div>

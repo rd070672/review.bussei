@@ -285,7 +285,7 @@ VSUN率は「1回の生成バッチ中でV・S・U・Nを全て満たす構造�
 
 1. Ibuki Okuda, Izumi Takahara, Teruyasu Mizoguchi, "Inverse Materials Design via Joint Generation of Crystal Structures and Local Electronic Descriptors," arXiv:2605.01286 (2026). [[arXiv]](https://arxiv.org/abs/2605.01286) — 本記事の注目論文。拡散フレームワークで結晶構造変数とBader電荷・局所DOSを同時生成することで、物性条件付き生成のVSUN率と構造品質を改善した。
 
-2. Claudio Zeni et al., "MatterGen: a generative model for inorganic materials design," arXiv:2312.03687 (2024). [[arXiv]](https://arxiv.org/abs/2312.03687) — 拡散ベース結晶生成の画期的論文。格子・座標・元素種を統一拡散で扱い、物性条件付きファインチューニングで多種の物性制御を実現した。本注目論文が発展させたベースフレームワーク。
+2. Claudio Zeni et al., "MatterGen: a generative model for inorganic materials design," arXiv:2312.03687 (2024). [[arXiv]](https://arxiv.org/abs/2312.03687) — 拡散ベース結晶生成の画期的論文。格子・座標・元素種を統一拡散で扱い、物性条件付きファインチューニングで多種の物性制御を実現した。注目論文が発展させたベースフレームワーク。
 
 3. Tian Xie et al., "Crystal Diffusion Variational Autoencoder for Periodic Material Generation," arXiv:2110.06197 (2022, ICLR 2022). [[arXiv]](https://arxiv.org/abs/2110.06197) — 結晶への拡散モデル適用の先駆け。変分オートエンコーダーのデコーダーに拡散過程を組み込み、周期構造の安定生成を実現したCDVAEを提案した。
 

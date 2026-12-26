@@ -20,7 +20,7 @@
 
 Fe₃Sn₂ は、鉄（Fe）原子がカゴメ格子を形成する層状強磁性体で、高い磁気転移温度（キュリー温度 $T_C \approx 657$ K）をもちながら、フラットバンド、massive Dirac fermion、Weyl フェルミオンという三種の「トポロジカルなバンド特徴」を同時に示す希少な材料である。常圧・低温では磁気モーメントが面内方向を向き（easy-plane）、高温では面外（easy-axis）を向くという温度誘起スピン再配向が知られており、この方向変化に連動して異常ホール伝導度や Dirac ギャップのサイズが大きく変化することが ARPES 実験と輸送測定によって示されてきた。
 
-しかし圧力という外部自由度を使って Fe₃Sn₂ の磁気・構造状態をどこまで制御できるのか、その全体像は2026年3月まで実験的に明らかにされていなかった。2026年3月26日に arXiv に公開された Chattopadhyay らの研究（arXiv:2603.25271）は、放射光 X 線回折（XRD）・X 線発光分光（XES）・X 線磁気円二色性（XMCD）を組み合わせた多技法高圧実験と第一原理計算によって、Fe₃Sn₂ が圧力下で示す構造相転移・高スピン–低スピン転移・スピン再配向相図を初めて一貫した形で描き出した。この発見は単なる「圧力チューニングの成功例」にとどまらず、スピン軌道結合（SOC）の圧力増強がジャロシンスキー–守谷相互作用（DMI）を倍増させ、非コリニア磁気配置を安定化させるという機構を明確にした点で、磁気トポロジーの能動的制御という文脈で極めて重要な意味をもつ。
+しかし圧力という外部自由度を使って Fe₃Sn₂ の磁気・構造状態をどこまで制御できるのか、その全体像は2026年3月まで実験的に明らかにされていなかった。2026年3月26日に arXiv に公開された Chattopadhyay らの研究（arXiv:2603.25271）は、放射光 X 線回折（XRD）・X 線発光分光（XES）・X 線磁気円二色性（XMCD）を組み合わせた多技法高圧実験と第一原理計算によって、Fe₃Sn₂ が圧力下で示す構造相転移・高スピン–低スピン転移・スピン再配向相図を初めて一貫した形で描き出した。この発見は単なる「圧力チューニングの成功例」にとどまらず、スピン軌道結合（SOC）の圧力増強がジャロシンスキー–守谷相互作用（DMI）を倍増させ、非コリニア磁気配置を安定化させるという機構を明確にした点で、磁気トポロジーの能動的制御という文脈で重要な意味をもつ。
 
 本稿では、この注目論文を軸に、常圧でのスピン再配向研究（arXiv:2502.03239）、歪みによる磁気異方性制御（arXiv:2412.12684）、隣接カゴメ系での磁気モーメント方向と Dirac ギャップの関係（arXiv:2505.09891）、カゴメ強磁性体のマグノントポロジー（arXiv:2512.20297）を有機的に織り込みながら、「格子・スピン状態・相対論的相互作用の三角関係をいかに圧力が書き換えるか」という論点を深く掘り下げていく。
 
@@ -66,7 +66,7 @@ $$P = \frac{3B_0}{2}\left[\left(\frac{V_0}{V}\right)^{7/3} - \left(\frac{V_0}{V}
 
 ### 局所磁気モーメントの圧壊：X 線発光分光が示したこと
 
-構造相転移と同じ圧力域で、局所磁気モーメントの大きさも劇的に変化する。X 線発光分光（XES）では、Fe の $K\beta$ 蛍光スペクトル（$3p \rightarrow 1s$ 遷移）の線形を解析することで局所スピン状態を圧力の関数として追跡できる。「積分振幅差（IAD）」法では、試料スペクトルと基準スペクトルの差の積分値が磁気モーメントの相対的大きさに比例する。
+構造相転移と同じ圧力域で、局所磁気モーメントの大きさも大きく変化する。X 線発光分光（XES）では、Fe の $K\beta$ 蛍光スペクトル（$3p \rightarrow 1s$ 遷移）の線形を解析することで局所スピン状態を圧力の関数として追跡できる。「積分振幅差（IAD）」法では、試料スペクトルと基準スペクトルの差の積分値が磁気モーメントの相対的大きさに比例する。
 
 ![X 線発光スペクトルと局所磁気モーメントの圧力依存性](figures/2603.25271/XES.png)
 *図3：（a）Fe の $K\beta$ X 線発光スペクトルの圧力変化。10 GPa 前後から変化が始まり 22 GPa 付近で急激にスペクトル形状が変化する。（b）XES の IAD（黒）と XMCD によるダイポール信号（赤）の圧力依存性。両指標はほぼ同期して 20–25 GPa で急落し、高スピン–低スピン転移と強磁性の消失が連動していることを示す。(出典: Chattopadhyay et al., arXiv:2603.25271, CC BY 4.0)*
@@ -258,7 +258,7 @@ Chattopadhyay らの注目論文（arXiv:2603.25271）は、カゴメ強磁性�
 
 ## 参考論文一覧
 
-1. **[anchor]** S. Chattopadhyay, L. Thomarat, C.S. Ong, K. Kargeti, et al., "Structural and magnetic phases of topological kagome metal Fe₃Sn₂ under pressure," arXiv:2603.25271 (2026). [![arXiv](https://img.shields.io/badge/arXiv-2603.25271-b31b1b)](https://arxiv.org/abs/2603.25271) [CC BY 4.0]
+1. **[注目論文]** S. Chattopadhyay, L. Thomarat, C.S. Ong, K. Kargeti, et al., "Structural and magnetic phases of topological kagome metal Fe₃Sn₂ under pressure," arXiv:2603.25271 (2026). [![arXiv](https://img.shields.io/badge/arXiv-2603.25271-b31b1b)](https://arxiv.org/abs/2603.25271) [CC BY 4.0]
 
 2. **[related: background]** L. Prodan, D.M. Evans, A.S. Sukhanov, et al., "Easy-cone state mediating the spin reorientation in topological kagome magnet Fe₃Sn₂," arXiv:2502.03239 (2025). [![arXiv](https://img.shields.io/badge/arXiv-2502.03239-b31b1b)](https://arxiv.org/abs/2502.03239) [CC BY 4.0]
 

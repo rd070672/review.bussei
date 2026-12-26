@@ -288,7 +288,7 @@ DBSCAN（Density-Based Spatial Clustering of Applications with Noise）は、デ
 
 4. **[arXiv:2103.15601](https://arxiv.org/abs/2103.15601)** — Dennis Høj *et al.*, "Ultra-coherent nanomechanical resonators based on inverse design," *Nature Communications* 12, 5766 (2021). 【比較】トポロジー最適化（逆設計）を Si₃N₄ 共振器設計に適用して記録的 $Qf$ 積と室温量子コヒーレント振動を実証した論文。データ駆動設計の先行事例。
 
-5. **[arXiv:2108.04809](https://arxiv.org/abs/2108.04809)** — Dongil Shin *et al.*, "Spiderweb nanomechanical resonators via Bayesian optimization: inspired by nature and guided by machine learning," *Advanced Materials* 34, 2106248 (2022). 【比較】ベイズ最適化がねじり型ソフトクランピング機構を自律発見し、室温で $Q_m > 10^9$ を達成したスパイダーウェブ共振器の論文。本注目論文のベイズ最適化手法の直接的な先行研究。
+5. **[arXiv:2108.04809](https://arxiv.org/abs/2108.04809)** — Dongil Shin *et al.*, "Spiderweb nanomechanical resonators via Bayesian optimization: inspired by nature and guided by machine learning," *Advanced Materials* 34, 2106248 (2022). 【比較】ベイズ最適化がねじり型ソフトクランピング機構を自律発見し、室温で $Q_m > 10^9$ を達成したスパイダーウェブ共振器の論文。注目論文のベイズ最適化手法の直接的な先行研究。
 
 6. **[arXiv:2412.18682](https://arxiv.org/abs/2412.18682)** — Hendrik J. Algra *et al.*, "Dissipation Dilution-Driven Topology Optimization for Maximizing the Q Factor of Nanomechanical Resonators," (2024). 【比較】散逸希釈比を直接目的関数とした物理情報入りトポロジー最適化を提唱し、工学的に自然な4本テザー設計への収束を示した論文。FEM ベースの設計最適化の最新手法。
 

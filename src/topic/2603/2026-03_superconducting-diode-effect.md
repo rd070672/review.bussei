@@ -60,7 +60,7 @@ $$\frac{\partial \psi}{\partial t} = -\frac{\delta F}{\delta \psi^*}, \quad F = 
 ![図1：[Nb/V/Ta]₃ 多層膜の3次元構造模式図。青色がTa、黄色がV、赤色がNb。外部磁場$H_\mathrm{ext}$はy方向、外部電流$j_\mathrm{ext}$はx方向に印加される。](figures/2603.25147/Figure_1.jpg)
 *図1：注目論文の対象系。[Nb/V/Ta]₃多層膜の3次元構造。青がTa（最も弱い超伝導体）、黄がV、赤がNb（最も強い超伝導体）。(Li et al., arXiv:2603.25147, CC BY 4.0)*
 
-この研究の巧みな点は、各層の厚みを意図的に10倍のコヒーレンス長（$10\xi_0$）と厚くしたことである。層が十分に厚ければ、スピン軌道結合や Zeeman 分裂の効果は無視できるほど小さく、渦糸ダイナミクスのみを単離して調べることができる。これは実験系の複雑な絡み合いを理論的に解きほぐす重要な設計選択である。
+この研究の巧みな点は、各層の厚みを意図的に10倍のコヒーレンス長（$10\xi_0$）と厚くしたことである。層が十分に厚ければ、スピン軌道結合や Zeeman 分裂の効果は無視できるほど小さく、渦糸ダイナミクスのみを単離して調べられる。これは実験系の複雑な絡み合いを理論的に解きほぐす重要な設計選択である。
 
 ### 渦糸が一方向を選ぶ物理
 
@@ -289,7 +289,7 @@ Li, Jiang, Chen（2026）の研究が確かに示したことは、「渦糸ダ�
 
 ## 参考論文一覧
 
-1. **[anchor]** Jiong Li, Ji Jiang, Qing-Hu Chen, "Vortex-driven superconducting diode effect in asymmetric multilayer heterostructures," *Communications Physics* **9**, 49 (2026). [arXiv:2603.25147]
+1. **[注目論文]** Jiong Li, Ji Jiang, Qing-Hu Chen, "Vortex-driven superconducting diode effect in asymmetric multilayer heterostructures," *Communications Physics* **9**, 49 (2026). [arXiv:2603.25147]
 
 2. **[related / background]** Daniel Shaffer, Alex Levchenko, "Theories of superconducting diode effects," arXiv:2510.25864 (2025). [review, CC BY 4.0]
 

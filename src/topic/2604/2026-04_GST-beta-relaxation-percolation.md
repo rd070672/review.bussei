@@ -129,7 +129,7 @@ GST を超薄膜または超格子（スーパーラティス）構造の中に�
 
 PCM における β 緩和の発見（Peng et al. 2020）を皮切りとして、β 緩和の PCM 材料設計への活用が急速に進んだ。その中心的成果が Cheng et al.（Nature Communications 2022）であり、GeSb 系合金の Peierls 歪みを制御することで β 緩和強度を大きく変化させ、結晶化速度を一桁制御できることを示した。インサイチュ放射光 X 線散乱・誘電関数測定・第一原理計算の三者を組み合わせた実験は「局所的な Peierls 型歪みの強化 → ネットワーク剛性増大 → 動的不均一性低下 → β 緩和抑制 → 結晶化遅延」というメカニズムを指示した。しかしここには循環的な議論の危険性もある。「Peierls 歪みが β 緩和を制御する」というのはマクロな相関であり、「なぜ Peierls 歪みが原子の局所移動度（β 緩和）を変えるのか」という微視的な因果連鎖は注目論文が登場するまで不明だった。
 
-注目論文（2603.01559）は、この間隙を「移動原子パーコレーション」という概念で埋めた。Peierls 歪みが強い（共有結合性が高い）と原子間ボンドがより方向性・剛性を持つため、「移動原子」が生まれにくく、その結果パーコレーション転移温度が上昇して β 緩和が高温側にシフトする——という定性的な絵が描ける。この解釈が正しければ、Peierls 歪みは「β 緩和の間接的制御パラメータ」であり、真の制御変数は「移動原子パーコレーション転移温度」であるということになる。
+注目論文（2603.01559）は、この間隙を「移動原子パーコレーション」という概念で埋めた。Peierls 歪みが強い（共有結合性が高い）と原子間ボンドがより方向性・剛性を持つため、「移動原子」が生まれにくく、その結果パーコレーション転移温度が上昇して β 緩和が高温側にシフトする——という定性的な絵が描ける。この解釈が正しければ、Peierls 歪みは「β 緩和の間接的制御パラメータ」であり、真の制御変数は「移動原子パーコレーション転移温度」であることになる。
 
 ### パーコレーション理論のガラス物理への適用
 
@@ -320,7 +320,7 @@ GST 等の相変化層と TiTe₂ 等の「繋ぎ止め材料」を交互に積�
 
 ## 参考論文一覧
 
-1. **[anchor]** arXiv:2603.01559 — Y.-Y. Liu, L. Gao, J.-Y. Jiang, Y. Zhou, J. Luebben, D. Zhao, X. Lu, M. J. Müller, U. Boettger, J.-J. Wang, H.-B. Yu, S. Wei, *"Percolation-driven β-relaxation enables resonant acceleration of crystallization in amorphous phase-change materials"*, cond-mat.mtrl-sci (2026).
+1. **[注目論文]** arXiv:2603.01559 — Y.-Y. Liu, L. Gao, J.-Y. Jiang, Y. Zhou, J. Luebben, D. Zhao, X. Lu, M. J. Müller, U. Boettger, J.-J. Wang, H.-B. Yu, S. Wei, *"Percolation-driven β-relaxation enables resonant acceleration of crystallization in amorphous phase-change materials"*, cond-mat.mtrl-sci (2026).
 
 2. arXiv:2411.02922 — L. Gao, H.-B. Yu, T. B. Schrøder, J. C. Dyre, *"Unified percolation scenario for the α and β processes in simple glass formers"*, **Nature Physics** 21, 471 (2025). [CC BY 4.0]
 

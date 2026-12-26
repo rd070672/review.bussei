@@ -3,7 +3,7 @@
 - **執筆日**: 2026-05-30
 - **要旨**: ハロゲン化ペロブスカイト太陽電池の安定化には（Cs/FA)Pb(Br/I)₃ および無鉛の（Cs/FA)Sn(Br/I)₃ という四元合金系の全組成空間にわたる熱力学安定性の理解が不可欠だが、FA 分子配向の無秩序と膨大な配置空間が DFT 単独での計算を事実上不可能にしていた。本論文（arXiv:2605.30012）は MACE（GNN-MLIP）によるDFT 精度の構造緩和と、緩和後の MACE 表現を特徴量とするカーネルリッジ回帰（KRR）モデルによる直接エネルギー予測という二段階 ML で計算を 10⁶ 倍加速し、Wang-Landau アルゴリズムで 300 K の自由エネルギーを全組成・四相にわたり計算した。MAE は最終的に Pb 系 3.21 meV/f.u.、Sn 系 3.14 meV/f.u. を達成し、全体で 20 億回以上のエネルギー評価を実施した。最大安定性は高 I 濃度域に集中し、組成空間中央部に安定化は見られない。特に Sn 系の安定組成域が Pb 系より顕著に狭いという結果は、無鉛ペロブスカイトの組成設計に定量的制約を与える。
 - **タグ**: `main-area: materials-informatics` / `sub-area: perovskite-photovoltaics; phase-stability; alloy-thermodynamics` / `method-tag: MACE-MLIP; kernel-ridge-regression; Wang-Landau; active-learning`
-- **anchor 論文**: [arXiv:2605.30012](https://arxiv.org/abs/2605.30012) — Jarno Laakso, Armi Tiihonen, Patrick Rinke（Aalto大学 / Chalmers大学 / TU Munich）, 2026-05-29, CC BY 4.0
+- **注目論文**: [arXiv:2605.30012](https://arxiv.org/abs/2605.30012) — Jarno Laakso, Armi Tiihonen, Patrick Rinke（Aalto大学 / Chalmers大学 / TU Munich）, 2026-05-29, CC BY 4.0
 - DOI（arXiv版）　[10.48550/arXiv.2605.30012](https://doi.org/10.48550/arXiv.2605.30012)
 - ライセンス（[arXiv:2605.30012v2](https://arxiv.org/abs/2605.30012v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照論文数**: 7本
@@ -199,7 +199,7 @@ arXiv:2605.30012 は MACE GNN-MLIP（DFT 比 1000 倍速）と KRR 直接緩和�
 ## 参考論文一覧
 
 1. **[arXiv:2605.30012](https://arxiv.org/abs/2605.30012)** — Laakso, Tiihonen, Rinke "Charting the thermodynamic stability of hybrid perovskite alloys with machine learning" (2026年5月, CC BY 4.0)  
-   **本記事の anchor 論文**。MACE + KRR + Wang-Landau で四元ハイブリッドペロブスカイト合金の自由エネルギーランドスケープを計算。MAE 3.1〜3.2 meV/f.u.、20 億回エネルギー評価、Sn 系の安定域の狭さを定量化。
+   **注目論文**。MACE + KRR + Wang-Landau で四元ハイブリッドペロブスカイト合金の自由エネルギーランドスケープを計算。MAE 3.1〜3.2 meV/f.u.、20 億回エネルギー評価、Sn 系の安定域の狭さを定量化。
 
 2. **[arXiv:2602.12031](https://arxiv.org/abs/2602.12031)** — "Thermodynamic Stability and Hydrogen Bonds in Mixed Halide Perovskites" (2026年)  
    **比較**。混合ハロゲンペロブスカイトの安定性を水素結合の観点から分析した同分野の並行研究。本論文の自由エネルギー計算とは異なる物理的視点を提供。
