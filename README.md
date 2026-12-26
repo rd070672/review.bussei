@@ -10,9 +10,10 @@
 
 - 手書きの原稿は src/topic/YYMM/YYYY-MM-DD_slug.md に置き、src/index.md と .vitepress/config.mts に登録します。執筆要領は src/ARTICLE_GUIDE.md です。
 - PowerShell で `.\up --check` により対象確認、`.\up` でサイトを送信します。`.\up 2612` は該当月の追跡済み原稿だけを送信します。運用スクリプト自体の変更は別途 git add と commit が必要です。
-- 新しい論文レビューは手動投稿のみです。`.\Start-Arxiv.cmd` を起動して、1（通知なし）か2（当日の更新記事をまとめてSlackに通知）を選びます。Enterで終了します。
-- 直接実行する場合、通知なしは `.\Start-Arxiv.cmd --now --no-notify`、通知ありは `.\Start-Arxiv.cmd --now --notify` です。どちらも1本を生成して公開します。通知ありをその日の最後に選ぶと、それまでの通知なしの記事も1通にまとまります。
-- `.\Start-Arxiv.cmd --check-source` は取得確認のみです。手順と再送時の扱いは [投稿の運用手順](AUTOMATION.md) にあります。data/ の SQLite、ログ、作業用ファイルは送信しません。
+- 新しい論文レビューは、[SciRateのcond-mat週間ランキング](https://scirate.com/arxiv/cond-mat?range=7)からSQLiteで未紹介と確認した最上位の論文を選びます。
+- `.\Start-Arxiv.cmd --check-source` で候補を確認できます。`.\Start-Arxiv.cmd` で下書きを1本保存します。公開とSlack通知は行いません。
+- SciRateに接続できないときは自動でarXivの新着順に切り替え、直近7日のcond-mat未紹介論文を選びます。推薦票順を必須にする場合は `--scirate-only` を指定します。
+- SciRateを直接取得できない場合の手順と下書きの公開方法は[投稿の運用手順](AUTOMATION.md)を参照してください。
 - ランキングの更新は毎日05:23 JSTと手動実行時です。記事の生成やSlack通知は行いません。Slackの送信先はGitHub Actionsのリポジトリシークレット `SLACK_WEBHOOK_URL` です。
 
 ## 既存記事の修正と演習の追加
