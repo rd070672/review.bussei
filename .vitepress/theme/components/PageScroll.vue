@@ -3,16 +3,18 @@ import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useData, useRoute } from 'vitepress'
 
 defineProps<{ widget?: boolean }>()
-const { page } = useData()
+const { page, theme } = useData()
 // The English edition hydrates the original Japanese template first.
 const ready = ref(false)
 const en = computed(() => ready.value && page.value.relativePath.startsWith('en/'))
 const route = useRoute()
 const askLink = computed(() => {
   const home = en.value ? 'https://llm.bussei.jp/en/' : 'https://llm.bussei.jp/'
+  const source = ({ Review: 'review', Notes: 'notes', 'Data & AI': 'ai' } as Record<string,string>)[theme.value.siteTitle]
+  if (!source) return home + '#ask'
   // Only the published path crosses sites. Never include form values or query strings.
   const path = route.path.split(/[?#]/)[0].replace(/^\/en\//, '/').replace(/\.html$/, '')
-  return home + '?from=review&path=' + encodeURIComponent(path) + '#ask'
+  return home + '?from=' + source + '&path=' + encodeURIComponent(path) + '#ask'
 })
 const embedded = ref(false)
 const controls = [

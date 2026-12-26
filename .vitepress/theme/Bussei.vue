@@ -53,6 +53,7 @@ const related = computed(() => links[slug.value.replace(/^\/en\//, '/').replace(
   <footer v-else-if="area==='footer'" class="site-links">
     <Glossary />
     <nav aria-label="サイト情報">
+      <a href="https://llm.bussei.jp/faq/">LLM のよくある質問</a>
       <a href="https://bussei.jp/glossary">用語集</a>
       <a href="https://bussei.jp/about">運営者情報</a>
       <a href="https://bussei.jp/privacy">プライバシー</a>

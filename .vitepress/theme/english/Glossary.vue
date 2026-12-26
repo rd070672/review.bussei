@@ -78,7 +78,8 @@ onBeforeUnmount(()=>{for(const [k,f] of Object.entries(events))document.removeEv
   <dl><div v-for="[term,english,note,path] in filtered" :key="term">
     <dt>{{ en?english:term }} <span :lang="en?'ja':'en'">{{ en?term:english }}</span></dt>
     <dd><span v-if="en&&definitions?.[term]">{{ definitions[term] }}</span><span v-else lang="ja">{{ note }}</span>
-      <a :href="review+(hasReview(path)?'/en/':'/')+path">{{ en?(hasReview(path)?'Read the review':'Read the review (JP)'):'出典記事' }} →</a>
+      <a v-if="path==='llm/faq/'" :href="en?'https://llm.bussei.jp/en/faq/':'https://llm.bussei.jp/faq/'">Bussei LLM FAQ →</a>
+      <a v-else :href="review+(hasReview(path)?'/en/':'/')+path">{{ en?(hasReview(path)?'Read the review':'Read the review (JP)'):'出典記事' }} →</a>
     </dd>
   </div></dl>
  </section>

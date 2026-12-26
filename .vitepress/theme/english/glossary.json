@@ -522,6 +522,12 @@
   "topic/2612/2026-12-21_chiral-granular-beam-wave-dispersion"
  ],
  [
+  "意味検索",
+  "Semantic search",
+  "質問と資料をそれぞれ数値のベクトルで表し、その近さを使って表現の異なる関連資料を探す方法。",
+  "llm/faq/"
+ ],
+ [
   "渦芯",
   "Vortex core",
   "凝縮体の位相が一周して巻く特異点の位置で、単一成分の凝縮体では密度がゼロになる。",
@@ -1128,6 +1134,12 @@
   "topic/2612/2026-12-17_carbon-nanotube-chirality-and-transport"
  ],
  [
+  "大規模言語モデル",
+  "Large language model (LLM)",
+  "大量の文章などを学習し、文脈から次に続く語や語の一部を予測して文章を生成するモデル。Bussei LLM では回答候補の選択や要約に利用できる。",
+  "llm/faq/"
+ ],
+ [
   "第二高調波発生",
   "Second-harmonic generation",
   "周波数が等しい二つの入力電場により、倍の周波数の分極と光が生じる現象。",
@@ -1144,6 +1156,12 @@
   "Unit cell",
   "並進によって結晶を繰り返し表現できる基本領域。",
   "topic/2612/2026-12-17_mattergen2-high-k-dielectrics"
+ ],
+ [
+  "端末内推論",
+  "On-device inference",
+  "ダウンロードしたモデルを利用者の端末で実行し、入力に対する予測や回答を求める処理。",
+  "llm/faq/"
  ],
  [
   "断熱不変量",

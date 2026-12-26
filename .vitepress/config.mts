@@ -134,6 +134,7 @@ export default defineConfig(withEnglish({
       {
         text: 'その他',
         items: [
+          { text: 'LLM のよくある質問', link: 'https://llm.bussei.jp/faq/' },
           { text: 'このサイトについて', link: '/about' },
           { text: 'プライバシーポリシー', link: '/privacy' },
           { text: 'お問い合わせ', link: 'https://bussei.jp/contact' }

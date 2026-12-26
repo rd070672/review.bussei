@@ -53,3 +53,7 @@ Bussei.jp、Review、Notes、Tools、AI では、記事や機能の改善とサ�
 情報の取り扱いについては、[運営者の X アカウント](https://x.com/antimeron)からご連絡ください。公開の投稿には個人情報を書き込まないでください。
 
 制定日　2026年12月16日
+
+## 質問の取り扱い
+
+[Bussei LLM](https://llm.bussei.jp/) の質問処理とモデルの保存については、[Bussei LLM のプライバシー](https://bussei.jp/privacy#llm)をご覧ください。
