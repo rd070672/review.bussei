@@ -20,11 +20,27 @@
   --vp-c-brand-soft: color-mix(in srgb,var(--accent) 22%,transparent);
   --vp-button-brand-text: #141920;
 }
-.bussei-strip { position: fixed; inset: 0 0 auto; z-index: 35; height: var(--vp-layout-top-height); background: var(--vp-c-bg); border-bottom: 1px solid var(--vp-c-divider) }
+.bussei-strip { position: fixed; inset: 0 0 auto; z-index: 35; height: var(--vp-layout-top-height); background: var(--vp-c-bg); border-bottom: 1px solid var(--vp-c-divider);
+  /* The standalone LLM site does not inherit VitePress typography. */
+  font-family:var(--vp-font-family-base); font-synthesis:style; text-rendering:optimizeLegibility;
+  -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+  -webkit-text-size-adjust:100%; text-size-adjust:100%;
+}
 .bussei-strip > div { width: var(--series-width); margin: auto; display:flex; align-items:center; height:100%; }
-.bussei-strip > div > a { display:flex; height:100%; align-items:center; gap:6px; color:var(--vp-c-text-2); font-weight:600; border-bottom: 3px solid transparent; padding-top:3px }
+.bussei-strip > div > a { display:flex; height:100%; align-items:center; gap:6px; color:var(--vp-c-text-2); font-weight:600 }
 .bussei-strip > div > a:first-child { letter-spacing:-.04em; font-weight:750; margin-right:8px; color:var(--vp-c-text-1) }
-.bussei-strip > div > a:hover,.bussei-strip > div > a[aria-current] { color: var(--vp-c-brand-1); border-color:currentColor }
+/* Keep the full link hit area and position the rule relative to the type. */
+.bussei-strip > div > a:is(:hover,[aria-current]) {
+  color:var(--vp-c-brand-1);
+  background:linear-gradient(currentColor,currentColor) center calc(50% + .75em) / 100% 3px no-repeat;
+}
+/* Clear the logo and the descender in Bussei.jp. */
+.bussei-strip > div > a:first-child:is(:hover,[aria-current]) {
+  background-position-y:calc(50% + .75em + 2px);
+}
+@media (forced-colors:active) {
+  .bussei-strip > div > a:is(:hover,[aria-current]) {text-decoration:underline;text-underline-offset:.25em}
+}
 .bussei-trail { font-size:12px; line-height:1.7; color:var(--vp-c-text-2); margin:0 0 18px; overflow-wrap:anywhere }
 .bussei-trail a,.bussei-related strong,.bussei-missing a { color:var(--vp-c-brand-1) }
 .bussei-related { width:var(--series-width); margin:24px auto; display:grid; gap:10px }
