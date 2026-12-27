@@ -145,6 +145,9 @@ export default defineConfig(withEnglish({
     sidebar: [
 
       { text: '2026年12月', collapsed: false, items: [
+        { text: '2026-12-27', collapsed: false, items: [
+          { text: "量子磁石から一つの励起を送り出す――臨界イジング鎖のマヨラナ波束と遠距離相関", link: '/topic/2612/2026-12-27_majorana-pulses-critical-ising-chain' },
+        ]},
         { text: '2026-12-26', collapsed: false, items: [
           { text: "自己推進粒子はなぜ探針を溶媒より低温に保てるのか", link: '/topic/2612/2026-12-26_nonlinear-active-bath-cooling' },
           { text: "Ni置換で超伝導が消えても温度に比例する抵抗率が残る理由をCeCoIn₅の電子構造から探る", link: '/topic/2612/2026-12-26_hybridization-planckian-metallicity-cecoin5' },

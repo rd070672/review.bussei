@@ -10,10 +10,10 @@
 
 - 手書きの原稿は src/topic/YYMM/YYYY-MM-DD_slug.md に置き、src/index.md と .vitepress/config.mts に登録します。執筆要領は src/ARTICLE_GUIDE.md です。
 - PowerShell で `.\up --check` により対象確認、`.\up` でサイトを送信します。`.\up 2612` は該当月の追跡済み原稿だけを送信します。運用スクリプト自体の変更は別途 git add と commit が必要です。
-- 新しい論文レビューは、[SciRateのcond-mat週間ランキング](https://scirate.com/arxiv/cond-mat?range=7)からSQLiteで未紹介と確認した最上位の論文を選びます。
-- `.\Start-Arxiv.cmd --check-source` で候補を確認できます。`.\Start-Arxiv.cmd` で下書きを1本保存します。公開とSlack通知は行いません。
-- SciRateに接続できないときは自動でarXivの新着順に切り替え、直近7日のcond-mat未紹介論文を選びます。推薦票順を必須にする場合は `--scirate-only` を指定します。
-- SciRateを直接取得できない場合の手順と下書きの公開方法は[投稿の運用手順](AUTOMATION.md)を参照してください。
+- 新しい論文レビューには[alphaXiv](https://www.alphaxiv.org/docs/mcp)を使います。直近7日間のcond-matからSQLiteで未紹介の候補を絞り、推薦票、閲覧数、要旨の評価で順位を決めます。
+- `.\Start-Arxiv.cmd --set-key` でWindowsにAPIキーを登録・更新できます。キーはリポジトリに入れないでください。
+- `.\Start-Arxiv.cmd --check-source` で候補を表示します。`.\Start-Arxiv.cmd` で下書きを1本保存します。公開とSlack通知は行いません。
+- alphaXivの利用枠を使い切った場合はarXivの新着候補を評価します。詳しくは[運用手順](AUTOMATION.md)を参照してください。
 - ランキングの更新は毎日05:23 JSTと手動実行時です。記事の生成やSlack通知は行いません。Slackの送信先はGitHub Actionsのリポジトリシークレット `SLACK_WEBHOOK_URL` です。
 
 ## 既存記事の修正と演習の追加
