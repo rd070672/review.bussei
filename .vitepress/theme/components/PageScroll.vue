@@ -17,6 +17,32 @@ const askLink = computed(() => {
   return home + '?from=' + source + '&path=' + encodeURIComponent(path) + '#ask'
 })
 const embedded = ref(false)
+const panel = ref<HTMLIFrameElement>()
+const launcher = ref<HTMLAnchorElement>()
+const opened = ref(false)
+const loaded = ref(false)
+const mounted = ref(false)
+const panelUrl = computed(() => {
+  const url = new URL('/panel.html', askLink.value)
+  url.search = new URL(askLink.value).search
+  if (en.value) url.searchParams.set('lang', 'en')
+  return url.href
+})
+function ask(event: MouseEvent) {
+  if (event.ctrlKey || event.shiftKey || event.metaKey || event.altKey || event.button !== 0) return
+  event.preventDefault()
+  if (opened.value) { closePanel(); return }
+  mounted.value = opened.value = true
+}
+function closePanel() {
+  opened.value = false
+  launcher.value?.focus({preventScroll:true})
+}
+function receive(event: MessageEvent) {
+  if (event.origin !== 'https://llm.bussei.jp' || !panel.value || event.source !== panel.value.contentWindow) return
+  if (event.data?.type === 'bussei-panel-close') closePanel()
+  if (event.data?.type === 'bussei-panel-ready') loaded.value = true
+}
 const controls = [
   { direction: 'up', label: 'ページの先頭へ', english: 'Top' },
   { direction: 'down', label: 'ページの末尾へ', english: 'Bottom' }
@@ -53,10 +79,15 @@ const events = ['wheel', 'pointerdown', 'keydown'] as const
 onMounted(() => {
   embedded.value = window.top !== window
   ready.value = true
+  window.addEventListener('message', receive)
   for (const name of events) window.addEventListener(name, cancel, {passive:true, capture:true})
 })
-watch(() => page.value.relativePath, cancel)
+watch(() => page.value.relativePath, () => {
+  cancel()
+  opened.value = mounted.value = loaded.value = false
+})
 onBeforeUnmount(() => {
+  window.removeEventListener('message', receive)
   cancel()
   for (const name of events) window.removeEventListener(name, cancel, true)
 })
@@ -72,8 +103,29 @@ onBeforeUnmount(() => {
         <path d="M12 4v16m-7-7 7 7 7-7" />
       </svg>
     </button>
-    <a v-if="!widget" class="ask-site" :href="askLink">
+    <a v-if="!widget" ref="launcher" class="ask-site" :href="askLink" :aria-expanded="opened" @click="ask">
       <i aria-hidden="true"></i><span translate="no">{{ en?'Ask Bussei.jp':'質問する' }}</span>
     </a>
+    <section v-if="!widget && mounted" v-show="opened" role="dialog" class="bussei-mini" :aria-label="en?'Ask Bussei.jp':'Bussei.jpに質問する'" @keydown.esc="closePanel">
+      <div>
+        <a :href="askLink" target="_blank" rel="noopener">{{ en?'Open full page ↗':'質問ページを開く ↗' }}</a>
+        <button type="button" :aria-label="en?'Close':'閉じる'" @click="closePanel">×</button>
+      </div>
+      <span v-if="!loaded">{{ en?'Loading…':'読み込み中…' }}</span>
+      <iframe ref="panel" :src="panelUrl" referrerpolicy="origin" :title="en?'Ask Bussei.jp':'Bussei.jpに質問する'" />
+    </section>
   </div>
 </template>
+<style scoped>
+.bussei-mini{
+  position:absolute;bottom:calc(var(--bussei-launch-height) + 10px);right:0;pointer-events:auto;
+  width:min(462px,calc(100vw - 2 * var(--bussei-scroll-right)));height:min(540px,calc(100dvh - var(--bussei-launch-height) - var(--bussei-scroll-bottom) - 22px));
+  display:flex;flex-direction:column;overflow:hidden;border-radius:18px;background:white;
+  border:1px solid #cbd7eb;box-shadow:0 12px 52px #12224633;font:14px/1.5 var(--vp-font-family-base)
+}
+.bussei-mini div{display:flex;padding:3px 10px 3px 17px;align-items:center;justify-content:space-between}
+.bussei-mini a,.bussei-mini span{color:#38569d}
+.bussei-mini span{padding:0 18px}
+.page-scroll .bussei-mini button{width:34px;height:34px;color:#253f72;background:white;border:none;box-shadow:none;font-size:24px}
+.bussei-mini iframe{border:0;min-height:0;flex:1;width:100%}
+</style>

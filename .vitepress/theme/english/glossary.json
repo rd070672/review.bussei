@@ -324,6 +324,12 @@
   "topic/2612/2026-12-20_gaussian-pair-fluctuations-fermi-gas"
  ],
  [
+  "スペクトルカオス",
+  "Spectral chaos",
+  "系の時間発展を支配する演算子の固有値相関が、同じ対称性をもつランダム行列集団の統計と一致する性質。",
+  "topic/2612/2026-12-22_spectral-chaos-classical-permutation-circuits"
+ ],
+ [
   "スペクトルトレース",
   "Spectral trace",
   "演算子のべき乗のトレースであり、固有値を重複度に応じて数えた同じべき乗の総和に等しい量。",
@@ -738,6 +744,12 @@
   "topic/2612/2026-12-21_dysprosium-halo-states-feshbach-resonances"
  ],
  [
+  "隠れた角運動量",
+  "Hidden angular momentum",
+  "結晶内の反転対称性を欠く構造単位が局所的に担い、反転対称な配置のもとで互いに相殺される角運動量。",
+  "topic/2612/2026-12-24_polarization-stacking-chiral-phonons-nbocl2"
+ ],
+ [
   "渦芯",
   "Vortex core",
   "凝縮体の位相が一周して巻く特異点の位置で、単一成分の凝縮体では密度がゼロになる。",
@@ -760,6 +772,12 @@
   "Circular photogalvanic effect",
   "円偏光の回転の向きに応じて符号が変わる光電流。",
   "topic/2612/2026-12-16_chiral-boron-phosphide-nonlinear-optics"
+ ],
+ [
+  "黄金律幅",
+  "Golden-rule width",
+  "フェルミの黄金律に基づき、結合行列要素の絶対値の二乗平均と終状態の状態密度から見積もるエネルギー幅。",
+  "topic/2612/2026-12-24_quantum-vortex-instability-random-matrices"
  ],
  [
   "音響枝と光学枝",
@@ -1270,6 +1288,12 @@
   "Domain fraction",
   "全Niサイトのうち、特定の縞方向の磁区に割り当てられたサイトの割合。",
   "topic/2612/2026-12-17_resonant-phonons-select-spiral-domains"
+ ],
+ [
+  "自己再結合",
+  "Self-recombination",
+  "超伝導体中で、励起によって生じた過剰準粒子同士が再結合してクーパー対を形成する過程。",
+  "topic/2612/2026-12-23_quasiparticle-recombination-disordered-superconductors"
  ],
  [
   "自己相関",
