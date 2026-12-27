@@ -1,5 +1,11 @@
 [
  [
+  "c-f混成",
+  "c–f hybridization",
+  "伝導電子の状態と局在性の強いf電子の状態が量子力学的に混ざり合う現象。",
+  "topic/2612/2026-12-26_hybridization-planckian-metallicity-cecoin5"
+ ],
+ [
   "Cauer熱回路",
   "Cauer thermal network",
   "直列の熱抵抗と各節点の熱容量からなるはしご形回路。",
@@ -72,10 +78,22 @@
   "topic/2612/2026-12-19_active-particle-transport-through-soft-obstacles"
  ],
  [
+  "アクティブマター",
+  "Active matter",
+  "構成要素が内部や周囲から得たエネルギーを自発的な運動や力の発生に変換する非平衡物質の総称。",
+  "topic/2612/2026-12-26_nonlinear-active-bath-cooling"
+ ],
+ [
   "アンダーソン不純物模型",
   "Anderson impurity model",
   "金属中の動き回る電子と、特定の場所にとどまりやすい電子が互いに移り合う系を表す模型。",
   "topic/2612/2026-12-21_exchange-field-and-charge-fluctuations"
+ ],
+ [
+  "アンドレーエフ束縛状態",
+  "Andreev bound state",
+  "超伝導体の表面や界面などでアンドレーエフ反射を介した電子型と正孔型の準粒子の干渉により形成される束縛状態である。",
+  "topic/2612/2026-12-27_spin-triplet-pz-wave-chain-superconductor"
  ],
  [
   "アンドレーエフ反射",
@@ -90,10 +108,22 @@
   "topic/2612/2026-12-20_disorder-electron-transport-high-entropy-alloys"
  ],
  [
+  "エネルギー分解能",
+  "Energy resolution",
+  "測定装置が互いに近いエネルギーをもつ粒子や励起を識別できる能力。",
+  "topic/2612/2026-12-23_quasiparticle-recombination-disordered-superconductors"
+ ],
+ [
   "カイラリティ指数",
   "Chiral indices",
   "グラフェンの二つの格子ベクトルで管の円周を指定する整数対。",
   "topic/2612/2026-12-17_carbon-nanotube-chirality-and-transport"
+ ],
+ [
+  "ガウスユニタリ集団",
+  "Gaussian unitary ensemble",
+  "ユニタリ相似変換に対して不変なガウス分布に従う複素エルミート行列の集団。",
+  "topic/2612/2026-12-24_quantum-vortex-instability-random-matrices"
  ],
  [
   "ガウス対揺らぎ",
@@ -108,16 +138,34 @@
   "topic/2612/2026-12-21_single-electron-squeezing-and-upconversion"
  ],
  [
+  "カットオフ半径",
+  "Cutoff radius",
+  "粒子間相互作用や局所環境の計算で、中心粒子からの距離に基づいて直接考慮する範囲を定める上限距離。",
+  "topic/2612/2026-12-27_scaling-laws-for-atomistic-modeling"
+ ],
+ [
   "キラリティー",
   "Chirality",
   "ある構造を鏡に映した像が、許された回転と並進だけでは元の構造に重ならない性質をいう。",
   "topic/2612/2026-12-21_chiral-granular-beam-wave-dispersion"
  ],
  [
+  "クーパー対",
+  "Cooper pair",
+  "有効引力によって形成され、超伝導や超流動の担い手となる二つのフェルミ粒子の対。",
+  "topic/2612/2026-12-23_quasiparticle-recombination-disordered-superconductors"
+ ],
+ [
   "クラインマン対称性",
   "Kleinman symmetry",
   "周波数による係数の変化を無視できる極限で、非線形感受率の添字を広く交換できる性質。",
   "topic/2612/2026-12-16_chiral-boron-phosphide-nonlinear-optics"
+ ],
+ [
+  "クライン衝突",
+  "Krein collision",
+  "異なるクライン符号をもつ固有モードの固有値が合致し、動的不安定性を生じ得る現象。",
+  "topic/2612/2026-12-24_quantum-vortex-instability-random-matrices"
  ],
  [
   "クラマース二重項",
@@ -150,6 +198,12 @@
   "topic/2612/2026-12-20_hidden-order-honeycomb-lifshitz-magnet"
  ],
  [
+  "コヒーレンス温度",
+  "Coherence temperature",
+  "重い電子系で、局在電子と伝導電子の混成を伴うコヒーレントな準粒子状態が発達し始める温度尺度。",
+  "topic/2612/2026-12-26_hybridization-planckian-metallicity-cecoin5"
+ ],
+ [
   "コルモゴロフ距離",
   "Kolmogorov distance",
   "二つの累積分布を同じ閾値で評価し、その差の絶対値を全閾値で最大にした量である。",
@@ -168,10 +222,22 @@
   "topic/2612/2026-12-21_single-electron-squeezing-and-upconversion"
  ],
  [
+  "サウレス時間",
+  "Thouless time",
+  "有限系で粒子や励起が系全体に広がる時間尺度であり、スペクトル統計に普遍的な相関が現れる目安となる時間。",
+  "topic/2612/2026-12-22_spectral-chaos-classical-permutation-circuits"
+ ],
+ [
   "シフト電流",
   "Shift current",
   "光によるバンド間遷移で電荷の分布の中心が移ることに伴う直流。",
   "topic/2612/2026-12-16_chiral-boron-phosphide-nonlinear-optics"
+ ],
+ [
+  "ジョルダン・ウィグナー変換",
+  "Jordan–Wigner transformation",
+  "順序付けた格子上で、演算子の積を用いてスピン二分の一の演算子とフェルミオンの生成消滅演算子を対応付ける変換。",
+  "topic/2612/2026-12-27_majorana-pulses-critical-ising-chain"
  ],
  [
   "シンプレクティック量子計量",
@@ -192,10 +258,22 @@
   "topic/2612/2026-12-21_single-electron-squeezing-and-upconversion"
  ],
  [
+  "スケーリング則",
+  "Scaling law",
+  "系の規模や制御変数の変化に伴う物理量などの変化を、典型的にはべき乗で表す関係。",
+  "topic/2612/2026-12-27_scaling-laws-for-atomistic-modeling"
+ ],
+ [
   "スピンアイス",
   "Spin ice",
   "磁気モーメントが四面体の頂点に並び、各四面体で二つが内向き、二つが外向きになる磁性体である。",
   "topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy"
+ ],
+ [
+  "スピン軌道結合",
+  "Spin–orbit coupling",
+  "粒子のスピンと軌道運動を結び付ける相対論的な相互作用。",
+  "topic/2612/2026-12-22_intersite-spin-orbit-band-topology"
  ],
  [
   "スピン空間対称性",
@@ -208,6 +286,12 @@
   "Spin contamination",
   "特定の全スピンを狙った波動関数に、別の全スピンの成分が含まれることをいう。",
   "topic/2612/2026-12-19_spin-projected-orbital-optimized-configuration-interaction"
+ ],
+ [
+  "スピン三重項対",
+  "Spin-triplet pair",
+  "合成スピンが一で、スピン波動関数が粒子交換に対して対称な二つの電子からなる対である。",
+  "topic/2612/2026-12-27_spin-triplet-pz-wave-chain-superconductor"
  ],
  [
   "スピン射影",
@@ -226,6 +310,12 @@
   "Spin-polarized Fermi gas",
   "すべての粒子が同じ内部スピン状態を占めるフェルミ粒子の集団をいう。",
   "topic/2612/2026-12-20_gaussian-pair-fluctuations-fermi-gas"
+ ],
+ [
+  "スペクトルトレース",
+  "Spectral trace",
+  "演算子のべき乗のトレースであり、固有値を重複度に応じて数えた同じべき乗の総和に等しい量。",
+  "topic/2612/2026-12-22_spectral-chaos-classical-permutation-circuits"
  ],
  [
   "スレーター行列式",
@@ -264,6 +354,12 @@
   "topic/2612/2026-12-15_exciton-decay-at-organic-metal-interfaces"
  ],
  [
+  "チャーン数",
+  "Chern number",
+  "孤立したバンドのベリー曲率を閉じた二次元パラメータ空間上で積分し、円周率の二倍で割って得られる整数の位相不変量。",
+  "topic/2612/2026-12-22_intersite-spin-orbit-band-topology"
+ ],
+ [
   "ディラック点",
   "Dirac point",
   "平坦なグラフェンで価電子帯と伝導帯が線形に接する波数。",
@@ -282,6 +378,12 @@
   "topic/2612/2026-12-19_soft-glass-stochastic-equation-recovery"
  ],
  [
+  "ドリュード応答",
+  "Drude response",
+  "電場による電荷担体の加速と散乱による運動量緩和を考慮したドリュード模型で記述される伝導応答。",
+  "topic/2612/2026-12-26_hybridization-planckian-metallicity-cecoin5"
+ ],
+ [
   "ネールベクトル",
   "Néel vector",
   "二つの副格子の磁化の差で定義する秩序の向きと大きさ。",
@@ -294,10 +396,28 @@
   "topic/2612/2026-12-21_quantum-phase-space-lithography"
  ],
  [
+  "パウリ常磁性限界",
+  "Pauli paramagnetic limit",
+  "電子スピンのゼーマン分裂によってスピン一重項超伝導が熱力学的に不安定となる磁場の限界値である。",
+  "topic/2612/2026-12-27_spin-triplet-pz-wave-chain-superconductor"
+ ],
+ [
+  "ハバードU",
+  "Hubbard U",
+  "同一格子サイトの局在軌道を占有する電子間の有効クーロン反発を表すエネルギーパラメータである。",
+  "topic/2612/2026-12-27_symmetry-guided-two-dimensional-magnetic-structures"
+ ],
+ [
   "バルクプラズモン",
   "Bulk plasmon",
   "固体の内部で多数の電子が集団として振動する励起である。",
   "topic/2612/2026-12-20_disorder-electron-transport-high-entropy-alloys"
+ ],
+ [
+  "ハロー状態",
+  "Halo state",
+  "粒子間の結合が弱く、相互作用が強く働く領域の外側にまで波動関数が大きく広がった束縛状態。",
+  "topic/2612/2026-12-21_dysprosium-halo-states-feshbach-resonances"
  ],
  [
   "バンドギャップ",
@@ -318,10 +438,52 @@
   "topic/2612/2026-12-19_precipitate-interface-orientation-selection"
  ],
  [
+  "フェッシュバッハ共鳴",
+  "Feshbach resonance",
+  "開いた散乱チャネルが閉じたチャネルの束縛準位と結合し、衝突エネルギーがその準位に近づくと散乱特性が大きく変化する現象。",
+  "topic/2612/2026-12-21_dysprosium-halo-states-feshbach-resonances"
+ ],
+ [
+  "フェルミオンパリティ",
+  "Fermion parity",
+  "系に含まれるフェルミオンの総数が偶数か奇数かを表す量。",
+  "topic/2612/2026-12-27_majorana-pulses-critical-ising-chain"
+ ],
+ [
+  "フェルミ面",
+  "Fermi surface",
+  "絶対零度で電子の占有状態と非占有状態を隔てる運動量空間内の境界面。",
+  "topic/2612/2026-12-26_hybridization-planckian-metallicity-cecoin5"
+ ],
+ [
+  "フォノン",
+  "Phonon",
+  "結晶中の原子の集団的な振動を量子化したときに現れる格子振動の励起量子。",
+  "topic/2612/2026-12-24_polarization-stacking-chiral-phonons-nbocl2"
+ ],
+ [
+  "フォノン角運動量",
+  "Phonon angular momentum",
+  "格子振動に伴う各原子の平衡位置まわりの角運動量をフォノンモードごとに合計した量。",
+  "topic/2612/2026-12-24_polarization-stacking-chiral-phonons-nbocl2"
+ ],
+ [
+  "フォノン閉じ込め",
+  "Phonon trapping",
+  "フォノンの系外への散逸が抑制され、系内の励起と再び相互作用する確率が高まる現象。",
+  "topic/2612/2026-12-23_quasiparticle-recombination-disordered-superconductors"
+ ],
+ [
   "フォルスター移動",
   "Förster transfer",
   "遷移双極子間の相互作用で、電子励起が分子間を移る過程。",
   "topic/2612/2026-12-15_exciton-decay-at-organic-metal-interfaces"
+ ],
+ [
+  "プランキアン散逸",
+  "Planckian dissipation",
+  "緩和率がボルツマン定数と絶対温度の積を換算プランク定数で割った値と同程度になる散逸の様式。",
+  "topic/2612/2026-12-26_hybridization-planckian-metallicity-cecoin5"
  ],
  [
   "フレンケル励起子",
@@ -372,6 +534,12 @@
   "topic/2612/2026-12-20_gaussian-pair-fluctuations-fermi-gas"
  ],
  [
+  "ボゴリューボフ・ド・ジャンヌ方程式",
+  "Bogoliubov–de Gennes equations",
+  "ボース凝縮体や超伝導体の平均場理論において、準粒子励起のエネルギーと振幅を決定する連立方程式。",
+  "topic/2612/2026-12-24_quantum-vortex-instability-random-matrices"
+ ],
+ [
   "ボゴリューボフ・ド・ジャン形式",
   "Bogoliubov–de Gennes formalism",
   "粒子と空孔の成分をまとめ、対形成を行列の非対角ブロックで表す方法。",
@@ -420,10 +588,22 @@
   "topic/2612/2026-12-17_zak-topology-in-p-wave-magnets"
  ],
  [
+  "マヨラナ場",
+  "Majorana field",
+  "自身の荷電共役と等しく、マヨラナ表現では各成分がエルミート演算子となるフェルミオン場。",
+  "topic/2612/2026-12-27_majorana-pulses-critical-ising-chain"
+ ],
+ [
   "モードの留数",
   "Modal residue",
   "本記事ではFoster表示で各緩和が定常熱抵抗に寄与する重みを指す。",
   "topic/2612/2026-12-17_identifying-layers-in-thermal-networks"
+ ],
+ [
+  "モード混成",
+  "Mode hybridization",
+  "複数のモードが相互に結合し、元の各モードの特徴を併せ持つ固有モードが形成される現象。",
+  "topic/2612/2026-12-24_polarization-stacking-chiral-phonons-nbocl2"
  ],
  [
   "らせん磁区",
@@ -436,6 +616,12 @@
   "Langevin regression",
   "時系列の短時間の変化と長時間の状態分布を照合し、確率方程式の係数を推定する方法である。",
   "topic/2612/2026-12-19_soft-glass-stochastic-equation-recovery"
+ ],
+ [
+  "ランジュバン方程式",
+  "Langevin equation",
+  "摩擦力や外力に加えて環境に由来する確率的な力を取り入れ、系の時間発展を記述する運動方程式。",
+  "topic/2612/2026-12-26_nonlinear-active-bath-cooling"
  ],
  [
   "ランダウアー伝導度",
@@ -454,6 +640,18 @@
   "Landau level mixing",
   "外部電位などによって、異なるランダウ準位に属する状態が混ざり合う現象。",
   "topic/2612/2026-12-21_quantum-phase-space-lithography"
+ ],
+ [
+  "ランダム行列理論",
+  "Random matrix theory",
+  "確率分布に従う行列の固有値や固有ベクトルなどの統計的性質を研究する理論。",
+  "topic/2612/2026-12-24_quantum-vortex-instability-random-matrices"
+ ],
+ [
+  "ランダム置換集団",
+  "Random permutation ensemble",
+  "有限集合上の置換に確率分布を与えて定める統計集団。",
+  "topic/2612/2026-12-22_spectral-chaos-classical-permutation-circuits"
  ],
  [
   "リー・ホアン・ヤン補正",
@@ -516,10 +714,28 @@
   "llm/faq/"
  ],
  [
+  "異方的ファンデルワールス相互作用",
+  "Anisotropic van der Waals interaction",
+  "電気双極子の量子揺らぎの相関に由来する分散相互作用のうち、粒子の配向や粒子間軸の向きに依存する成分。",
+  "topic/2612/2026-12-21_dysprosium-halo-states-feshbach-resonances"
+ ],
+ [
   "渦芯",
   "Vortex core",
   "凝縮体の位相が一周して巻く特異点の位置で、単一成分の凝縮体では密度がゼロになる。",
   "topic/2612/2026-12-18_self-bound-rotating-molecular-condensates"
+ ],
+ [
+  "運動インダクタンス",
+  "Kinetic inductance",
+  "電流を担う荷電粒子の集団的な運動に伴う運動エネルギーに由来するインダクタンス。",
+  "topic/2612/2026-12-23_quasiparticle-recombination-disordered-superconductors"
+ ],
+ [
+  "運動温度",
+  "Kinetic temperature",
+  "粒子の平均流に対する相対運動の平均運動エネルギーを、熱平衡でのエネルギー等分配則に基づいて温度に換算した量。",
+  "topic/2612/2026-12-26_nonlinear-active-bath-cooling"
  ],
  [
   "円偏光光起電効果",
@@ -540,16 +756,40 @@
   "topic/2612/2026-12-18_force-errors-and-crystal-relaxation"
  ],
  [
+  "過減衰運動",
+  "Overdamped motion",
+  "摩擦による速度の緩和が観測時間尺度に比べて十分速く、慣性の影響を無視できる運動。",
+  "topic/2612/2026-12-26_nonlinear-active-bath-cooling"
+ ],
+ [
   "過渡熱インピーダンス",
   "Transient thermal impedance",
   "一定電力の印加後に生じる温度上昇を入力電力で割った量。",
   "topic/2612/2026-12-17_identifying-layers-in-thermal-networks"
  ],
  [
+  "解離限界",
+  "Dissociation limit",
+  "分子の解離生成物が指定された内部状態で互いに無限遠に離れ、相対運動のエネルギーがゼロとなるときの全エネルギー。",
+  "topic/2612/2026-12-21_dysprosium-halo-states-feshbach-resonances"
+ ],
+ [
   "回転拡散係数",
   "Rotational diffusion coefficient",
   "粒子の推進方向を表す角度が時間とともにどれだけ速くばらつくかを表す。",
   "topic/2612/2026-12-19_active-particle-transport-through-soft-obstacles"
+ ],
+ [
+  "回転同変性",
+  "Rotational equivariance",
+  "入力を回転させたとき、出力がその種類に応じて定められた回転変換に従う性質。",
+  "topic/2612/2026-12-27_scaling-laws-for-atomistic-modeling"
+ ],
+ [
+  "回避交差",
+  "Avoided crossing",
+  "外部パラメータの変化に伴い、結合がなければ交差する二つのエネルギー準位が、結合によって有限の最小間隔を保つ現象。",
+  "topic/2612/2026-12-21_dysprosium-halo-states-feshbach-resonances"
  ],
  [
   "界面自由エネルギー",
@@ -600,10 +840,22 @@
   "topic/2612/2026-12-18_heavy-tailed-forcing-shapes-stationary-distributions"
  ],
  [
+  "既約表現",
+  "Irreducible representation",
+  "表現空間が零空間と全空間以外に不変部分空間をもたない非零の表現である。",
+  "topic/2612/2026-12-27_symmetry-guided-two-dimensional-magnetic-structures"
+ ],
+ [
   "機械学習原子間ポテンシャル",
   "Machine learning interatomic potential",
   "原子種と配置からエネルギーを推定するモデル。",
   "topic/2612/2026-12-18_force-errors-and-crystal-relaxation"
+ ],
+ [
+  "軌道混成",
+  "Orbital hybridization",
+  "異なる軌道が相互に結合し、それらの線形結合からなる新たな電子状態を形成すること。",
+  "topic/2612/2026-12-22_intersite-spin-orbit-band-topology"
  ],
  [
   "軌道最適化",
@@ -616,6 +868,12 @@
   "Pseudospin",
   "複雑な電子状態のうち、低エネルギーで利用できる二つの状態をスピンの上下に対応させる表現。",
   "topic/2612/2026-12-20_hidden-order-honeycomb-lifshitz-magnet"
+ ],
+ [
+  "擬ノルム",
+  "Pseudonorm",
+  "不定計量をもつ空間で状態とそれ自身の内積として定義され、負にもゼロにもなり得る量。",
+  "topic/2612/2026-12-24_quantum-vortex-instability-random-matrices"
  ],
  [
   "逆格子ベクトル",
@@ -640,6 +898,18 @@
   "Adsorption site",
   "表面の原子配置を基準に、吸着原子がとどまりやすい位置を区別したもの。",
   "topic/2612/2026-12-18_hydrogen-scattering-from-tungsten-surfaces"
+ ],
+ [
+  "強束縛模型",
+  "Tight-binding model",
+  "原子付近に局在した軌道を基底とし、各軌道のエネルギーと軌道間の電子の移動振幅から電子状態を記述する模型。",
+  "topic/2612/2026-12-22_intersite-spin-orbit-band-topology"
+ ],
+ [
+  "強誘電相",
+  "Ferroelectric phase",
+  "外部電場がなくても自発分極を持ち、その向きを外部電場によって切り替えられる相。",
+  "topic/2612/2026-12-24_polarization-stacking-chiral-phonons-nbocl2"
  ],
  [
   "局在長",
@@ -678,6 +948,12 @@
   "topic/2612/2026-12-16_chiral-boron-phosphide-nonlinear-optics"
  ],
  [
+  "近藤効果",
+  "Kondo effect",
+  "局在磁気モーメントと伝導電子の反強磁性的な交換相互作用により、低温で局在磁気モーメントが遮蔽される多体現象。",
+  "topic/2612/2026-12-26_hybridization-planckian-metallicity-cecoin5"
+ ],
+ [
   "空間群とワイコフ位置",
   "Space groups and Wyckoff positions",
   "空間群は結晶を自身に重ねる対称操作の集合である。",
@@ -700,6 +976,18 @@
   "Form factor",
   "波数や相対位置に応じて振幅にかかる重みを表す係数。一つのランダウ準位に限ると、外部電位の各波数成分が案内中心に及ぼす効果を決める。",
   "topic/2612/2026-12-21_quantum-phase-space-lithography"
+ ],
+ [
+  "決定論的横変位法",
+  "Deterministic lateral displacement",
+  "列ごとに位置をずらした微小な柱の配列を用い、粒径などに応じて粒子の移動方向を変える分離法。",
+  "topic/2612/2026-12-25_clogging-free-lateral-particle-separation"
+ ],
+ [
+  "結合チャネル法",
+  "Coupled-channel method",
+  "系の波動関数を複数のチャネルに展開し、チャネル間の相互作用を含む連立方程式を解いて散乱状態や束縛状態を求める方法。",
+  "topic/2612/2026-12-21_dysprosium-halo-states-feshbach-resonances"
  ],
  [
   "結合の偏極率",
@@ -804,6 +1092,12 @@
   "topic/2612/2026-12-16_benchmarking-new-crystal-prototype-discovery"
  ],
  [
+  "構造因子",
+  "Structure factor",
+  "構成要素の空間配置に応じた位相因子を各要素の寄与に掛けて足し合わせた波数依存量。",
+  "topic/2612/2026-12-22_intersite-spin-orbit-band-topology"
+ ],
+ [
   "構造緩和",
   "Structural relaxation",
   "エネルギーが下がるように原子を動かして安定な配置を求める操作。",
@@ -828,6 +1122,12 @@
   "topic/2612/2026-12-21_exchange-field-and-charge-fluctuations"
  ],
  [
+  "差磁気モーメント",
+  "Differential magnetic moment",
+  "二つの量子状態の磁気モーメントの磁場方向成分の差で、同じ順序でとったエネルギー差の磁場微分に負号を付けた量。",
+  "topic/2612/2026-12-21_dysprosium-halo-states-feshbach-resonances"
+ ],
+ [
   "差分反射分光",
   "Differential reflectance spectroscopy",
   "膜の成長に伴う反射の変化を光子エネルギーごとに調べる方法。",
@@ -838,6 +1138,12 @@
   "First turning point",
   "入射中に表面へ向いていた原子の法線方向の速度が、最初に外向きへ転じる位置。",
   "topic/2612/2026-12-18_hydrogen-scattering-from-tungsten-surfaces"
+ ],
+ [
+  "最小周期",
+  "Least period",
+  "離散時間力学系の周期点が初めて元の状態に戻るまでの正のステップ数。",
+  "topic/2612/2026-12-22_spectral-chaos-classical-permutation-circuits"
  ],
  [
   "最小量子計量",
@@ -852,6 +1158,12 @@
   "topic/2612/2026-12-18_self-bound-rotating-molecular-condensates"
  ],
  [
+  "歳差運動",
+  "Precession",
+  "回転軸や角運動量ベクトルの向きが基準軸の周りを回る運動で、超流動体では渦芯が平衡位置の周りを回る運動も指す。",
+  "topic/2612/2026-12-24_quantum-vortex-instability-random-matrices"
+ ],
+ [
   "三回回転対称性",
   "Threefold rotational symmetry",
   "面の法線のまわりに120度回しても結晶が重なる性質。",
@@ -862,6 +1174,12 @@
   "Three-body coupling",
   "三つの粒子が近接したときの効果を、場の理論で表す相互作用の係数。",
   "topic/2612/2026-12-20_gaussian-pair-fluctuations-fermi-gas"
+ ],
+ [
+  "散乱長",
+  "Scattering length",
+  "二粒子の低エネルギー散乱において、相対運動のエネルギーがゼロに近づく極限でのエス波散乱を特徴づける長さの次元をもつ量。",
+  "topic/2612/2026-12-21_dysprosium-halo-states-feshbach-resonances"
  ],
  [
   "仕事関数",
@@ -876,10 +1194,22 @@
   "topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy"
  ],
  [
+  "時間反転対称性",
+  "Time-reversal symmetry",
+  "時間の向きを反転し、運動量やスピンなども対応して変換したときに運動法則が不変に保たれる性質。",
+  "topic/2612/2026-12-22_spectral-chaos-classical-permutation-circuits"
+ ],
+ [
   "時間分解二光子光電子分光",
   "Time-resolved two-photon photoemission",
   "励起光で状態を作り、遅らせた別の光で電子を真空へ取り出す測定。",
   "topic/2612/2026-12-15_exciton-decay-at-organic-metal-interfaces"
+ ],
+ [
+  "時空双対性",
+  "Space–time duality",
+  "格子系の時間方向の発展を、空間方向と時間方向の役割を交換して双対な発展として表す対応関係。",
+  "topic/2612/2026-12-22_spectral-chaos-classical-permutation-circuits"
  ],
  [
   "磁気フラストレーション",
@@ -892,6 +1222,12 @@
   "Magnetic anisotropy axis",
   "スピンの向きによって磁気エネルギーが変わるとき、その方向依存性を定める基準軸。",
   "topic/2612/2026-12-19_magnon-trapping-real-space-quantum-geometry"
+ ],
+ [
+  "磁気空間群",
+  "Magnetic space group",
+  "結晶の原子配置と磁気モーメントの配列を保つ、時間反転を伴う場合も含めた空間対称操作の群である。",
+  "topic/2612/2026-12-27_symmetry-guided-two-dimensional-magnetic-structures"
  ],
  [
   "磁気多極子",
@@ -930,10 +1266,22 @@
   "topic/2612/2026-12-18_self-bound-rotating-molecular-condensates"
  ],
  [
+  "質量項",
+  "Mass term",
+  "ディラック型などの有効ハミルトニアンで、運動項と反交換し、バンド交差点にエネルギーギャップを開く項。",
+  "topic/2612/2026-12-22_intersite-spin-orbit-band-topology"
+ ],
+ [
   "実用上の識別可能性",
   "Practical identifiability",
   "有限の測定時間と精度の下で、データがパラメータを必要な幅に絞れること。",
   "topic/2612/2026-12-17_identifying-layers-in-thermal-networks"
+ ],
+ [
+  "写像フーリエ格子法",
+  "Mapped Fourier grid method",
+  "座標変換により物理空間の不等間隔格子を計算空間の等間隔格子に写し、フーリエ基底を用いて量子力学の固有値問題を解く数値計算法。",
+  "topic/2612/2026-12-21_dysprosium-halo-states-feshbach-resonances"
  ],
  [
   "弱い新規性と強い新規性",
@@ -954,6 +1302,12 @@
   "topic/2612/2026-12-18_self-bound-rotating-molecular-condensates"
  ],
  [
+  "重い電子系",
+  "Heavy-fermion system",
+  "強い電子相関により、低温で自由電子の質量を大幅に上回る有効質量を持つ準粒子が現れる電子系。",
+  "topic/2612/2026-12-26_hybridization-planckian-metallicity-cecoin5"
+ ],
+ [
   "準安定状態",
   "Metastable state",
   "ある状態に長くとどまりながらも、揺らぎを受けると別の状態へ移れる状況をいう。",
@@ -964,6 +1318,18 @@
   "Quasiclassical molecular dynamics",
   "原子の移動を古典的な軌道として追いつつ、初期状態などに量子的な性質の一部を取り入れる計算法。",
   "topic/2612/2026-12-18_hydrogen-scattering-from-tungsten-surfaces"
+ ],
+ [
+  "準粒子",
+  "Quasiparticle",
+  "相互作用する多体系の励起を、エネルギーや運動量などをもつ粒子として有効に記述したもの。",
+  "topic/2612/2026-12-27_majorana-pulses-critical-ising-chain"
+ ],
+ [
+  "準粒子の局在",
+  "Quasiparticle localization",
+  "準粒子の波動関数が空間の限られた領域に集中し、長距離の伝播が抑制される現象。",
+  "topic/2612/2026-12-23_quasiparticle-recombination-disordered-superconductors"
  ],
  [
   "晶癖面",
@@ -982,6 +1348,12 @@
   "Multiplicative noise",
   "系の状態に応じて振幅が変わるランダムな作用をいう。",
   "topic/2612/2026-12-19_soft-glass-stochastic-equation-recovery"
+ ],
+ [
+  "状態密度",
+  "Density of states",
+  "あるエネルギーの近傍に存在する量子状態の数を単位エネルギー当たりで表した量。",
+  "topic/2612/2026-12-26_hybridization-planckian-metallicity-cecoin5"
  ],
  [
   "振幅分布の原子",
@@ -1008,10 +1380,22 @@
   "topic/2612/2026-12-20_benzene-diffusion-on-supported-monolayers"
  ],
  [
+  "整合波数",
+  "Commensurate wave vector",
+  "指定した周期胞の各並進ベクトルだけ移動しても波の位相が変わらない波数ベクトル。",
+  "topic/2612/2026-12-24_polarization-stacking-chiral-phonons-nbocl2"
+ ],
+ [
   "占有列",
   "Occupation string",
   "各軌道に指定した向きのスピンを持つ電子がいれば1、いなければ0と記した列である。",
   "topic/2612/2026-12-19_spin-projected-orbital-optimized-configuration-interaction"
+ ],
+ [
+  "線ノード",
+  "Line node",
+  "フェルミ面上で超伝導ギャップが連続的にゼロとなる線状の領域である。",
+  "topic/2612/2026-12-27_spin-triplet-pz-wave-chain-superconductor"
  ],
  [
   "線形スピン波理論",
@@ -1158,6 +1542,18 @@
   "topic/2612/2026-12-21_single-electron-squeezing-and-upconversion"
  ],
  [
+  "知識蒸留",
+  "Knowledge distillation",
+  "教師モデルの予測や内部表現を学習に利用して、生徒モデルに知識を移す機械学習手法。",
+  "topic/2612/2026-12-27_scaling-laws-for-atomistic-modeling"
+ ],
+ [
+  "置換回路",
+  "Permutation circuit",
+  "有限集合上の置換として作用する可逆なゲートを組み合わせた回路。",
+  "topic/2612/2026-12-22_spectral-chaos-classical-permutation-circuits"
+ ],
+ [
   "中間原子価",
   "Mixed valence",
   "原子や分子の局在軌道で、電子数の異なる状態が強く混ざる状況。",
@@ -1180,6 +1576,18 @@
   "Harmonic phonons",
   "原子を微小に変位させたときの二次のエネルギー変化から得る固有振動。",
   "topic/2612/2026-12-16_benchmarking-new-crystal-prototype-discovery"
+ ],
+ [
+  "調和近似",
+  "Harmonic approximation",
+  "平衡位置からの変位についてポテンシャルエネルギーを二次の項まで展開し、高次の項を無視する近似。",
+  "topic/2612/2026-12-24_polarization-stacking-chiral-phonons-nbocl2"
+ ],
+ [
+  "超伝導ギャップ",
+  "Superconducting gap",
+  "超伝導に伴って生じる準粒子の励起スペクトルのエネルギーギャップ。",
+  "topic/2612/2026-12-23_quasiparticle-recombination-disordered-superconductors"
  ],
  [
   "超伝導秩序パラメータ",
@@ -1350,6 +1758,18 @@
   "topic/2612/2026-12-20_disorder-electron-transport-high-entropy-alloys"
  ],
  [
+  "二状態近似",
+  "Two-state approximation",
+  "系の状態を二つの代表的な状態に限定し、それらの間の遷移によって系の振る舞いを記述する近似。",
+  "topic/2612/2026-12-26_nonlinear-active-bath-cooling"
+ ],
+ [
+  "二中心近似",
+  "Two-center approximation",
+  "異なる原子に属する軌道間の行列要素を、その二原子に由来する寄与のみで評価する近似。",
+  "topic/2612/2026-12-22_intersite-spin-orbit-band-topology"
+ ],
+ [
   "入射極角",
   "Polar angle of incidence",
   "表面に垂直な法線と入射方向のなす角のうち、垂直入射を0°とする角度。",
@@ -1380,6 +1800,12 @@
   "topic/2612/2026-12-17_carbon-nanotube-chirality-and-transport"
  ],
  [
+  "配置間相互作用",
+  "Configuration interaction",
+  "異なる電子配置に対応する多電子波動関数を線形結合し、電子相関を取り入れて電子状態を求める方法。",
+  "topic/2612/2026-12-26_hybridization-planckian-metallicity-cecoin5"
+ ],
+ [
   "半整合界面",
   "Semicoherent interface",
   "二つの結晶の原子配列が局所的にはよく合い、蓄積するずれを界面の転位などで補う境界をいう。",
@@ -1390,6 +1816,12 @@
   "Antihelical edge states",
   "同じ端、同じ運動量で、反対のスピンを持つ二成分が同方向に進む端状態。",
   "topic/2612/2026-12-17_zak-topology-in-p-wave-magnets"
+ ],
+ [
+  "反極性相",
+  "Antipolar phase",
+  "局所的な電気双極子が互いに逆向きに秩序配列し、巨視的な分極が打ち消される相。",
+  "topic/2612/2026-12-24_polarization-stacking-chiral-phonons-nbocl2"
  ],
  [
   "反転対称性",
@@ -1404,6 +1836,12 @@
   "topic/2612/2026-12-20_benzene-diffusion-on-supported-monolayers"
  ],
  [
+  "非指数減衰",
+  "Nonexponential decay",
+  "物理量の時間的な減衰が単一の時定数をもつ指数関数では記述できない現象。",
+  "topic/2612/2026-12-23_quasiparticle-recombination-disordered-superconductors"
+ ],
+ [
   "非弾性平均自由行程",
   "Inelastic mean free path",
   "電子が物質中でエネルギーを失う散乱を起こすまでに進む経路長の平均である。",
@@ -1414,6 +1852,12 @@
   "Nonequilibrium Green’s function",
   "電極につながった開放系で、電子の伝わり方を扱う計算法。",
   "topic/2612/2026-12-17_carbon-nanotube-chirality-and-transport"
+ ],
+ [
+  "非平衡定常状態",
+  "Nonequilibrium steady state",
+  "エネルギーや物質などの流れが持続しながら、系の確率分布が時間に依存しない非平衡状態。",
+  "topic/2612/2026-12-26_nonlinear-active-bath-cooling"
  ],
  [
   "微視的慣性",
@@ -1432,6 +1876,12 @@
   "Added noise",
   "入力の揺らぎを理想的に変換した成分に加わる余分な揺らぎをいう。",
   "topic/2612/2026-12-21_single-electron-squeezing-and-upconversion"
+ ],
+ [
+  "部分波",
+  "Partial wave",
+  "散乱波などの波動関数を軌道角運動量の固有状態に展開したときの、特定の軌道角運動量量子数に対応する成分。",
+  "topic/2612/2026-12-21_dysprosium-halo-states-feshbach-resonances"
  ],
  [
   "副格子",
@@ -1456,6 +1906,12 @@
   "Fractionalization",
   "局所的な操作で作った励起が、個別に動ける複数の励起として記述できる現象である。",
   "topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy"
+ ],
+ [
+  "分離分解能",
+  "Separation resolution",
+  "分離された二つの集団の分布の中心間距離を、それぞれの分布の幅に対して評価する指標。",
+  "topic/2612/2026-12-25_clogging-free-lateral-particle-separation"
  ],
  [
   "平均ドリフト速度",
@@ -1518,6 +1974,12 @@
   "topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy"
  ],
  [
+  "方向ロッキング",
+  "Directional locking",
+  "周期構造中を移動する粒子の平均移動方向が、駆動力の方向を一定範囲で変えても構造の特定の方向に固定される現象。",
+  "topic/2612/2026-12-25_clogging-free-lateral-particle-separation"
+ ],
+ [
   "密度ゆらぎの緩和時間",
   "Density fluctuation relaxation time",
   "粒子が平衡値より多い、または少ないという偏りが、どの程度の時間保たれるかを表す。",
@@ -1560,6 +2022,12 @@
   "topic/2612/2026-12-21_quantum-phase-space-lithography"
  ],
  [
+  "有効ポテンシャル",
+  "Effective potential",
+  "系の一部の自由度を消去するなどして、その影響を残りの自由度の関数として表したポテンシャル。",
+  "topic/2612/2026-12-25_clogging-free-lateral-particle-separation"
+ ],
+ [
   "有効障害物剛性",
   "Effective obstacle stiffness",
   "粒子が障害物の作用範囲に入り込んだとき、侵入深さに対して反発力がどれだけ増すかを表す。",
@@ -1570,6 +2038,18 @@
   "Dielectric function",
   "外から電場を加えたとき、物質中の電荷が再配置して電場をどのように変えるかを表す量である。",
   "topic/2612/2026-12-20_disorder-electron-transport-high-entropy-alloys"
+ ],
+ [
+  "揺動散逸定理",
+  "Fluctuation–dissipation theorem",
+  "熱平衡にある系の自発的な揺らぎと、弱い外部摂動に対する線形応答の散逸成分との関係を与える定理。",
+  "topic/2612/2026-12-26_nonlinear-active-bath-cooling"
+ ],
+ [
+  "離散相空間",
+  "Discrete phase space",
+  "系の取り得る微視的状態が離散的な点として表される位相空間。",
+  "topic/2612/2026-12-22_spectral-chaos-classical-permutation-circuits"
  ],
  [
   "流動性",
@@ -1584,16 +2064,46 @@
   "topic/2612/2026-12-21_exchange-field-and-charge-fluctuations"
  ],
  [
+  "量子渦",
+  "Quantized vortex",
+  "超流動体などで渦芯を一周すると秩序パラメータの位相が一回転の非零整数倍だけ変化する渦。",
+  "topic/2612/2026-12-24_quantum-vortex-instability-random-matrices"
+ ],
+ [
   "量子計量",
   "Quantum metric",
   "運動量を少し変えたときにブロッホ状態の軌道構成がどれだけ変わるかを表す量。",
   "topic/2612/2026-12-16_flat-band-superconductors-subgap-phase-absorption"
  ],
  [
+  "量子状態トモグラフィー",
+  "Quantum state tomography",
+  "同一の手順で繰り返し準備した量子状態について、状態を特定するのに十分な測定データから密度行列を再構成する方法。",
+  "topic/2612/2026-12-27_majorana-pulses-critical-ising-chain"
+ ],
+ [
+  "量子臨界点",
+  "Quantum critical point",
+  "絶対零度で磁場や圧力などの非熱的な制御変数を変えたときに連続相転移が起こる点。",
+  "topic/2612/2026-12-27_majorana-pulses-critical-ising-chain"
+ ],
+ [
+  "力定数",
+  "Force constant",
+  "原子の平衡位置からの変位に関するポテンシャルエネルギーの二階偏微分を平衡配置で評価した量。",
+  "topic/2612/2026-12-24_polarization-stacking-chiral-phonons-nbocl2"
+ ],
+ [
   "臨界回転",
   "Critical rotation",
   "回転角周波数が面内の調和トラップの角周波数に等しくなり、遠心効果が面内の閉じ込めを打ち消す条件。",
   "topic/2612/2026-12-18_self-bound-rotating-molecular-condensates"
+ ],
+ [
+  "臨界粒径",
+  "Critical particle diameter",
+  "決定論的横変位法において、粒子が主流に沿って進む運動と柱列に沿って横変位する運動との境界となる粒径。",
+  "topic/2612/2026-12-25_clogging-free-lateral-particle-separation"
  ],
  [
   "励起子同士の消滅",
