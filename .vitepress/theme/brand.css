@@ -28,18 +28,16 @@
 }
 .bussei-strip > div { width: var(--series-width); margin: auto; display:flex; align-items:center; height:100%; }
 .bussei-strip > div > a { display:flex; height:100%; align-items:center; gap:6px; color:var(--vp-c-text-2); font-weight:600 }
-.bussei-strip > div > a:first-child { letter-spacing:-.04em; font-weight:750; margin-right:8px; color:var(--vp-c-text-1) }
-/* Keep the full link hit area and position the rule relative to the type. */
+.bussei-strip > div > a:first-child { letter-spacing:-.04em; font-weight:750; margin-right:8px; color:var(--vp-c-text-1); text-decoration:none }
 .bussei-strip > div > a:is(:hover,[aria-current]) {
   color:var(--vp-c-brand-1);
+}
+/* Underline section links only, keeping the Bussei.jp logo clear. */
+.bussei-strip > div > a:not(:first-child):is(:hover,[aria-current]) {
   background:linear-gradient(currentColor,currentColor) center calc(50% + .75em) / 100% 3px no-repeat;
 }
-/* Clear the logo and the descender in Bussei.jp. */
-.bussei-strip > div > a:first-child:is(:hover,[aria-current]) {
-  background-position-y:calc(50% + .75em + 2px);
-}
 @media (forced-colors:active) {
-  .bussei-strip > div > a:is(:hover,[aria-current]) {text-decoration:underline;text-underline-offset:.25em}
+  .bussei-strip > div > a:not(:first-child):is(:hover,[aria-current]) {text-decoration:underline;text-underline-offset:.25em}
 }
 .bussei-trail { font-size:12px; line-height:1.7; color:var(--vp-c-text-2); margin:0 0 18px; overflow-wrap:anywhere }
 .bussei-trail a,.bussei-related strong,.bussei-missing a { color:var(--vp-c-brand-1) }
@@ -50,7 +48,13 @@
 .bussei-missing { text-align:center; padding:14vh 24px; line-height:2.5 }
 .bussei-missing h1 { font-size:42px }
 .bussei-missing a,.VPFooter a { margin-inline:8px }
-.VPHomeHero { --bussei-teal: #afceff; --bussei-teal-light: #d5e6ff; --bussei-teal-deep: #2563eb; }
+/* Keep the floating launcher and home actions on the same light palette.
+   Sites with an existing hero palette can supply it in accent.css. */
+:where(:root) {
+  --bussei-action-bg: color-mix(in srgb,var(--accent) 36%,white);
+  --bussei-action-hover: color-mix(in srgb,var(--accent) 22%,white);
+  --bussei-action-text: #101923;
+}
 .VPButton,.VPFeature,.VPNavBarSearch .DocSearch-Button { border-radius:12px }
 .VPNavBar .VPNavBarSearch.search { display:none }
 .vp-doc p,.vp-doc li { line-height:1.9; overflow-wrap:anywhere }
@@ -152,10 +156,23 @@ html { scroll-padding-top:calc(var(--vp-nav-height) + var(--vp-layout-top-height
 }
 
 /* Single-row site navigation. Each site shares the same width thresholds. */
+.bussei-language {display:flex;align-items:center;margin-right:14px;color:var(--vp-c-text-3);white-space:nowrap;font-weight:500}
+.bussei-language a {display:block;padding:10px 2px;color:var(--vp-c-text-2)}
+.bussei-language .active {color:var(--vp-c-brand-1);font-weight:750}
+.bussei-language a:hover {text-decoration:none}
+@media(max-width:670px){
+ .bussei-language {margin-right:6px}
+}
 :root .bussei-strip > div { --gap:clamp(14px,3vw,38px); display:flex; flex-wrap:nowrap; gap:var(--gap); font-size:15px }
 :root .bussei-strip > div > a { position:relative; font-size:inherit; flex:none; white-space:nowrap }
 :root .bussei-strip > div > a:first-child { font-size:19px; margin-right:8px }
-:root .bussei-strip > div > a:first-child::after { right:calc(-4px - var(--gap) / 2) }
+:root .bussei-strip > div > a:first-child::after {
+  content:"";position:absolute;right:calc(-4px - var(--gap) / 2);
+  width:1px;height:18px;background:var(--vp-c-text-2);opacity:.75;pointer-events:none
+}
+@media(max-width:670px){
+ :root .bussei-strip > div > a:first-child::after {height:14px}
+}
 :root .bussei-language {font-size:13px}
 .bussei-strip .bussei-language {line-height:1.35}
 .bussei-strip > div > a {line-height:1.35}
@@ -215,12 +232,14 @@ html { scroll-padding-top:calc(var(--vp-nav-height) + var(--vp-layout-top-height
 
 /* Shared page controls */
 :root {
-  --bussei-scroll-right: calc(clamp(6px, (var(--series-gutter, 76px) - 44px) / 2, 16px) + env(safe-area-inset-right, 0px));
+  --bussei-scroll-right: calc(clamp(6px, (var(--series-gutter, 76px) - var(--bussei-scroll-size)) / 2, 16px) + env(safe-area-inset-right, 0px));
   --bussei-scroll-bottom: calc(20px + env(safe-area-inset-bottom, 0px));
   --bussei-scroll-size: 44px;
   --bussei-scroll-gap: 8px;
   --bussei-launch-height: 52px;
-  --bussei-launch-bottom: var(--bussei-scroll-bottom);
+  --bussei-launch-padding: 19px;
+  --bussei-panel-radius: 18px;
+  --bussei-panel-shadow: 0 12px 52px #12224633;
 }
 .page-scroll {
   position: fixed;
@@ -257,6 +276,7 @@ html { scroll-padding-top:calc(var(--vp-nav-height) + var(--vp-layout-top-height
     --bussei-scroll-right: calc(8px + env(safe-area-inset-right, 0px));
     --bussei-scroll-size: 40px;
     --bussei-launch-height: 44px;
+    --bussei-launch-padding: 13px;
   }
   .page-scroll button { position: relative; }
   /* 見た目を小さくしてもタップ領域は44pxを保つ。 */
@@ -264,30 +284,35 @@ html { scroll-padding-top:calc(var(--vp-nav-height) + var(--vp-layout-top-height
   .page-scroll button svg { width: 20px; height: 20px; }
 }
 
-.page-scroll .ask-site {
-  display:flex; align-items:center; gap:9px; padding:0 19px;
-  height:var(--bussei-launch-height); border-radius:28px;
-  background:color-mix(in srgb,var(--accent) 86%,#101923); color:white; text-decoration:none;
+/* Use the same rules for links and the local calculator widget's shadow DOM. */
+#bussei-chat:not([data-inline]) {font-family:var(--vp-font-family-base)}
+#bussei-chat::part(ask-site) {right:var(--bussei-scroll-right);bottom:var(--bussei-scroll-bottom)}
+.page-scroll .ask-site, #bussei-chat::part(ask-site) {
+  display:flex; align-items:center; gap:9px; padding:0 var(--bussei-launch-padding);
+  height:var(--bussei-launch-height); border:0; border-radius:28px;
+  background:var(--bussei-action-bg); color:var(--bussei-action-text); text-decoration:none;
   box-shadow:0 14px 48px #10264c30,0 2px 6px #22417b14;
   font:600 15px/1.5 var(--vp-font-family-base); pointer-events:auto;
 }
-.page-scroll .ask-site:hover {background:color-mix(in srgb,var(--accent) 72%,#101923)}
-.page-scroll .ask-site:focus-visible {outline:2px solid var(--vp-c-brand-1);outline-offset:3px}
-.page-scroll .ask-site i {
+.page-scroll .ask-site:hover, #bussei-chat::part(ask-site):hover {background:var(--bussei-action-hover);color:var(--bussei-action-text)}
+.page-scroll .ask-site:focus-visible, #bussei-chat::part(ask-site):focus-visible {outline:2px solid var(--vp-c-brand-1);outline-offset:3px}
+.page-scroll .ask-site i, #bussei-chat::part(ask-icon) {
   position:relative; width:20px; height:16px;
   border:2px solid currentColor; border-radius:6px;
 }
-.page-scroll .ask-site i::after {
+.page-scroll .ask-site i::after, #bussei-chat::part(ask-icon)::after {
   content:""; position:absolute; left:2px; bottom:-5px;
   height:5px; width:6px; border-left:2px solid; transform:skew(-25deg);
 }
-/* Tools supplies its own local chat launcher. */
+.page-scroll .bussei-mini, #bussei-chat::part(ask-panel) {
+  border-radius:var(--bussei-panel-radius);box-shadow:var(--bussei-panel-shadow)
+}
+/* Reserve the same space when the launcher is outside the controls grid. */
 .page-scroll.with-widget {bottom:calc(var(--bussei-scroll-bottom) + var(--bussei-launch-height) + var(--bussei-scroll-gap))}
 .VPLocalNav.empty:not(.has-sidebar),.VPLocalNav.empty .VPLocalNavOutlineDropdown {display:none}
 body:has(.VPNavScreen, .VPLocalSearchBox, dialog[open], #menu[aria-expanded=true]) :is(.page-scroll, #bussei-chat:not([data-inline])) {display:none}
 @media(max-width:639px){
-  .page-scroll .ask-site {padding-inline:13px}
-  .page-scroll .ask-site:focus-visible {outline-offset:1px}
+  .page-scroll .ask-site:focus-visible, #bussei-chat::part(ask-site):focus-visible {outline-offset:1px}
 }
 @media(max-width:1439px){
   .site-links {padding-bottom:calc(94px + env(safe-area-inset-bottom,0px))}

@@ -120,8 +120,8 @@ onBeforeUnmount(() => {
 .bussei-mini{
   position:absolute;bottom:calc(var(--bussei-launch-height) + 10px);right:0;pointer-events:auto;
   width:min(462px,calc(100vw - 2 * var(--bussei-scroll-right)));height:min(540px,calc(100dvh - var(--bussei-launch-height) - var(--bussei-scroll-bottom) - 22px));
-  display:flex;flex-direction:column;overflow:hidden;border-radius:18px;background:white;
-  border:1px solid #cbd7eb;box-shadow:0 12px 52px #12224633;font:14px/1.5 var(--vp-font-family-base)
+  display:flex;flex-direction:column;overflow:hidden;background:white;
+  border:1px solid #cbd7eb;font:14px/1.5 var(--vp-font-family-base)
 }
 .bussei-mini div{display:flex;padding:3px 10px 3px 17px;align-items:center;justify-content:space-between}
 .bussei-mini a,.bussei-mini span{color:#38569d}

@@ -1,1 +1,6 @@
-:root { --accent: #2563EB; }
+:root {
+  --accent: #2563EB;
+  --bussei-action-bg: #afceff;
+  --bussei-action-hover: #d5e6ff;
+  --bussei-action-text: #0a2035;
+}

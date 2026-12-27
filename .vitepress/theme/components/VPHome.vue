@@ -53,10 +53,10 @@ import { VPHomeHero } from 'vitepress/theme'
   }
 }
 .home-hero-background :deep(.VPHomeHero) {
-  --vp-button-brand-bg: var(--bussei-teal);
-  --vp-button-brand-hover-bg: var(--bussei-teal-light);
-  --vp-button-brand-active-bg: var(--bussei-teal-deep);
-  --vp-button-brand-text: #0a2035;
+  --vp-button-brand-bg: var(--bussei-action-bg);
+  --vp-button-brand-hover-bg: var(--bussei-action-hover);
+  --vp-button-brand-active-bg: var(--accent);
+  --vp-button-brand-text: var(--bussei-action-text);
   --vp-button-brand-hover-text: var(--vp-button-brand-text);
   --vp-button-brand-active-text: white;
   padding-top: calc(var(--vp-nav-height) + var(--vp-layout-top-height, 0px) + var(--top-gap));
