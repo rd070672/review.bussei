@@ -146,6 +146,7 @@ export default defineConfig(withEnglish({
 
       { text: '2026年12月', collapsed: false, items: [
         { text: '2026-12-27', collapsed: false, items: [
+          { text: "鎖状超伝導体K₂Cr₃As₃の渦に現れるゼロエネルギー状態の起源", link: '/topic/2612/2026-12-27_majorana-vortex-states-in-k2cr3as3' },
           { text: "二次元磁性体のスピン配列を結晶の対称性から予測する", link: '/topic/2612/2026-12-27_symmetry-guided-two-dimensional-magnetic-structures' },
           { text: "鎖の向きで変わる超伝導の位相を探る K₂Cr₃As₃のスピン三重項p波を支持する分光実験", link: '/topic/2612/2026-12-27_spin-triplet-pz-wave-chain-superconductor' },
           { text: "原子間ポテンシャルの学習に最適な計算量配分を探る", link: '/topic/2612/2026-12-27_scaling-laws-for-atomistic-modeling' },

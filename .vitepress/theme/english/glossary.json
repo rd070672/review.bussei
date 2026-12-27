@@ -150,6 +150,12 @@
   "topic/2612/2026-12-27_scaling-laws-for-atomistic-modeling"
  ],
  [
+  "カルロリ・ド・ジャンヌ・マトリコン状態",
+  "Caroli–de Gennes–Matricon state",
+  "超伝導体の渦芯近傍に局在し、超伝導ギャップ内に離散的なエネルギー準位を形成する準粒子の束縛状態。",
+  "topic/2612/2026-12-27_majorana-vortex-states-in-k2cr3as3"
+ ],
+ [
   "キラリティー",
   "Chirality",
   "ある構造を鏡に映した像が、許された回転と並進だけでは元の構造に重ならない性質をいう。",
@@ -592,6 +598,12 @@
   "Majorana–Kramers flat band",
   "有限な端方向運動量区間にゼロエネルギー状態が並び、各端で二成分が磁気秩序を保つ複合操作で対応する状態。",
   "topic/2612/2026-12-17_zak-topology-in-p-wave-magnets"
+ ],
+ [
+  "マヨラナゼロモード",
+  "Majorana zero mode",
+  "励起エネルギーがゼロで、生成演算子と消滅演算子が一致するフェルミオンのモード。",
+  "topic/2612/2026-12-27_majorana-vortex-states-in-k2cr3as3"
  ],
  [
   "マヨラナ場",
@@ -1318,6 +1330,12 @@
   "Metastable state",
   "ある状態に長くとどまりながらも、揺らぎを受けると別の状態へ移れる状況をいう。",
   "topic/2612/2026-12-19_soft-glass-stochastic-equation-recovery"
+ ],
+ [
+  "準一次元電子系",
+  "Quasi-one-dimensional electron system",
+  "電子の運動が特定の一方向に沿って顕著で、それに垂直な方向では弱く抑えられている電子系。",
+  "topic/2612/2026-12-27_majorana-vortex-states-in-k2cr3as3"
  ],
  [
   "準古典分子動力学",

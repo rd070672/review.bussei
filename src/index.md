@@ -22,6 +22,7 @@ hero:
 ## トピック記事
 
 ### 2026年12月27日更新
+- [鎖状超伝導体K₂Cr₃As₃の渦に現れるゼロエネルギー状態の起源](topic/2612/2026-12-27_majorana-vortex-states-in-k2cr3as3)
 - [二次元磁性体のスピン配列を結晶の対称性から予測する](topic/2612/2026-12-27_symmetry-guided-two-dimensional-magnetic-structures)
 - [鎖の向きで変わる超伝導の位相を探る K₂Cr₃As₃のスピン三重項p波を支持する分光実験](topic/2612/2026-12-27_spin-triplet-pz-wave-chain-superconductor)
 - [原子間ポテンシャルの学習に最適な計算量配分を探る](topic/2612/2026-12-27_scaling-laws-for-atomistic-modeling)
