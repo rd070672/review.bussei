@@ -22,6 +22,7 @@ hero:
 ## トピック記事
 
 ### 2026年12月27日更新
+- [原子間ポテンシャルの学習に最適な計算量配分を探る](topic/2612/2026-12-27_scaling-laws-for-atomistic-modeling)
 - [量子磁石から一つの励起を送り出す――臨界イジング鎖のマヨラナ波束と遠距離相関](topic/2612/2026-12-27_majorana-pulses-critical-ising-chain)
 
 ### 2026年12月26日更新
