@@ -21,6 +21,9 @@ hero:
 
 ## トピック記事
 
+### 2026年12月28日更新
+- [五層グラフェンの光学ギャップが電場で二つに分かれる理由](topic/2612/2026-12-28_rhombohedral-graphene-spin-gap-splitting)
+
 ### 2026年12月27日更新
 - [鎖状超伝導体K₂Cr₃As₃の渦に現れるゼロエネルギー状態の起源](topic/2612/2026-12-27_majorana-vortex-states-in-k2cr3as3)
 - [二次元磁性体のスピン配列を結晶の対称性から予測する](topic/2612/2026-12-27_symmetry-guided-two-dimensional-magnetic-structures)

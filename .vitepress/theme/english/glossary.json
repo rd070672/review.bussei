@@ -1110,6 +1110,12 @@
   "topic/2612/2026-12-16_flat-band-superconductors-subgap-phase-absorption"
  ],
  [
+  "光電流分光",
+  "Photocurrent spectroscopy",
+  "光照射によって試料に生じる電流の光子エネルギー依存性を測定し、電子励起を調べる分光法である。",
+  "topic/2612/2026-12-28_rhombohedral-graphene-spin-gap-splitting"
+ ],
+ [
   "更新過程",
   "Renewal process",
   "独立で同じ分布に従う待ち時間を順に足して、事象の発生時刻を作る確率過程である。",
@@ -1476,6 +1482,18 @@
   "topic/2612/2026-12-18_self-bound-rotating-molecular-condensates"
  ],
  [
+  "層反強磁性",
+  "Layer antiferromagnetism",
+  "異なる層に生じたスピン分極が互いに逆向きに配列し、全体の磁化が打ち消し合う磁気秩序である。",
+  "topic/2612/2026-12-28_rhombohedral-graphene-spin-gap-splitting"
+ ],
+ [
+  "相関絶縁体",
+  "Correlated insulator",
+  "電子間相互作用に起因する電子相関が絶縁性の発現に本質的な役割を果たす物質または電子状態である。",
+  "topic/2612/2026-12-28_rhombohedral-graphene-spin-gap-splitting"
+ ],
+ [
   "相関体積",
   "Correlation volume",
   "ある観測時間にわたり、変化が互いに関連する自由度の数の尺度である。",
@@ -1716,10 +1734,22 @@
   "topic/2612/2026-12-21_exchange-field-and-charge-fluctuations"
  ],
  [
+  "電荷中性点",
+  "Charge neutrality point",
+  "中性の電子配置を基準として、電子と正孔の密度の差がゼロになる点である。",
+  "topic/2612/2026-12-28_rhombohedral-graphene-spin-gap-splitting"
+ ],
+ [
   "電荷密度波",
   "Charge density wave",
   "平均電子密度が空間的に周期変調した状態。",
   "topic/2612/2026-12-16_altermagnetic-multipoles-charge-and-pairing"
+ ],
+ [
+  "電気変位場",
+  "Electric displacement field",
+  "真空の誘電率と電場の積に分極を加えたベクトル場であり、その発散は自由電荷密度に等しい。",
+  "topic/2612/2026-12-28_rhombohedral-graphene-spin-gap-splitting"
  ],
  [
   "電子・正孔対",
@@ -1918,6 +1948,12 @@
   "Fine-tuning",
   "事前学習済みのモデルを対象材料のデータでさらに学習させること。",
   "topic/2612/2026-12-18_force-errors-and-crystal-relaxation"
+ ],
+ [
+  "菱面体積層",
+  "Rhombohedral stacking",
+  "隣接する層を面内の同じ方向に一定量ずつずらし、三層周期で同じ面内位置に戻る積層構造である。",
+  "topic/2612/2026-12-28_rhombohedral-graphene-spin-gap-splitting"
  ],
  [
   "付加雑音",

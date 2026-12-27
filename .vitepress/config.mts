@@ -145,6 +145,9 @@ export default defineConfig(withEnglish({
     sidebar: [
 
       { text: '2026年12月', collapsed: false, items: [
+        { text: '2026-12-28', collapsed: false, items: [
+          { text: "五層グラフェンの光学ギャップが電場で二つに分かれる理由", link: '/topic/2612/2026-12-28_rhombohedral-graphene-spin-gap-splitting' },
+        ]},
         { text: '2026-12-27', collapsed: false, items: [
           { text: "鎖状超伝導体K₂Cr₃As₃の渦に現れるゼロエネルギー状態の起源", link: '/topic/2612/2026-12-27_majorana-vortex-states-in-k2cr3as3' },
           { text: "二次元磁性体のスピン配列を結晶の対称性から予測する", link: '/topic/2612/2026-12-27_symmetry-guided-two-dimensional-magnetic-structures' },

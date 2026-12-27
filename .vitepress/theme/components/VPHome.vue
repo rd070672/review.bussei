@@ -14,22 +14,40 @@ import { VPHomeHero } from 'vitepress/theme'
 </template>
 
 <style scoped>
-.home-hero-background {
-  display: grid;
-  align-items: center;
-  min-height: clamp(420px, 57svh, 560px);
-  --ring: url('../images/blue-ring-v2.webp');
-  background:
-    linear-gradient(#041636, transparent 18%),
-    linear-gradient(90deg, #041636 0%, #041636ed 26%, #041636c4 44%, transparent 66%),
-    #041636 var(--ring) 47% 48% / cover no-repeat;
-}
-@media (max-width: 767px) {
+@media (min-width: 768px) {
   .home-hero-background {
-    padding-bottom: clamp(150px, 44vw, 240px);
+    display: grid;
+    align-items: center;
+    min-height: clamp(420px, 57svh, 560px);
     background:
-      linear-gradient(180deg, #041636 0%, #041636 54%, transparent 76%),
-      #041636 var(--ring) 88% bottom / auto max(49%, 42vw) no-repeat;
+      linear-gradient(#041636, transparent 18%),
+      linear-gradient(90deg, #041636 0%, #041636ed 26%, #041636c4 44%, transparent 66%),
+      #041636 url('../images/blue-ring-v2.webp') 47% 48% / cover no-repeat;
+  }
+  .home-hero-background :deep(.VPHero.VPHomeHero) {
+    margin-top: 0;
+    padding-block: clamp(40px, 5vw, 72px);
+  }
+  .home-hero-background :deep(.VPHero.VPHomeHero .heading .text) {
+    margin-top: 0;
+  }
+  :global(.VPNavBar.home.top:not(.screen-open)) {
+    background-color: #041636;
+  }
+}
+@media (width < 768px) {
+  /* Notes・Tools と同じ高さ。見出しの位置は共通テーマに従う。 */
+  .home-hero-background {
+    --base-height: clamp(520px, 72svh, 740px);
+    --buttons-end: 316px;
+    min-height: calc(var(--buttons-end) + (var(--base-height) - var(--buttons-end)) * .7);
+    background:
+      linear-gradient(180deg, #030b20b8, transparent 35%),
+      linear-gradient(90deg, #061127d9, #061127a6 65%, #07112b14 95%),
+      #041636 url('../images/home-mobile.webp') 86% center / cover no-repeat;
+  }
+  .home-hero-background :deep(.VPHero.VPHomeHero) {
+    padding-bottom: 32px;
   }
 }
 .home-hero-background :deep(.VPHero.VPHomeHero) {
@@ -39,12 +57,6 @@ import { VPHomeHero } from 'vitepress/theme'
   --vp-button-brand-text: var(--bussei-action-text);
   --vp-button-brand-hover-text: var(--vp-button-brand-text);
   --vp-button-brand-active-text: white;
-  margin-top: 0;
-  padding-block: clamp(40px, 5vw, 72px);
-  padding-inline: var(--series-gutter);
-}
-.home-hero-background :deep(.VPHero.VPHomeHero .heading .text) {
-  margin-top: 0;
 }
 .home-hero-background :deep(.heading),
 .home-hero-background :deep(.tagline) {
@@ -68,9 +80,6 @@ import { VPHomeHero } from 'vitepress/theme'
   .home-hero-background :deep(.heading .text) { font-size: min(32px, 8.6vw); }
   .home-hero-background :deep(.tagline) { font-size: min(18px, 5.1vw); }
   .home-hero-background :deep(.actions) { gap: 6px; }
-}
-:global(.VPNavBar.home.top:not(.screen-open)) {
-  background-color: #041636;
 }
 :global(.VPNavBar.home.top:not(.screen-open) :is(.VPNavBarTitle, .VPNavBarMenuLink, .VPNavBarHamburger, .VPSocialLink, .VPFlyout > button)) {
   --vp-c-text-1: white;
