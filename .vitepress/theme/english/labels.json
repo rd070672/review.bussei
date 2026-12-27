@@ -1411,5 +1411,10 @@
   "相関絶縁体": "Correlated insulator",
   "電荷中性点": "Charge neutrality point",
   "電気変位場": "Electric displacement field",
-  "菱面体積層": "Rhombohedral stacking"
+  "菱面体積層": "Rhombohedral stacking",
+  "サンプルベース量子対角化": "Sample-based quantum diagonalization (SQD)",
+  "ヤストロウ因子": "Jastrow factor",
+  "相似変換": "Similarity transformation",
+  "非エルミートハミルトニアン": "Non-Hermitian Hamiltonian",
+  "励起次数": "Excitation rank"
 }

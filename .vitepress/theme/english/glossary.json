@@ -240,6 +240,12 @@
   "topic/2612/2026-12-22_spectral-chaos-classical-permutation-circuits"
  ],
  [
+  "サンプルベース量子対角化",
+  "Sample-based quantum diagonalization (SQD)",
+  "量子状態の反復測定で得た基底状態が張る部分空間で、古典計算機を用いてハミルトニアンを対角化する手法である。",
+  "topic/2612/2026-12-28_transcorrelated-hubbard-quantum-diagonalization"
+ ],
+ [
   "シフト電流",
   "Shift current",
   "光によるバンド間遷移で電荷の分布の中心が移ることに伴う直流。",
@@ -628,6 +634,12 @@
   "Mode hybridization",
   "複数のモードが相互に結合し、元の各モードの特徴を併せ持つ固有モードが形成される現象。",
   "topic/2612/2026-12-24_polarization-stacking-chiral-phonons-nbocl2"
+ ],
+ [
+  "ヤストロウ因子",
+  "Jastrow factor",
+  "粒子間距離や軌道の占有状況に依存し、波動関数に掛けることで粒子間の相関を表す因子である。",
+  "topic/2612/2026-12-28_transcorrelated-hubbard-quantum-diagonalization"
  ],
  [
   "らせん磁区",
@@ -1500,6 +1512,12 @@
   "topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy"
  ],
  [
+  "相似変換",
+  "Similarity transformation",
+  "正方行列の左から可逆行列を、右からその逆行列を掛けて固有値を保つ変換である。",
+  "topic/2612/2026-12-28_transcorrelated-hubbard-quantum-diagonalization"
+ ],
+ [
   "相対せん断変形",
   "Relative shear deformation",
   "梁全体の横変位の傾きと、内部構造が示す局所的な傾きとの差を表す量である。",
@@ -1914,6 +1932,12 @@
   "topic/2612/2026-12-20_benzene-diffusion-on-supported-monolayers"
  ],
  [
+  "非エルミートハミルトニアン",
+  "Non-Hermitian Hamiltonian",
+  "自身のエルミート共役と一致しないハミルトニアンである。",
+  "topic/2612/2026-12-28_transcorrelated-hubbard-quantum-diagonalization"
+ ],
+ [
   "非指数減衰",
   "Nonexponential decay",
   "物理量の時間的な減衰が単一の時定数をもつ指数関数では記述できない現象。",
@@ -2194,6 +2218,12 @@
   "Exciton–exciton annihilation",
   "二つの励起子の相互作用により、模型上は対ごとに励起子が一つ減る過程。",
   "topic/2612/2026-12-15_exciton-decay-at-organic-metal-interfaces"
+ ],
+ [
+  "励起次数",
+  "Excitation rank",
+  "基準電子配置から所定の電子配置を得るために占有軌道から空軌道へ移す必要がある電子の最小数である。",
+  "topic/2612/2026-12-28_transcorrelated-hubbard-quantum-diagonalization"
  ],
  [
   "劣拡散",

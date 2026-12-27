@@ -146,6 +146,7 @@ export default defineConfig(withEnglish({
 
       { text: '2026年12月', collapsed: false, items: [
         { text: '2026-12-28', collapsed: false, items: [
+          { text: "電子配置を広く集めて少数に絞る相似変換でハバード模型の量子対角化を高精度化", link: '/topic/2612/2026-12-28_transcorrelated-hubbard-quantum-diagonalization' },
           { text: "五層グラフェンの光学ギャップが電場で二つに分かれる理由", link: '/topic/2612/2026-12-28_rhombohedral-graphene-spin-gap-splitting' },
         ]},
         { text: '2026-12-27', collapsed: false, items: [

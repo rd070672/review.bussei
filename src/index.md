@@ -22,6 +22,7 @@ hero:
 ## トピック記事
 
 ### 2026年12月28日更新
+- [電子配置を広く集めて少数に絞る相似変換でハバード模型の量子対角化を高精度化](topic/2612/2026-12-28_transcorrelated-hubbard-quantum-diagonalization)
 - [五層グラフェンの光学ギャップが電場で二つに分かれる理由](topic/2612/2026-12-28_rhombohedral-graphene-spin-gap-splitting)
 
 ### 2026年12月27日更新
