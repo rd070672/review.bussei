@@ -11,26 +11,38 @@ export function analyticsScript(origin) {
     d.head.appendChild(tag);
 
     const sites={'bussei.jp':'portal','review.bussei.jp':'review','notes.bussei.jp':'notes',
-                 'tools.bussei.jp':'tools','ai.bussei.jp':'ai'};
+                 'tools.bussei.jp':'tools','ai.bussei.jp':'ai','jobs.bussei.jp':'jobs',
+                 'llm.bussei.jp':'llm','statics.bussei.jp':'statics'};
     const site=sites[location.hostname];
     function gtag(){w.dataLayer.push(arguments)}
     function emit(name){
       gtag('event','bs_'+name,{send_to:'G-Z2W81MLMKJ',page_location:location.origin+location.pathname});
     }
     let path, seen;
-    function once(name){
+    function checkRoute(){
       if(path!==location.pathname){path=location.pathname;seen=new Set()}
+    }
+    checkRoute();
+    w.addEventListener('popstate',checkRoute);
+    if(w.navigation)w.navigation.addEventListener('currententrychange',checkRoute);
+    else new MutationObserver(checkRoute).observe(d.head,{childList:true,subtree:true});
+    function once(name){
+      checkRoute();
       if(!seen.has(name)){seen.add(name);emit(name)}
     }
     function isTool(el){
-      return (site==='tools' && /^\/(en\/)?tools\/[^/]+/.test(location.pathname) || site==='ai')
+      const slug=location.pathname.replace(/^\/en\//,'/').replace(/\.html$/,'').replace(/\/$/,'');
+      return (site==='tools' && /^\/tools\/[^/]+/.test(slug) || site==='ai' && /^\/[\w-]+$/.test(slug) && !/^\/(index|privacy|about)$/.test(slug))
         && el.closest('main,.VPContent,#VPContent') && !el.closest('nav,header,footer,.VPNav,.VPSidebar,.VPLocalSearchBox');
     }
     d.addEventListener('click',function(e){
       if(!e.isTrusted || !(e.target instanceof Element)) return;
       const el=e.target.closest('a,button,[data-bs-run],[data-bs-export]');
       if(!el) return;
-      if(el.hasAttribute('download') || el.hasAttribute('data-bs-export')){emit('export');return}
+      if(el.hasAttribute('download') || el.hasAttribute('data-bs-export')){
+        if(isTool(el))once('interact');
+        emit('export');return
+      }
       if(el.matches('a[href]')){
         let url;
         try{url=new URL(el.href,location.href)}catch{return}

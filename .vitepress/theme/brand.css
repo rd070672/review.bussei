@@ -213,6 +213,13 @@ html { scroll-padding-top:calc(var(--vp-nav-height) + var(--vp-layout-top-height
  }
 }
 .bussei-strip a:focus-visible {outline:2px solid var(--vp-c-brand-1);outline-offset:-2px}
+@media(max-width:767px){
+ /* Keep the two footer-only links together on a centered line. */
+ .site-links nav:has(> a[href^="https://jobs.bussei.jp/"])::after {
+   content:""; flex-basis:100%; order:1
+ }
+ .site-links nav > a:is([href^="https://jobs.bussei.jp/"],[href^="https://statics.bussei.jp/"]) {order:2}
+}
 @media(max-width:600px){
  :root .bussei-strip > div {width:calc(100% - 20px);--gap:clamp(7px,2.2vw,12px)}
  :root .bussei-strip > div > a:first-child {font-size:17px;margin-right:4px}
