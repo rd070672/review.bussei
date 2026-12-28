@@ -21,6 +21,9 @@ hero:
 
 ## トピック記事
 
+### 2026年12月29日更新
+- [異種材料を重ねて平坦バンドをつくる幾何学的魔法角と電場制御](topic/2612/2026-12-29_geometric-magic-angles-in-heterobilayers)
+
 ### 2026年12月28日更新
 - [二層MoTe₂で光が結ぶ二つの電子と六体励起の正体](topic/2612/2026-12-28_bilayer-mote2-coherent-hexcitons)
 - [電子配置を広く集めて少数に絞る相似変換でハバード模型の量子対角化を高精度化](topic/2612/2026-12-28_transcorrelated-hubbard-quantum-diagonalization)

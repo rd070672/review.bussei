@@ -148,6 +148,9 @@ export default defineConfig(withEnglish({
     sidebar: [
 
       { text: '2026年12月', collapsed: false, items: [
+        { text: '2026-12-29', collapsed: false, items: [
+          { text: "異種材料を重ねて平坦バンドをつくる幾何学的魔法角と電場制御", link: '/topic/2612/2026-12-29_geometric-magic-angles-in-heterobilayers' },
+        ]},
         { text: '2026-12-28', collapsed: false, items: [
           { text: "二層MoTe₂で光が結ぶ二つの電子と六体励起の正体", link: '/topic/2612/2026-12-28_bilayer-mote2-coherent-hexcitons' },
           { text: "電子配置を広く集めて少数に絞る相似変換でハバード模型の量子対角化を高精度化", link: '/topic/2612/2026-12-28_transcorrelated-hubbard-quantum-diagonalization' },
