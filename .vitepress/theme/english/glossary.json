@@ -348,6 +348,12 @@
   "topic/2612/2026-12-19_spin-projected-orbital-optimized-configuration-interaction"
  ],
  [
+  "ゼーマン分裂",
+  "Zeeman splitting",
+  "磁場と磁気モーメントの相互作用によって、縮退していたエネルギー準位が分裂する現象である。",
+  "topic/2612/2026-12-28_bilayer-mote2-coherent-hexcitons"
+ ],
+ [
   "セミディラック点",
   "Semi-Dirac point",
   "二つのバンドが接し、直交する一方向ではエネルギー差が変位の絶対値に、もう一方向では変位の二乗に比例する点。",
@@ -396,6 +402,12 @@
   "topic/2612/2026-12-20_benzene-diffusion-on-supported-monolayers"
  ],
  [
+  "トリオン",
+  "Trion",
+  "励起子に電子または正孔が一つ加わって形成される、電荷を持つ三粒子束縛状態である。",
+  "topic/2612/2026-12-28_bilayer-mote2-coherent-hexcitons"
+ ],
+ [
   "ドリフト",
   "Drift",
   "現在の状態をそろえて短時間の変化を繰り返し観測したときの、単位時間当たりの平均変化をいう。",
@@ -438,6 +450,12 @@
   "topic/2612/2026-12-20_disorder-electron-transport-high-entropy-alloys"
  ],
  [
+  "バレー",
+  "Valley",
+  "結晶の電子バンドの極小点または極大点の近傍にあり、他の極値の近傍と区別される波数空間の領域である。",
+  "topic/2612/2026-12-28_bilayer-mote2-coherent-hexcitons"
+ ],
+ [
   "ハロー状態",
   "Halo state",
   "粒子間の結合が弱く、相互作用が強く働く領域の外側にまで波動関数が大きく広がった束縛状態。",
@@ -472,6 +490,12 @@
   "Fermion parity",
   "系に含まれるフェルミオンの総数が偶数か奇数かを表す量。",
   "topic/2612/2026-12-27_majorana-pulses-critical-ising-chain"
+ ],
+ [
+  "フェルミポーラロン",
+  "Fermi polaron",
+  "フェルミ粒子系に導入された不純物粒子が、周囲の粒子・空孔励起をまとって形成する準粒子である。",
+  "topic/2612/2026-12-28_bilayer-mote2-coherent-hexcitons"
  ],
  [
   "フェルミ面",
@@ -1494,6 +1518,12 @@
   "topic/2612/2026-12-18_self-bound-rotating-molecular-condensates"
  ],
  [
+  "層間混成",
+  "Interlayer hybridization",
+  "異なる層の電子状態が量子力学的に結合し、複数の層の成分を持つ固有状態を形成する現象である。",
+  "topic/2612/2026-12-28_bilayer-mote2-coherent-hexcitons"
+ ],
+ [
   "層反強磁性",
   "Layer antiferromagnetism",
   "異なる層に生じたスピン分極が互いに逆向きに配列し、全体の磁化が打ち消し合う磁気秩序である。",
@@ -2214,6 +2244,12 @@
   "topic/2612/2026-12-25_clogging-free-lateral-particle-separation"
  ],
  [
+  "励起子",
+  "Exciton",
+  "電子と正孔がクーロン引力によって束縛された、電気的に中性の準粒子である。",
+  "topic/2612/2026-12-28_bilayer-mote2-coherent-hexcitons"
+ ],
+ [
   "励起子同士の消滅",
   "Exciton–exciton annihilation",
   "二つの励起子の相互作用により、模型上は対ごとに励起子が一つ減る過程。",
@@ -2236,5 +2272,11 @@
   "Subexponential distribution",
   "独立な二つの待ち時間の和が非常に大きくなる確率が、一つの待ち時間の超過確率のほぼ二倍になる分布である。",
   "topic/2612/2026-12-18_heavy-tailed-forcing-shapes-stationary-distributions"
+ ],
+ [
+  "六体励起子",
+  "Hexciton",
+  "光励起された電子・正孔対と、フェルミ海から生じた二組の粒子・空孔対が束縛された六体励起である。",
+  "topic/2612/2026-12-28_bilayer-mote2-coherent-hexcitons"
  ]
 ]
