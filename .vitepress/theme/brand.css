@@ -136,6 +136,14 @@ html { scroll-padding-top:calc(var(--vp-nav-height) + var(--vp-layout-top-height
 @media(max-width:639px){
   .VPHome .VPHero.VPHomeHero .heading .text {font-size:min(32px,8.6vw)}
 }
+/* Match the Jobs title marker without changing the full-height link target. */
+.VPNavBar.home .VPNavBarTitle > .title::before,
+.local-nav > .local-title::before {
+  content:""; display:block; flex:0 0 4px; width:4px; height:1.15em;
+  margin-inline-end:10px; background:var(--bussei-action-bg);
+}
+.VPNavBar.home:not(.top) .VPNavBarTitle > .title::before,
+.VPNavBar.home.screen-open .VPNavBarTitle > .title::before {background:var(--vp-c-brand-1)}
 .VPNavBar.home.top:not(.screen-open) :is(.VPNavBarTitle .title,.VPNavBarMenuLink,.VPFlyout > .button,.VPSocialLink,.VPNavBarHamburger){
   color:#fff; --vp-c-text-1:#fff; --vp-c-text-2:#edf3ff;
 }

@@ -24,7 +24,10 @@ const math = mathRendering()
 export default defineConfig(withEnglish({
 
   base: '/',
-  sitemap: { hostname: siteOrigin },
+  sitemap: {
+    hostname: siteOrigin,
+    transformItems: items => items.filter(item => !/^\/?favorites(?:\.html|\/)?$/.test(item.url))
+  },
   srcDir: 'src',
   srcExclude: ['ARTICLE_GUIDE.md', 'index_old.md', '**/CLAUDE*.md', '**/README.md', 'review/**', 'survey/**', 'summary/**'],
   title: 'Review | Bussei.jp',
