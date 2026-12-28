@@ -806,7 +806,7 @@
   "閲覧時に送信される情報": "Information sent when you visit",
   "Amazonアソシエイトについて": "Amazon Associates",
   "いいねとお気に入り": "Likes and favorites",
-  "材料工学の中で、物性物理を掘り下げる": "Explore condensed matter physics through materials engineering",
+  "材料工学の中で、物性物理を掘り下げる": "Exploring condensed matter physics through materials engineering",
   "材料科学と物性物理の基礎から、理論・計算・実験・データ解析の手法と応用までを解説します。": "Learn the fundamentals of materials science and condensed matter physics through theory, simulations, experiments and data analysis.",
   "材料科学と物性物理を学ぶ学生向けに、基礎理論、実験、計算手法を解説する。": "An introduction to theory, experiments and computational methods for students of materials science and condensed matter physics.",
   "物性物理と材料科学の論文・解説・計算ツール | Bussei.jp": "Condensed Matter Physics and Materials Science | Bussei.jp",
@@ -1423,5 +1423,14 @@
   "フェルミポーラロン": "Fermi polaron",
   "層間混成": "Interlayer hybridization",
   "励起子": "Exciton",
-  "六体励起子": "Hexciton"
+  "六体励起子": "Hexciton",
+  "クラスター動的平均場理論": "Cluster dynamical mean-field theory",
+  "スペクトル関数": "Spectral function",
+  "フント交換": "Hund’s exchange",
+  "幾何学的魔法角": "Geometric magic angle",
+  "軌道選択的モット転移": "Orbital-selective Mott transition",
+  "結晶参照点": "Crystalline reference point",
+  "自己エネルギー": "Self-energy",
+  "動的平均場理論": "Dynamical mean-field theory",
+  "反結合性軌道": "Antibonding orbital"
 }

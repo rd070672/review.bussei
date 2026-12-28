@@ -149,6 +149,7 @@ export default defineConfig(withEnglish({
 
       { text: '2026年12月', collapsed: false, items: [
         { text: '2026-12-29', collapsed: false, items: [
+          { text: "二層ニッケル酸化物La₃Ni₂O₆で電子は原子と層間軌道にどう局在するか", link: '/topic/2612/2026-12-29_bilayer-nickelate-orbital-mott-localization' },
           { text: "異種材料を重ねて平坦バンドをつくる幾何学的魔法角と電場制御", link: '/topic/2612/2026-12-29_geometric-magic-angles-in-heterobilayers' },
         ]},
         { text: '2026-12-28', collapsed: false, items: [

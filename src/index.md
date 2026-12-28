@@ -22,6 +22,7 @@ hero:
 ## トピック記事
 
 ### 2026年12月29日更新
+- [二層ニッケル酸化物La₃Ni₂O₆で電子は原子と層間軌道にどう局在するか](topic/2612/2026-12-29_bilayer-nickelate-orbital-mott-localization)
 - [異種材料を重ねて平坦バンドをつくる幾何学的魔法角と電場制御](topic/2612/2026-12-29_geometric-magic-angles-in-heterobilayers)
 
 ### 2026年12月28日更新

@@ -2,19 +2,19 @@
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useData, useRoute } from 'vitepress'
 
-defineProps<{ widget?: boolean }>()
+const props = defineProps<{ widget?: boolean }>()
 const { page, theme } = useData()
 // The English edition hydrates the original Japanese template first.
 const ready = ref(false)
 const en = computed(() => ready.value && page.value.relativePath.startsWith('en/'))
 const route = useRoute()
+// Tools mounts its own calculator-aware widget. Only Data & AI uses the shared panel.
+const canAsk = computed(() => theme.value.siteTitle === 'Data & AI' && !props.widget)
 const askLink = computed(() => {
   const home = en.value ? 'https://llm.bussei.jp/en/' : 'https://llm.bussei.jp/'
-  const source = ({ Review: 'review', Notes: 'notes', 'Data & AI': 'ai' } as Record<string,string>)[theme.value.siteTitle]
-  if (!source) return home + '#ask'
   // Only the published path crosses sites. Never include form values or query strings.
   const path = route.path.split(/[?#]/)[0].replace(/^\/en\//, '/').replace(/\.html$/, '')
-  return home + '?from=' + source + '&path=' + encodeURIComponent(path) + '#ask'
+  return home + '?from=ai&path=' + encodeURIComponent(path) + '#ask'
 })
 const embedded = ref(false)
 const panel = ref<HTMLIFrameElement>()
@@ -79,7 +79,7 @@ const events = ['wheel', 'pointerdown', 'keydown'] as const
 onMounted(() => {
   embedded.value = window.top !== window
   ready.value = true
-  window.addEventListener('message', receive)
+  if (canAsk.value) window.addEventListener('message', receive)
   for (const name of events) window.addEventListener(name, cancel, {passive:true, capture:true})
 })
 watch(() => page.value.relativePath, () => {
@@ -103,10 +103,10 @@ onBeforeUnmount(() => {
         <path d="M12 4v16m-7-7 7 7 7-7" />
       </svg>
     </button>
-    <a v-if="!widget" ref="launcher" class="ask-site" :href="askLink" :aria-expanded="opened" @click="ask">
+    <a v-if="canAsk" ref="launcher" class="ask-site" :href="askLink" :aria-expanded="opened" @click="ask">
       <i aria-hidden="true"></i><span translate="no">{{ en?'Ask Bussei.jp':'質問する' }}</span>
     </a>
-    <section v-if="!widget && mounted" v-show="opened" role="dialog" class="bussei-mini" :aria-label="en?'Ask Bussei.jp':'Bussei.jpに質問する'" @keydown.esc="closePanel">
+    <section v-if="canAsk && mounted" v-show="opened" role="dialog" class="bussei-mini" :aria-label="en?'Ask Bussei.jp':'Bussei.jpに質問する'" @keydown.esc="closePanel">
       <div>
         <a :href="askLink" target="_blank" rel="noopener">{{ en?'Open full page ↗':'質問ページを開く ↗' }}</a>
         <button type="button" :aria-label="en?'Close':'閉じる'" @click="closePanel">×</button>

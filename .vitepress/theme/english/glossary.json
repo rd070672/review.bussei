@@ -180,6 +180,12 @@
   "topic/2612/2026-12-24_quantum-vortex-instability-random-matrices"
  ],
  [
+  "クラスター動的平均場理論",
+  "Cluster dynamical mean-field theory",
+  "複数の格子点からなるクラスターを自己無撞着に決まる有効媒質に埋め込み、クラスター内の空間的相関と動的相関を扱う理論。",
+  "topic/2612/2026-12-29_bilayer-nickelate-orbital-mott-localization"
+ ],
+ [
   "クラマース二重項",
   "Kramers doublet",
   "電子数が奇数のイオンで、時間反転対称性が保たれるときに同じエネルギーをもつ一対の状態。",
@@ -340,6 +346,12 @@
   "Spectral trace",
   "演算子のべき乗のトレースであり、固有値を重複度に応じて数えた同じべき乗の総和に等しい量。",
   "topic/2612/2026-12-22_spectral-chaos-classical-permutation-circuits"
+ ],
+ [
+  "スペクトル関数",
+  "Spectral function",
+  "多電子系に電子を一つ加える過程と取り除く過程に伴う励起のスペクトル重みをエネルギーの関数として表す量。",
+  "topic/2612/2026-12-29_bilayer-nickelate-orbital-mott-localization"
  ],
  [
   "スレーター行列式",
@@ -544,6 +556,12 @@
   "Profile likelihood",
   "一つのパラメータを指定値に固定し、残りを最適化し直したときの当てはまりを追う方法。",
   "topic/2612/2026-12-17_identifying-layers-in-thermal-networks"
+ ],
+ [
+  "フント交換",
+  "Hund’s exchange",
+  "同一原子の異なる軌道を占める電子のスピンが平行な配置をエネルギー的に有利にする交換相互作用。",
+  "topic/2612/2026-12-29_bilayer-nickelate-orbital-mott-localization"
  ],
  [
   "ベイズ情報量規準",
@@ -912,6 +930,12 @@
   "topic/2612/2026-12-18_heavy-tailed-forcing-shapes-stationary-distributions"
  ],
  [
+  "幾何学的魔法角",
+  "Geometric magic angle",
+  "二層の逆格子と低エネルギー状態を担う高対称点の配置で決まり、対応する格子比のもとで近づくとモアレブリルアンゾーンの縮小によりバンドが平坦化するねじれ角。",
+  "topic/2612/2026-12-29_geometric-magic-angles-in-heterobilayers"
+ ],
+ [
   "既約表現",
   "Irreducible representation",
   "表現空間が零空間と全空間以外に不変部分空間をもたない非零の表現である。",
@@ -934,6 +958,12 @@
   "Orbital optimization",
   "一電子波動関数である軌道を互いに混ぜ、多電子状態のエネルギーが下がるように基底を調整する操作である。",
   "topic/2612/2026-12-19_spin-projected-orbital-optimized-configuration-interaction"
+ ],
+ [
+  "軌道選択的モット転移",
+  "Orbital-selective Mott transition",
+  "多軌道系で電子間のクーロン反発により一部の軌道の電子が局在し、他の軌道の電子は金属的な状態を保つ転移。",
+  "topic/2612/2026-12-29_bilayer-nickelate-orbital-mott-localization"
  ],
  [
   "擬スピン",
@@ -1066,6 +1096,12 @@
   "Spin polarization of the coupling",
   "上下のスピンで電極との結合がどれほど異なるかを表す無次元量。",
   "topic/2612/2026-12-21_exchange-field-and-charge-fluctuations"
+ ],
+ [
+  "結晶参照点",
+  "Crystalline reference point",
+  "二層の低エネルギー状態を担う高対称点の波数に各層の逆格子ベクトルを加えた結果が非零の波数で一致するねじれ角と逆格子定数比の組。",
+  "topic/2612/2026-12-29_geometric-magic-angles-in-heterobilayers"
  ],
  [
   "結晶場",
@@ -1330,6 +1366,12 @@
   "Domain fraction",
   "全Niサイトのうち、特定の縞方向の磁区に割り当てられたサイトの割合。",
   "topic/2612/2026-12-17_resonant-phonons-select-spiral-domains"
+ ],
+ [
+  "自己エネルギー",
+  "Self-energy",
+  "多体系において、粒子の相互作用による伝播の変化を一粒子グリーン関数の逆数または逆行列への補正として表す量。",
+  "topic/2612/2026-12-29_bilayer-nickelate-orbital-mott-localization"
  ],
  [
   "自己再結合",
@@ -1830,6 +1872,12 @@
   "topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy"
  ],
  [
+  "動的平均場理論",
+  "Dynamical mean-field theory",
+  "相互作用のある格子系を自己無撞着に決まる有効媒質中の量子不純物問題に写像し、局所的な動的相関を扱う理論。",
+  "topic/2612/2026-12-29_bilayer-nickelate-orbital-mott-localization"
+ ],
+ [
   "匿名構造照合",
   "Anonymous structure matching",
   "元素間の一貫した再割当てを許し、組成比の型と周期幾何を比較する手続き。",
@@ -1948,6 +1996,12 @@
   "Antipolar phase",
   "局所的な電気双極子が互いに逆向きに秩序配列し、巨視的な分極が打ち消される相。",
   "topic/2612/2026-12-24_polarization-stacking-chiral-phonons-nbocl2"
+ ],
+ [
+  "反結合性軌道",
+  "Antibonding orbital",
+  "原子軌道の破壊的干渉により核間の電子密度が減少し、電子が占有すると原子間の結合を弱める軌道。",
+  "topic/2612/2026-12-29_bilayer-nickelate-orbital-mott-localization"
  ],
  [
   "反転対称性",
