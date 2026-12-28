@@ -16,38 +16,18 @@ import { VPHomeHero } from 'vitepress/theme'
 <style scoped>
 @media (min-width: 768px) {
   .home-hero-background {
-    display: grid;
-    align-items: center;
-    min-height: clamp(420px, 57svh, 560px);
     background:
       linear-gradient(#041636, transparent 18%),
       linear-gradient(90deg, #041636 0%, #041636ed 26%, #041636c4 44%, transparent 66%),
-      #041636 url('../images/blue-ring-v2.webp') 47% 48% / cover no-repeat;
-  }
-  .home-hero-background :deep(.VPHero.VPHomeHero) {
-    margin-top: 0;
-    padding-block: clamp(40px, 5vw, 72px);
-  }
-  .home-hero-background :deep(.VPHero.VPHomeHero .heading .text) {
-    margin-top: 0;
-  }
-  :global(.VPNavBar.home.top:not(.screen-open)) {
-    background-color: #041636;
+      #041636 url('../images/blue-ring-v2.webp') var(--home-position) / cover no-repeat;
   }
 }
 @media (width < 768px) {
-  /* Notes・Tools と同じ高さ。見出しの位置は共通テーマに従う。 */
   .home-hero-background {
-    --base-height: clamp(520px, 72svh, 740px);
-    --buttons-end: 316px;
-    min-height: calc(var(--buttons-end) + (var(--base-height) - var(--buttons-end)) * .7);
     background:
       linear-gradient(180deg, #030b20b8, transparent 35%),
       linear-gradient(90deg, #061127d9, #061127a6 65%, #07112b14 95%),
-      #041636 url('../images/home-mobile.webp') 86% center / cover no-repeat;
-  }
-  .home-hero-background :deep(.VPHero.VPHomeHero) {
-    padding-bottom: 32px;
+      #041636 url('../images/home-mobile.webp') var(--home-position) / cover no-repeat;
   }
 }
 .home-hero-background :deep(.VPHero.VPHomeHero) {

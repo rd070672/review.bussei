@@ -100,12 +100,38 @@ html { scroll-padding-top:calc(var(--vp-nav-height) + var(--vp-layout-top-height
 @media(min-width:768px) and (max-width:1099px) {
   .VPNav .VPNavBar:not(.has-sidebar) .VPNavBarSearch {padding-left:12px}
 }
-.VPHome .VPHero.VPHomeHero {
-  padding-inline:var(--series-gutter);
-  padding-top:calc(var(--vp-nav-height) + var(--vp-layout-top-height) + clamp(44px,6vw,80px));
-}
+/* Review・Notes は外枠に、ほかのトップは VPHero 自体に背景を描画する。 */
+.VPHome .VPHero.VPHomeHero {padding-inline:var(--series-gutter)}
 .VPHome .VPHero.VPHomeHero .heading .text {
-  margin-top:1lh; padding:0; letter-spacing:-.025em;
+  margin-top:0; padding:0; letter-spacing:-.025em;
+}
+@media(min-width:768px) {
+  .VPNavBar.home.top:not(.screen-open) {background-color:#041636}
+  .VPHome .home-hero-background,
+  .series-entrance:not(.faq-page) .VPHome .VPHero.VPHomeHero {
+    --home-position:47% 48%;
+    display:grid;
+    align-items:center;
+    min-height:clamp(420px,57svh,560px);
+  }
+  .VPHome .VPHero.VPHomeHero {
+    margin-top:0;
+    padding-block:clamp(40px,5vw,72px);
+  }
+  .VPHome .VPHero.VPHomeHero > .container {width:100%}
+}
+@media(width < 768px) {
+  .VPHome .home-hero-background,
+  .series-entrance:not(.faq-page) .VPHome .VPHero.VPHomeHero {
+    --home-position:86% center;
+    --base-height:clamp(520px,72svh,740px);
+    --buttons-end:316px;
+    min-height:calc(var(--buttons-end) + (var(--base-height) - var(--buttons-end)) * .7);
+  }
+  .VPHome .VPHero.VPHomeHero {
+    padding-block:calc(var(--vp-nav-height) + var(--vp-layout-top-height) + clamp(44px,6vw,80px)) 32px;
+  }
+  .VPHome .VPHero.VPHomeHero .heading .text {margin-top:1lh}
 }
 @media(max-width:639px){
   .VPHome .VPHero.VPHomeHero .heading .text {font-size:min(32px,8.6vw)}
@@ -121,15 +147,13 @@ html { scroll-padding-top:calc(var(--vp-nav-height) + var(--vp-layout-top-height
 }
 .series-entrance .VPHome .VPHero {
   color:#fff;
-  padding-bottom:120px;
   background:linear-gradient(180deg,#030b20b8,transparent 35%),
              linear-gradient(90deg,#061127d9 0%,#06112788 45%,#07112b0d 85%),
-             #0a1834 var(--cover) center center/cover no-repeat;
+             #0a1834 var(--cover) var(--home-position,center)/cover no-repeat;
 }
 .series-entrance .VPHome .VPHero .tagline { color:#f1f6ff; text-shadow:0 1px 8px #0006 }
 .series-entrance .VPHome .VPHero .heading {text-shadow:0 3px 18px #03102655}
 @media(max-width:639px) {
-  .series-entrance .VPHome .VPHero {padding-bottom:84px}
   .series-entrance .VPHome .VPHero .tagline { font-size:clamp(15px,4.5vw,18px);line-height:1.65 }
 }
 /* Keep the reading background subtle and navigation outside the text column. */

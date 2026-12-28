@@ -60,6 +60,8 @@ const related = computed(() => links[slug.value.replace(/^\/en\//, '/').replace(
     </nav>
     <nav aria-label="関連サイト">
       <a v-for="name in sites" :key="name" :href="address(name)">{{ name==='Bussei'?'Bussei.jp':name }}</a>
+      <a href="https://jobs.bussei.jp/">Jobs</a>
+      <a href="https://statics.bussei.jp/">Statics</a>
     </nav>
     <small>© 2026– Bussei.jp. All rights reserved.</small>
   </footer>
