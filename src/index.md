@@ -21,6 +21,10 @@ hero:
 
 ## トピック記事
 
+### 2026年12月30日更新
+- [スピン波の分散から読み解く多体量子もつれの深さ](topic/2612/2026-12-30_magnon-dispersion-and-entanglement-depth)
+- [粉末X線回折から未知の結晶構造をどこまで復元できるか](topic/2612/2026-12-30_crystal-structure-recovery-powder-diffraction)
+
 ### 2026年12月29日更新
 - [量子アニーリングで遠くのスピン相関を小領域から復元する](topic/2612/2026-12-29_quantum-annealing-coherent-core-correlations)
 - [百万原子の交替磁性体を計算する機械学習とスピン回転対称性](topic/2612/2026-12-29_equivariant-hamiltonians-million-atom-magnets)

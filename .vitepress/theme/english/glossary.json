@@ -708,6 +708,12 @@
   "topic/2612/2026-12-24_polarization-stacking-chiral-phonons-nbocl2"
  ],
  [
+  "もつれの深さ",
+  "Entanglement depth",
+  "多体量子状態を純粋な直積状態の確率混合で表すとき、各直積因子に含まれる構成単位数の最大値を最小化した値。",
+  "topic/2612/2026-12-30_magnon-dispersion-and-entanglement-depth"
+ ],
+ [
   "ヤストロウ因子",
   "Jastrow factor",
   "粒子間距離や軌道の占有状況に依存し、波動関数に掛けることで粒子間の相関を表す因子である。",
@@ -946,6 +952,12 @@
   "Diffusion exponent",
   "粒子集団の広がりを表す分散が、時間の何乗で増えるかを示す指数である。",
   "topic/2612/2026-12-19_active-particle-transport-through-soft-obstacles"
+ ],
+ [
+  "格子計量",
+  "Lattice metric",
+  "格子基底ベクトル間の内積を成分とし、単位胞の辺の長さと辺のなす角を規定する計量テンソルである。",
+  "topic/2612/2026-12-30_crystal-structure-recovery-powder-diffraction"
  ],
  [
   "確率微分方程式",
@@ -1468,6 +1480,12 @@
   "Self-binding",
   "外部からの閉じ込めが相殺された方向で、粒子間相互作用により有限サイズの状態が保たれること。",
   "topic/2612/2026-12-18_self-bound-rotating-molecular-condensates"
+ ],
+ [
+  "自発的対称性の破れ",
+  "Spontaneous symmetry breaking",
+  "系を支配する法則がもつ対称性を、外部からの明示的な対称性の破れがなくても実現した状態がもたない現象。",
+  "topic/2612/2026-12-30_magnon-dispersion-and-entanglement-depth"
  ],
  [
   "質量項",
@@ -2226,6 +2244,18 @@
   "topic/2612/2026-12-25_clogging-free-lateral-particle-separation"
  ],
  [
+  "分率座標",
+  "Fractional coordinates",
+  "単位胞の原点から原子までの位置ベクトルを三つの格子基底ベクトルの線形結合で表したときの無次元の係数である。",
+  "topic/2612/2026-12-30_crystal-structure-recovery-powder-diffraction"
+ ],
+ [
+  "粉末X線回折",
+  "Powder X-ray diffraction",
+  "さまざまな方位をもつ微結晶の集合体にX線を照射し、回折強度の角度依存性から結晶構造を調べる手法である。",
+  "topic/2612/2026-12-30_crystal-structure-recovery-powder-diffraction"
+ ],
+ [
   "平均ドリフト速度",
   "Mean drift velocity",
   "多数の粒子の符号付き変位を平均し、時間当たりに換算した速度である。",
@@ -2380,6 +2410,12 @@
   "Quantum annealing",
   "量子ゆらぎの強さを時間とともに調整し、対象とするハミルトニアンの基底状態を探索する手法。",
   "topic/2612/2026-12-29_quantum-annealing-coherent-core-correlations"
+ ],
+ [
+  "量子フィッシャー情報",
+  "Quantum Fisher information",
+  "パラメータに依存する量子状態に対し、あらゆる測定で得られる古典フィッシャー情報の最大値。",
+  "topic/2612/2026-12-30_magnon-dispersion-and-entanglement-depth"
  ],
  [
   "量子渦",

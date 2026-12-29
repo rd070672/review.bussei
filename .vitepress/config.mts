@@ -152,6 +152,10 @@ export default defineConfig(withEnglish({
     sidebar: [
 
       { text: '2026年12月', collapsed: false, items: [
+        { text: '2026-12-30', collapsed: false, items: [
+          { text: "スピン波の分散から読み解く多体量子もつれの深さ", link: '/topic/2612/2026-12-30_magnon-dispersion-and-entanglement-depth' },
+          { text: "粉末X線回折から未知の結晶構造をどこまで復元できるか", link: '/topic/2612/2026-12-30_crystal-structure-recovery-powder-diffraction' },
+        ]},
         { text: '2026-12-29', collapsed: false, items: [
           { text: "量子アニーリングで遠くのスピン相関を小領域から復元する", link: '/topic/2612/2026-12-29_quantum-annealing-coherent-core-correlations' },
           { text: "百万原子の交替磁性体を計算する機械学習とスピン回転対称性", link: '/topic/2612/2026-12-29_equivariant-hamiltonians-million-atom-magnets' },

@@ -1454,5 +1454,11 @@
   "相関行列": "Correlation matrix",
   "二点相関関数": "Two-point correlation function",
   "量子アニーリング": "Quantum annealing",
-  "量子浴": "Quantum bath"
+  "量子浴": "Quantum bath",
+  "もつれの深さ": "Entanglement depth",
+  "格子計量": "Lattice metric",
+  "自発的対称性の破れ": "Spontaneous symmetry breaking",
+  "分率座標": "Fractional coordinates",
+  "粉末X線回折": "Powder X-ray diffraction",
+  "量子フィッシャー情報": "Quantum Fisher information"
 }
