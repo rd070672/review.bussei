@@ -108,6 +108,12 @@
   "topic/2612/2026-12-17_zak-topology-in-p-wave-magnets"
  ],
  [
+  "エイジング",
+  "Aging",
+  "非平衡系の物性や応答が、系を準備してからの経過時間に依存して変化する現象。",
+  "topic/2612/2026-12-29_mechanical-memory-kovacs-effect"
+ ],
+ [
   "エネルギー損失関数",
   "Energy-loss function",
   "電子が物質を通過するときに、どのエネルギーの励起を起こしやすいかを示す無次元の関数である。",
@@ -214,6 +220,12 @@
   "Goldstone mode",
   "連続対称性が自発的に破れた系で、秩序の向きを長い波長で変えるほど励起エネルギーがゼロに近づく集団運動。",
   "topic/2612/2026-12-20_hidden-order-honeycomb-lifshitz-magnet"
+ ],
+ [
+  "コバックス効果",
+  "Kovacs effect",
+  "外部条件を段階的に変えた後、観測量が履歴に依存して非単調に緩和し、最終的な定常値に近づく現象。",
+  "topic/2612/2026-12-29_mechanical-memory-kovacs-effect"
  ],
  [
   "コヒーレンス温度",
@@ -828,6 +840,12 @@
   "topic/2612/2026-12-16_chiral-boron-phosphide-nonlinear-optics"
  ],
  [
+  "応力緩和",
+  "Stress relaxation",
+  "材料にひずみを与えて一定に保つと、内部構造の緩和に伴って応力が時間とともに減少する現象。",
+  "topic/2612/2026-12-29_mechanical-memory-kovacs-effect"
+ ],
+ [
   "黄金律幅",
   "Golden-rule width",
   "フェルミの黄金律に基づき、結合行列要素の絶対値の二乗平均と終状態の状態密度から見積もるエネルギー幅。",
@@ -1224,6 +1242,12 @@
   "topic/2612/2026-12-17_mattergen2-high-k-dielectrics"
  ],
  [
+  "降伏閾値",
+  "Yield threshold",
+  "所定の負荷条件のもとで材料またはその局所領域が塑性変形を開始する応力の限界値。",
+  "topic/2612/2026-12-29_mechanical-memory-kovacs-effect"
+ ],
+ [
   "高エントロピー合金",
   "High-entropy alloy",
   "複数の主要元素を同程度の割合で混ぜた合金の総称である。",
@@ -1276,6 +1300,12 @@
   "Precession",
   "回転軸や角運動量ベクトルの向きが基準軸の周りを回る運動で、超流動体では渦芯が平衡位置の周りを回る運動も指す。",
   "topic/2612/2026-12-24_quantum-vortex-instability-random-matrices"
+ ],
+ [
+  "材料時間",
+  "Material time",
+  "物質の内部構造の変化や緩和の進行度に応じて進む時間変数。",
+  "topic/2612/2026-12-29_mechanical-memory-kovacs-effect"
  ],
  [
   "三回回転対称性",
@@ -1410,6 +1440,12 @@
   "topic/2612/2026-12-21_dysprosium-halo-states-feshbach-resonances"
  ],
  [
+  "若返り",
+  "Rejuvenation",
+  "エイジングが進んだ非平衡系が外部からの刺激によって緩和初期に特徴的な性質や応答を再び示す現象。",
+  "topic/2612/2026-12-29_mechanical-memory-kovacs-effect"
+ ],
+ [
   "弱い新規性と強い新規性",
   "Weak and strong novelty",
   "物理・材料同一性の条件を通った新材料を、学習集合に匿名一致があれば弱い新規性、なければ強い新規性と分類する。",
@@ -1486,6 +1522,12 @@
   "Density of states",
   "あるエネルギーの近傍に存在する量子状態の数を単位エネルギー当たりで表した量。",
   "topic/2612/2026-12-26_hybridization-planckian-metallicity-cecoin5"
+ ],
+ [
+  "伸長比",
+  "Stretch ratio",
+  "物体のある線要素の変形後の長さを基準状態での長さで割った無次元量。",
+  "topic/2612/2026-12-29_mechanical-memory-kovacs-effect"
  ],
  [
   "振幅分布の原子",
@@ -1690,6 +1732,12 @@
   "On-device inference",
   "ダウンロードしたモデルを利用者の端末で実行し、入力に対する予測や回答を求める処理。",
   "llm/faq/"
+ ],
+ [
+  "弾塑性模型",
+  "Elastoplastic model",
+  "可逆的な弾性変形と不可逆的な塑性変形を組み合わせて材料の力学的応答を記述する模型。",
+  "topic/2612/2026-12-29_mechanical-memory-kovacs-effect"
  ],
  [
   "断熱不変量",

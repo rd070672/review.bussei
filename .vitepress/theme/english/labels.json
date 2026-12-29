@@ -1432,5 +1432,13 @@
   "結晶参照点": "Crystalline reference point",
   "自己エネルギー": "Self-energy",
   "動的平均場理論": "Dynamical mean-field theory",
-  "反結合性軌道": "Antibonding orbital"
+  "反結合性軌道": "Antibonding orbital",
+  "エイジング": "Aging",
+  "コバックス効果": "Kovacs effect",
+  "応力緩和": "Stress relaxation",
+  "降伏閾値": "Yield threshold",
+  "材料時間": "Material time",
+  "若返り": "Rejuvenation",
+  "伸長比": "Stretch ratio",
+  "弾塑性模型": "Elastoplastic model"
 }

@@ -4439,5 +4439,19 @@ export default {
  "関連分野 量子物性・磁性・材料科学": "Related fields — quantum materials, magnetism and materials science",
  "関連分野 計測・磁性・量子物性": "Related fields — measurement techniques, magnetism and quantum materials",
  "対象と手法 DFT": "Method — density functional theory",
- "対象と手法 シリコン・機械学習": "Material and method — silicon and machine learning"
+ "対象と手法 シリコン・機械学習": "Material and method — silicon and machine learning",
+ "ページ操作": "Page controls",
+ "ページの先頭へ": "Back to top",
+ "ページの末尾へ": "Go to bottom",
+ "二層ニッケル酸化物La₃Ni₂O₆で電子は原子と層間軌道にどう局在するか": "How electrons localize on individual Ni sites and in interlayer orbitals in bilayer La₃Ni₂O₆",
+ "対象と手法 グラフェン・格子定数": "System and method · Graphene lattice parameter",
+ "原論文の確認と考察": "Evidence and interpretation",
+ "· 最終確認": "· Last reviewed",
+ "原論文の根拠": "Evidence from the original paper",
+ "条件をそろえた比較": "Comparison under matched conditions",
+ "解釈の限界": "Limits of the interpretation",
+ "次に検証すること": "What to test next",
+ "確認記録を利用できません": "Review record unavailable",
+ "Bussei.jpに質問する": "Ask Bussei.jp",
+ "質問ページを開く": "Open the question page"
 }
