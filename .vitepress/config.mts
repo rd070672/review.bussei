@@ -1,3 +1,4 @@
+import { redirectMergedArticles } from './merged-articles.mjs'
 import { withEnglish } from './theme/english/build.mjs'
 import { analyticsScript } from './theme/analytics.mjs'
 import { verifiedArticle } from './theme/verified-article.mjs'
@@ -84,7 +85,10 @@ export default defineConfig(withEnglish({
     ]
   },
 
-  buildEnd: math.buildEnd,
+  buildEnd(site) {
+    math.buildEnd()
+    redirectMergedArticles(site.outDir)
+  },
 
   head: [
     ['script', {}, analyticsScript(siteOrigin)],
@@ -248,7 +252,6 @@ export default defineConfig(withEnglish({
         ]},
         { text: '2026-06-01', collapsed: true, items: [
           { text: "機械学習ポテンシャルによる分子結晶の構造予測はDFTの精度にどこまで迫れるか", link: '/topic/2606/2026-06-01_CSP-MACE' },
-          { text: "格子熱伝導率の機械学習予測", link: '/topic/2606/2026-06-01_kappa-surrogate' },
           { text: "リチウム拡散の機械学習ポテンシャル", link: '/topic/2606/2026-06-01_NMC-MACE' },
         ]},
       ]},
@@ -360,7 +363,6 @@ export default defineConfig(withEnglish({
           { text: "触媒設計のためのメタ学習", link: '/topic/2605/2026-05-10_meta-legnet-interpretable-catalysis' },
           { text: "原子多極子表現による電気応答と分光スペクトル", link: '/topic/2605/2026-05-10_polarizable-multipole-mlip-spectroscopy' },
           { text: "β-Ga₂O₃/SiC界面の熱境界コンダクタンス", link: '/topic/2605/2026-05-10_NNP-TBC-Ga2O3-SiC' },
-          { text: "組成重み付きシンボリック回帰", link: '/topic/2605/2026-05-10_composition-SR' },
           { text: "固体電解質Li₃YCl₆におけるひずみ依存イオン輸送", link: '/topic/2605/2026-05-10_Li3YCl6-strain-ionic-transport' },
         ]},
         { text: '2026-05-09', collapsed: true, items: [
@@ -401,7 +403,6 @@ export default defineConfig(withEnglish({
         ]},
         { text: '2026-05-02', collapsed: true, items: [
           { text: "交替磁性における量子幾何学", link: '/topic/2605/2026-05_altermagnet-quantum-geometry' },
-          { text: "量子幾何からの巨大スピン磁化", link: '/topic/2605/2026-05_altermagnetism_quantum_geometry' },
           { text: "FeSe超伝導体ダイオード", link: '/topic/2605/2026-05_FeSe-superconducting-diode' },
           { text: "モアレ超格子における弾道的エキシトン輸送", link: '/topic/2605/2026-05_moire-ballistic-exciton-transport' },
           { text: "二次元強誘電体の超高速分極スイッチング", link: '/topic/2605/2026-05_sliding-ferroelectric-hBN' },

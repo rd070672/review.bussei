@@ -118,7 +118,6 @@ hero:
 
 ### 2026年6月1日更新
 - [機械学習ポテンシャルによる分子結晶の構造予測はDFTの精度にどこまで迫れるか](topic/2606/2026-06-01_CSP-MACE)
-- [格子熱伝導率の機械学習予測](topic/2606/2026-06-01_kappa-surrogate)
 - [リチウム拡散の機械学習ポテンシャル](topic/2606/2026-06-01_NMC-MACE)
 
 ### 2026年5月30日更新
@@ -227,7 +226,6 @@ hero:
 - [触媒設計のためのメタ学習](topic/2605/2026-05-10_meta-legnet-interpretable-catalysis)
 - [原子多極子表現による電気応答と分光スペクトル](topic/2605/2026-05-10_polarizable-multipole-mlip-spectroscopy)
 - [β-Ga₂O₃/SiC界面の熱境界コンダクタンス](topic/2605/2026-05-10_NNP-TBC-Ga2O3-SiC)
-- [組成重み付きシンボリック回帰](topic/2605/2026-05-10_composition-SR)
 - [固体電解質Li₃YCl₆におけるひずみ依存イオン輸送](topic/2605/2026-05-10_Li3YCl6-strain-ionic-transport)
 
 ### 2026年5月9日更新
@@ -268,7 +266,6 @@ hero:
 
 ### 2026年5月2日更新
 - [交替磁性における量子幾何学](topic/2605/2026-05_altermagnet-quantum-geometry)
-- [量子幾何からの巨大スピン磁化](topic/2605/2026-05_altermagnetism_quantum_geometry)
 - [FeSe超伝導体ダイオード](topic/2605/2026-05_FeSe-superconducting-diode)
 - [モアレ超格子における弾道的エキシトン輸送](topic/2605/2026-05_moire-ballistic-exciton-transport)
 - [二次元強誘電体の超高速分極スイッチング](topic/2605/2026-05_sliding-ferroelectric-hBN)
