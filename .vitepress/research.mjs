@@ -87,7 +87,7 @@ export function addResearchLinks(source){
  if(!Object.keys(data.links).length)return source
  const items=sites.filter(site=>data.links[site]).map(site=>{
   const path=data.links[site]
-  return '<a href="https://'+site+'.bussei.jp'+path+'"><b>'+({notes:'Notes',tools:'Tools',ai:'Data &amp; AI'})[site]+'</b> '+titles[site][path].replaceAll('&','&amp;').replaceAll('<','&lt;')+'</a>'
+  return '<a href="https://'+site+'.bussei.jp'+path+'"><b>'+({notes:'Notes · 原理を学ぶ',tools:'Tools · 計算する',ai:'Data &amp; AI · データを調べる'})[site]+'</b> '+titles[site][path].replaceAll('&','&amp;').replaceAll('<','&lt;')+'</a>'
  })
  const panel='<aside class="research-links"><strong>この記事を理解・再現するには</strong>'+items.join('')+'</aside>\n\n'
  const match=source.match(/^## (?:7[.．]|8[.．]|参考文献)/m)
