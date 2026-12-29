@@ -9,6 +9,8 @@ next: false
 
 Bussei Review は、[arXiv の凝縮系物理学分野（cond-mat）](https://arxiv.org/archive/cond-mat)を中心に、新着論文の研究背景、実験・計算の方法、主な結果を日本語で紹介します。
 
+[記事の作成方法](#editorial) · [訂正履歴](/changelog#corrections) · [訂正のご連絡](https://bussei.jp/contact)
+
 論文の計算条件を確認するときは、[Bussei LLM](https://llm.bussei.jp/#ask)に質問できます。[よくある質問](https://llm.bussei.jp/faq/)で質問例と出典を確認できます。
 
 ## 記事を探す
@@ -27,4 +29,4 @@ Xの [@antimeron](https://x.com/antimeron) が運営しています。定期掲�
 
 arXiv には査読前の原稿が含まれます。各記事の arXiv 番号や DOI から原論文を開き、版、測定・計算条件、図表の説明を確認して引用してください。紹介記事そのものを引用する場合は記事名・URL・閲覧日を添えてください。
 
-[運営者](https://bussei.jp/about) · [訂正のご連絡](https://bussei.jp/contact)
+[運営者](https://bussei.jp/about)

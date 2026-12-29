@@ -50,12 +50,7 @@ export default {
               h(ArticleHeart, { key: path, bottom: true }),
               page.value.frontmatter.reviewUpdated
                 ? h('p', {class:'article-updated'}, ['最終更新日 ', h('time', {dateTime:page.value.frontmatter.reviewUpdated}, page.value.frontmatter.reviewUpdated)])
-                : null,
-              h('p', {class:'editorial-links'}, [
-                h('a', {href:'/about#editorial'}, '記事の作成方法'),
-                ' · ', h('a', {href:'/changelog#corrections'}, '訂正履歴'),
-                ' · ', h('a', {href:'https://bussei.jp/contact'}, '訂正のご連絡')
-              ])
+                : null
             ]
           : null
       },

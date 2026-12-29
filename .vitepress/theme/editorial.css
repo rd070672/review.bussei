@@ -11,9 +11,6 @@
 .review-evidence dt { margin-top: .7rem; font-weight: 600; }
 .review-evidence dd { margin: 0; }
 
-.editorial-links {margin:18px 0;font-size:14px;line-height:1.8;color:var(--vp-c-text-2)}
-.editorial-links a {color:var(--vp-c-brand-1);display:inline-block}
-.editorial-links a:hover {text-decoration:underline}
 .vp-doc .findings, .vp-doc :is(ul,p):has(.field-badge) {
   padding:16px 20px; margin:20px 0; border-radius:10px;
   background:var(--vp-c-bg-soft); border:1px solid var(--vp-c-divider);
