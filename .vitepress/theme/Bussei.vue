@@ -25,6 +25,7 @@ const sites = ['Bussei','Review','Notes','Tools','Data & AI','LLM']
 const current = computed(() => site.value.title.split(' |')[0].replace(/^Bussei\.jp$/, 'Bussei'))
 const address = name => 'https://' + (name === 'Bussei' ? '' : (name==='Data & AI'?'ai':name.toLowerCase())+'.') + 'bussei.jp/'
 const slug = computed(() => frontmatter.value.articleLink || '/' + page.value.relativePath.replace(/^tool-/, 'tools/').replace(/\.md$/, ''))
+const actions = { Notes:'原理を学ぶ', Review:'論文を読む', Tools:'計算する', AI:'データを調べる' }
 const related = computed(() => links[slug.value.replace(/^\/en\//, '/').replace(/\/index$/, '')] || [])
 </script>
 <template>
@@ -72,7 +73,7 @@ const related = computed(() => links[slug.value.replace(/^\/en\//, '/').replace(
   </nav>
   <section v-else-if="area==='related' && related.length" class="bussei-related" aria-label="関連コンテンツ">
     <a v-for="[section,title,url] of related" :key="url" :href="url">
-      <strong>{{ section==='AI'?'Data & AI':section }}</strong><span>{{ title }} ↗</span>
+      <strong>{{ section==='AI'?'Data & AI':section }}<small v-if="actions[section]" style="display:block;white-space:nowrap;font-weight:500">{{ actions[section] }}</small></strong><span>{{ title }} ↗</span>
     </a>
   </section>
   <div v-else-if="area==='404'" class="bussei-missing">

@@ -153,6 +153,7 @@ export default defineConfig(withEnglish({
 
       { text: '2026年12月', collapsed: false, items: [
         { text: '2026-12-30', collapsed: false, items: [
+          { text: "層状強誘電体In₂Se₃の巨大な圧電せん断が電流を減らす仕組み", link: '/topic/2612/2026-12-30_piezoelectric-shear-in2se3-electronic-instability' },
           { text: "スピン波の分散から読み解く多体量子もつれの深さ", link: '/topic/2612/2026-12-30_magnon-dispersion-and-entanglement-depth' },
           { text: "粉末X線回折から未知の結晶構造をどこまで復元できるか", link: '/topic/2612/2026-12-30_crystal-structure-recovery-powder-diffraction' },
         ]},

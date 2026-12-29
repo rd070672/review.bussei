@@ -22,7 +22,7 @@ test('論文リンク中の添字だけを置換する',()=>{
 })
 test('主題の分光手法や磁歪に対応する実習ページを選ぶ',()=>{
  const spec=classify('# XANES測定\n## 5. 関連研究\n磁歪').links
- assert.deepEqual(spec,{notes:'/exp/sr-xafs',tools:'/tools/xafs',ai:'/xanes'})
+ assert.deepEqual(spec,{notes:'/exp/sr-xafs',tools:'/tools/xafs-thickness',ai:'/xanes'})
  const strain=classify('# 磁歪定数の計算').links
  assert.equal(strain.tools,'/tools/magnetostriction')
  assert.equal(strain.ai,'/magnetostriction')

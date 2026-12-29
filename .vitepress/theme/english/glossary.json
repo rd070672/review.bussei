@@ -690,10 +690,22 @@
   "topic/2612/2026-12-27_majorana-pulses-critical-ising-chain"
  ],
  [
+  "マルテンサイト変態",
+  "Martensitic transformation",
+  "原子の長距離拡散を伴わず、原子の協調的な変位によって結晶格子が変形する構造相転移。",
+  "topic/2612/2026-12-30_piezoelectric-shear-in2se3-electronic-instability"
+ ],
+ [
   "メロン",
   "Meron",
   "磁気秩序を表す単位ベクトルが中心で面外を向き、遠方で面内を一周することで半整数のトポロジカル電荷をもつ二次元磁気構造。",
   "topic/2612/2026-12-29_equivariant-hamiltonians-million-atom-magnets"
+ ],
+ [
+  "モアレ周期",
+  "Moiré period",
+  "向きや周期がわずかに異なる周期構造を重ねたときに生じるモアレ模様の空間的な繰り返し間隔。",
+  "topic/2612/2026-12-30_piezoelectric-shear-in2se3-electronic-instability"
  ],
  [
   "モードの留数",
@@ -724,6 +736,12 @@
   "Helical domain",
   "場所を移るにつれてスピンの向きが規則的に回転する領域。",
   "topic/2612/2026-12-17_resonant-phonons-select-spiral-domains"
+ ],
+ [
+  "ラマン分光",
+  "Raman spectroscopy",
+  "物質による光の非弾性散乱に伴う周波数の変化を測定し、物質の振動などの励起を調べる分光法。",
+  "topic/2612/2026-12-30_piezoelectric-shear-in2se3-electronic-instability"
  ],
  [
   "ランジュバン回帰",
@@ -790,6 +808,12 @@
   "Leggett mode",
   "複数の凝縮成分の相対位相が揺れる集団振動。",
   "topic/2612/2026-12-16_flat-band-superconductors-subgap-phase-absorption"
+ ],
+ [
+  "圧電せん断係数",
+  "Piezoelectric shear coefficient",
+  "応力を一定に保ったときの、電場の特定成分の変化に対するせん断ひずみの特定成分の変化率。",
+  "topic/2612/2026-12-30_piezoelectric-shear-in2se3-electronic-instability"
  ],
  [
   "案内中心",
@@ -1032,6 +1056,12 @@
   "topic/2612/2026-12-24_quantum-vortex-instability-random-matrices"
  ],
  [
+  "逆圧電効果",
+  "Converse piezoelectric effect",
+  "圧電体に電場を加えると、その電場に比例するひずみが生じる現象。",
+  "topic/2612/2026-12-30_piezoelectric-shear-in2se3-electronic-instability"
+ ],
+ [
   "逆格子ベクトル",
   "Reciprocal lattice vector",
   "結晶内の周期的な密度変化を、向きと空間周波数で表すベクトルである。",
@@ -1060,6 +1090,12 @@
   "Tight-binding model",
   "原子付近に局在した軌道を基底とし、各軌道のエネルギーと軌道間の電子の移動振幅から電子状態を記述する模型。",
   "topic/2612/2026-12-22_intersite-spin-orbit-band-topology"
+ ],
+ [
+  "強弾性",
+  "Ferroelasticity",
+  "結晶が対称性により関係付けられた複数の自発ひずみ状態をもち、外部応力によってそれらを切り替えられる性質。",
+  "topic/2612/2026-12-30_piezoelectric-shear-in2se3-electronic-instability"
  ],
  [
   "強誘電相",
@@ -1216,6 +1252,12 @@
   "Frozen-phonon calculation",
   "振動モードに沿って原子を所定量だけずらし、その配置でエネルギーを求める計算。",
   "topic/2612/2026-12-17_resonant-phonons-select-spiral-domains"
+ ],
+ [
+  "固有ひずみ",
+  "Eigenstrain",
+  "熱膨張や相変態などにより、物質の各部分が拘束を受けなければ応力を生じずに示すひずみ。",
+  "topic/2612/2026-12-30_piezoelectric-shear-in2se3-electronic-instability"
  ],
  [
   "交換磁場",
@@ -2206,6 +2248,12 @@
   "Added noise",
   "入力の揺らぎを理想的に変換した成分に加わる余分な揺らぎをいう。",
   "topic/2612/2026-12-21_single-electron-squeezing-and-upconversion"
+ ],
+ [
+  "負性微分抵抗",
+  "Negative differential resistance",
+  "電流電圧特性のある領域で、電流の微小変化に対する電圧の変化率が負になる現象。",
+  "topic/2612/2026-12-30_piezoelectric-shear-in2se3-electronic-instability"
  ],
  [
   "部分波",

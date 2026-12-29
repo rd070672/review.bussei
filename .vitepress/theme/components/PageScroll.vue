@@ -75,10 +75,24 @@ function jump(direction: 'up' | 'down') {
   }
   move()
 }
+// On phones the return button follows an upward gesture, then leaves the text clear.
+const returning = ref(false)
+let previousY = 0
+let returnTimer: ReturnType<typeof setTimeout> | undefined
+function onScroll() {
+  const y = window.scrollY
+  if (Math.abs(y - previousY) < 5 && y > 0) return
+  returning.value = y > window.innerHeight / 2 && y < previousY
+  previousY = y
+  clearTimeout(returnTimer)
+  if (returning.value) returnTimer = setTimeout(() => { returning.value = false }, 2200)
+}
 const events = ['wheel', 'pointerdown', 'keydown'] as const
 onMounted(() => {
   embedded.value = window.top !== window
   ready.value = true
+  previousY = window.scrollY
+  window.addEventListener('scroll', onScroll, {passive:true})
   if (canAsk.value) window.addEventListener('message', receive)
   for (const name of events) window.addEventListener(name, cancel, {passive:true, capture:true})
 })
@@ -88,13 +102,15 @@ watch(() => page.value.relativePath, () => {
 })
 onBeforeUnmount(() => {
   window.removeEventListener('message', receive)
+  window.removeEventListener('scroll', onScroll)
+  clearTimeout(returnTimer)
   cancel()
   for (const name of events) window.removeEventListener(name, cancel, true)
 })
 </script>
 
 <template>
-  <div v-if="!embedded" class="page-scroll" :class="{'with-widget':widget}" role="group" :aria-label="en?'Page controls':'ページ操作'">
+  <div v-if="!embedded" class="page-scroll" :class="{'with-widget':widget,returning}" role="group" :aria-label="en?'Page controls':'ページ操作'">
     <button v-for="{ direction, label, english } in controls" :key="direction" type="button"
       :aria-label="en?english:label" :title="en?english:label" @click="jump(direction)">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -116,6 +132,19 @@ onBeforeUnmount(() => {
     </section>
   </div>
 </template>
+<style>
+@media(max-width:767px){
+  .page-scroll>button:has(.down),
+  .page-scroll:not(.returning)>button:not(:focus-visible){display:none}
+  body:has(input:focus,textarea:focus,select:focus,[contenteditable=true]:focus) .page-scroll>button,
+  body:has(input:focus,textarea:focus,select:focus,[contenteditable=true]:focus) .page-scroll .ask-site:not([aria-expanded=true]),
+  body:has(input:focus,textarea:focus,select:focus,[contenteditable=true]:focus) #bussei-chat::part(ask-site){visibility:hidden}
+  .page-scroll .ask-site, #bussei-chat::part(ask-site){
+    justify-content:center;width:44px;height:44px;padding:0;gap:0;font-size:0
+  }
+  .page-scroll .ask-site span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+}
+</style>
 <style scoped>
 .bussei-mini{
   position:absolute;bottom:calc(var(--bussei-launch-height) + 10px);right:0;pointer-events:auto;
