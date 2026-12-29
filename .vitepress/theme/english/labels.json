@@ -1440,5 +1440,10 @@
   "材料時間": "Material time",
   "若返り": "Rejuvenation",
   "伸長比": "Stretch ratio",
-  "弾塑性模型": "Elastoplastic model"
+  "弾塑性模型": "Elastoplastic model",
+  "カーネル多項式法": "Kernel polynomial method",
+  "メロン": "Meron",
+  "局所状態密度": "Local density of states",
+  "磁壁": "Magnetic domain wall",
+  "重なり行列": "Overlap matrix"
 }

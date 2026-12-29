@@ -126,6 +126,12 @@
   "topic/2612/2026-12-23_quasiparticle-recombination-disordered-superconductors"
  ],
  [
+  "カーネル多項式法",
+  "Kernel polynomial method",
+  "状態密度などを直交多項式で展開し、展開係数に重みを付けて有限項での打ち切りに伴う振動を抑える数値計算法。",
+  "topic/2612/2026-12-29_equivariant-hamiltonians-million-atom-magnets"
+ ],
+ [
   "カイラリティ指数",
   "Chiral indices",
   "グラフェンの二つの格子ベクトルで管の円周を指定する整数対。",
@@ -678,6 +684,12 @@
   "topic/2612/2026-12-27_majorana-pulses-critical-ising-chain"
  ],
  [
+  "メロン",
+  "Meron",
+  "磁気秩序を表す単位ベクトルが中心で面外を向き、遠方で面内を一周することで半整数のトポロジカル電荷をもつ二次元磁気構造。",
+  "topic/2612/2026-12-29_equivariant-hamiltonians-million-atom-magnets"
+ ],
+ [
   "モードの留数",
   "Modal residue",
   "本記事ではFoster表示で各緩和が定常熱抵抗に寄与する重みを指す。",
@@ -1050,6 +1062,12 @@
   "topic/2612/2026-12-18_force-errors-and-crystal-relaxation"
  ],
  [
+  "局所状態密度",
+  "Local density of states",
+  "各電子状態の空間的な重みを特定の位置で評価し、単位エネルギー当たりの状態数として表した量。",
+  "topic/2612/2026-12-29_equivariant-hamiltonians-million-atom-magnets"
+ ],
+ [
   "局所密度摩擦近似",
   "Local density friction approximation",
   "動く原子が受ける電子摩擦を、その瞬間の位置における電子密度から見積もる方法。",
@@ -1398,6 +1416,12 @@
   "topic/2612/2026-12-17_resonant-phonons-select-spiral-domains"
  ],
  [
+  "磁壁",
+  "Magnetic domain wall",
+  "磁気秩序の向きが異なる磁区の境界で、磁気モーメントの配列が一方の磁区から他方の磁区へ移り変わる領域。",
+  "topic/2612/2026-12-29_equivariant-hamiltonians-million-atom-magnets"
+ ],
+ [
   "自己エネルギー",
   "Self-energy",
   "多体系において、粒子の相互作用による伝播の変化を一粒子グリーン関数の逆数または逆行列への補正として表す量。",
@@ -1468,6 +1492,12 @@
   "Heavy-fermion system",
   "強い電子相関により、低温で自由電子の質量を大幅に上回る有効質量を持つ準粒子が現れる電子系。",
   "topic/2612/2026-12-26_hybridization-planckian-metallicity-cecoin5"
+ ],
+ [
+  "重なり行列",
+  "Overlap matrix",
+  "波動関数の展開に用いる基底関数の各組の内積を行列要素とする行列。",
+  "topic/2612/2026-12-29_equivariant-hamiltonians-million-atom-magnets"
  ],
  [
   "準安定状態",
