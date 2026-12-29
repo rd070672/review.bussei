@@ -149,6 +149,7 @@ export default defineConfig(withEnglish({
 
       { text: '2026年12月', collapsed: false, items: [
         { text: '2026-12-29', collapsed: false, items: [
+          { text: "量子アニーリングで遠くのスピン相関を小領域から復元する", link: '/topic/2612/2026-12-29_quantum-annealing-coherent-core-correlations' },
           { text: "百万原子の交替磁性体を計算する機械学習とスピン回転対称性", link: '/topic/2612/2026-12-29_equivariant-hamiltonians-million-atom-magnets' },
           { text: "伸ばした編み布はなぜ待ち時間を記憶するのか――力が回復するコバックス効果の仕組み", link: '/topic/2612/2026-12-29_mechanical-memory-kovacs-effect' },
           { text: "二層ニッケル酸化物La₃Ni₂O₆で電子は原子と層間軌道にどう局在するか", link: '/topic/2612/2026-12-29_bilayer-nickelate-orbital-mott-localization' },

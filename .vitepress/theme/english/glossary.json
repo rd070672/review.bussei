@@ -240,6 +240,12 @@
   "topic/2612/2026-12-26_hybridization-planckian-metallicity-cecoin5"
  ],
  [
+  "コヒーレントコアシミュレーション",
+  "Coherent-core simulation (CCS)",
+  "対象とする物理量の予測に重要な部分系の量子ダイナミクスを保持し、周囲の量子浴の影響を低い計算コストで近似する手法である。",
+  "topic/2612/2026-12-29_quantum-annealing-coherent-core-correlations"
+ ],
+ [
   "コルモゴロフ距離",
   "Kolmogorov distance",
   "二つの累積分布を同じ閾値で評価し、その差の絶対値を全閾値で最大にした量である。",
@@ -858,6 +864,12 @@
   "topic/2612/2026-12-29_mechanical-memory-kovacs-effect"
  ],
  [
+  "横磁場イジング模型",
+  "Transverse-field Ising model",
+  "特定の軸に沿うスピン成分間のイジング相互作用と、その軸に直交する磁場によるゼーマン項を含む量子スピン模型。",
+  "topic/2612/2026-12-29_quantum-annealing-coherent-core-correlations"
+ ],
+ [
   "黄金律幅",
   "Golden-rule width",
   "フェルミの黄金律に基づき、結合行列要素の絶対値の二乗平均と終状態の状態密度から見積もるエネルギー幅。",
@@ -1134,6 +1146,12 @@
   "topic/2612/2026-12-21_exchange-field-and-charge-fluctuations"
  ],
  [
+  "結合次元",
+  "Bond dimension",
+  "テンソルネットワークで二つのテンソルを結ぶ共有添字が取り得る値の数。",
+  "topic/2612/2026-12-29_quantum-annealing-coherent-core-correlations"
+ ],
+ [
   "結晶参照点",
   "Crystalline reference point",
   "二層の低エネルギー状態を担う高対称点の波数に各層の逆格子ベクトルを加えた結果が非零の波数で一致するねじれ角と逆格子定数比の組。",
@@ -1258,6 +1276,12 @@
   "Structure type",
   "原子の並びの共通性を表す分類。",
   "topic/2612/2026-12-17_mattergen2-high-k-dielectrics"
+ ],
+ [
+  "行列積状態",
+  "Matrix product state (MPS)",
+  "各基底配置の確率振幅を、各サイトの局所基底に応じて選んだ行列の積を用いて表す量子多体系の状態。",
+  "topic/2612/2026-12-29_quantum-annealing-coherent-core-correlations"
  ],
  [
   "降伏閾値",
@@ -1590,6 +1614,12 @@
   "topic/2612/2026-12-24_polarization-stacking-chiral-phonons-nbocl2"
  ],
  [
+  "正定値行列",
+  "Positive definite matrix",
+  "任意の非零ベクトルに対して対応する二次形式が正の値を取る実対称行列または複素エルミート行列。",
+  "topic/2612/2026-12-29_quantum-annealing-coherent-core-correlations"
+ ],
+ [
   "占有列",
   "Occupation string",
   "各軌道に指定した向きのスピンを持つ電子がいれば1、いなければ0と記した列である。",
@@ -1642,6 +1672,12 @@
   "Layer antiferromagnetism",
   "異なる層に生じたスピン分極が互いに逆向きに配列し、全体の磁化が打ち消し合う磁気秩序である。",
   "topic/2612/2026-12-28_rhombohedral-graphene-spin-gap-splitting"
+ ],
+ [
+  "相関行列",
+  "Correlation matrix",
+  "複数の変数や物理量の各対について求めた相関を、対応する行と列の成分とする行列。",
+  "topic/2612/2026-12-29_quantum-annealing-coherent-core-correlations"
  ],
  [
   "相関絶縁体",
@@ -2022,6 +2058,12 @@
   "topic/2612/2026-12-22_intersite-spin-orbit-band-topology"
  ],
  [
+  "二点相関関数",
+  "Two-point correlation function",
+  "空間や時間における二点での物理量の積の期待値によって、両者の相関を表す関数。",
+  "topic/2612/2026-12-29_quantum-annealing-coherent-core-correlations"
+ ],
+ [
   "入射極角",
   "Polar angle of incidence",
   "表面に垂直な法線と入射方向のなす角のうち、垂直入射を0°とする角度。",
@@ -2334,6 +2376,12 @@
   "topic/2612/2026-12-21_exchange-field-and-charge-fluctuations"
  ],
  [
+  "量子アニーリング",
+  "Quantum annealing",
+  "量子ゆらぎの強さを時間とともに調整し、対象とするハミルトニアンの基底状態を探索する手法。",
+  "topic/2612/2026-12-29_quantum-annealing-coherent-core-correlations"
+ ],
+ [
   "量子渦",
   "Quantized vortex",
   "超流動体などで渦芯を一周すると秩序パラメータの位相が一回転の非零整数倍だけ変化する渦。",
@@ -2350,6 +2398,12 @@
   "Quantum state tomography",
   "同一の手順で繰り返し準備した量子状態について、状態を特定するのに十分な測定データから密度行列を再構成する方法。",
   "topic/2612/2026-12-27_majorana-pulses-critical-ising-chain"
+ ],
+ [
+  "量子浴",
+  "Quantum bath",
+  "注目する量子系と相互作用し、その時間発展に影響を及ぼす環境の量子自由度の集合。",
+  "topic/2612/2026-12-29_quantum-annealing-coherent-core-correlations"
  ],
  [
   "量子臨界点",
