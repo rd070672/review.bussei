@@ -1474,5 +1474,11 @@
   "逆圧電効果": "Converse piezoelectric effect",
   "強弾性": "Ferroelasticity",
   "固有ひずみ": "Eigenstrain",
-  "負性微分抵抗": "Negative differential resistance"
+  "負性微分抵抗": "Negative differential resistance",
+  "BKT転移": "Berezinskii–Kosterlitz–Thouless transition",
+  "XY模型": "XY model",
+  "ジャロシンスキー・守谷相互作用": "Dzyaloshinskii–Moriya interaction",
+  "位相すべり": "Phase slip",
+  "準長距離秩序": "Quasi-long-range order",
+  "保存雑音": "Conserved noise"
 }

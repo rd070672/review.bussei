@@ -22,6 +22,7 @@ hero:
 ## トピック記事
 
 ### 2026年12月30日更新
+- [位相を保存する雑音のもとでも二次元XY模型の長距離秩序はなぜ消えるのか](topic/2612/2026-12-30_phase-slips-destroy-xy-order)
 - [層状強誘電体In₂Se₃の巨大な圧電せん断が電流を減らす仕組み](topic/2612/2026-12-30_piezoelectric-shear-in2se3-electronic-instability)
 - [スピン波の分散から読み解く多体量子もつれの深さ](topic/2612/2026-12-30_magnon-dispersion-and-entanglement-depth)
 - [粉末X線回折から未知の結晶構造をどこまで復元できるか](topic/2612/2026-12-30_crystal-structure-recovery-powder-diffraction)
