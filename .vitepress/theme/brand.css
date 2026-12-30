@@ -254,7 +254,19 @@ html { scroll-padding-top:calc(var(--vp-nav-height) + var(--vp-layout-top-height
   #bussei-menu .bussei-language {margin-right:8px;font-size:13px}
   #bussei-menu .bussei-controls button::after {margin-inline:8px}
   #bussei-menu .VPSocialLink:last-child {margin:0}
-  .site-links nav:has(> a[href^="https://jobs.bussei.jp/"]) {display:grid;grid-template-columns:repeat(3,max-content);gap:4px 22px}
+  /* Keep the nine site links in two centered rows, with Tools starting the second. */
+  .site-links nav:has(> a[href^="https://jobs.bussei.jp/"]) {
+    font-size:clamp(12px,3.5vw,15px);
+    gap:0 clamp(4px,2vw,16px);
+  }
+  .site-links nav:has(> a[href^="https://jobs.bussei.jp/"]) > a {
+    padding:7px 4px;
+    line-height:1.5;
+  }
+  .site-links nav:has(> a[href^="https://jobs.bussei.jp/"])::before {
+    content:""; flex-basis:100%; order:1;
+  }
+  .site-links nav:has(> a[href^="https://jobs.bussei.jp/"]) > a:nth-child(n+5) {order:2}
 }
 @media(max-width:600px){
   :root .bussei-strip > div {width:calc(100% - 20px);--gap:clamp(5px,1.8vw,10px);font-size:clamp(12px,3.15vw,15px)}
@@ -270,7 +282,6 @@ html { scroll-padding-top:calc(var(--vp-nav-height) + var(--vp-layout-top-height
 }
 @media(max-width:359px){
   :root .bussei-strip > div {width:calc(100% - 12px);--gap:4px}
-  .site-links nav:has(> a[href^="https://jobs.bussei.jp/"]) {column-gap:14px}
 }
 
 /* Shared page controls */
