@@ -21,7 +21,9 @@
 
 ![二層ニッケル酸化物の酸素配置](figures/2612.37303/original-fig1.png)
 
-図1　左はLa₃Ni₂O₆、右は高圧下のLa₃Ni₂O₇である。緑、青、赤はそれぞれLa、Ni、Oを表す。上下のNiの間に酸素があるかどうかを比べる。　Fiedler, Janusch、Lechermann, Frank、[主論文の対象版](https://arxiv.org/abs/2612.37303v1) [Fig. 1, p. 1](https://arxiv.org/pdf/2612.37303v1#page=1)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図1　左はLa₃Ni₂O₆、右は高圧下のLa₃Ni₂O₇の結晶構造。緑、青、赤はそれぞれLa、Ni、Oを表す。上下のNiの間にある酸素は右の構造だけに見られる。
+
+<!-- original-fig1 p.1 https://arxiv.org/pdf/2612.37303v1#page=1 https://creativecommons.org/licenses/by/4.0/ -->
 
 [二層系の圧力とひずみの計算](https://arxiv.org/abs/2606.07199)は、層間のスピン相関と面内電子の混ざり方を、結晶を圧縮する方法によって変えられると報告した。[低圧二層系のラマン散乱理論](https://arxiv.org/abs/2611.34471)では、光の偏光条件を選ぶことで異なる軌道の寄与を識別する方法が検討されている。電子が動きにくくなる場所を、層と軌道の両方から調べる条件が整いつつある。
 
@@ -75,7 +77,9 @@ FiedlerとLechermannの[常磁性La₃Ni₂O₆の模型計算](https://arxiv.or
 
 ![電子間反発による層間軌道の占有の変化](figures/2612.37303/original-fig9.png)
 
-図2　（a）は結合性軌道Bと反結合性軌道ABの占有の模式図、（b）はスペクトルである。（c）の占有数を見ると、電子間反発を強くしたとき、Bの占有は2に近いまま、ABの占有が1に近づく。　Fiedler, Janusch、Lechermann, Frank、[主論文の対象版](https://arxiv.org/abs/2612.37303v1) [Fig. 9, p. 7](https://arxiv.org/pdf/2612.37303v1#page=7)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図2　（a）は結合性軌道Bと反結合性軌道ABの占有の模式図、（b）はスペクトルである。（c）の占有数を見ると、電子間反発を強くしたとき、Bの占有は2に近いまま、ABの占有が1に近づく。
+
+<!-- original-fig9 p.7 https://arxiv.org/pdf/2612.37303v1#page=7 https://creativecommons.org/licenses/by/4.0/ -->
 
 [層間クラスターの結果を示す第Ⅲ節B第1項](https://arxiv.org/abs/2612.37303)では、300 Kで$U$を1〜5 eVに変えた。約4 eVで$x$と$z$の双方の低エネルギーの重みが強く抑えられた。$U$が5 eV、$J_H$が1 eVのとき、占有側のスペクトルを積分して得たBとABの電子数はそれぞれ約2と約1で、スペクトルギャップは約0.6 eVだった。ABの自己エネルギーはBよりも低周波で強く変化した。
 

@@ -3,9 +3,10 @@
 - **執筆日**: 2026-05-30
 - **要旨**: 「より革新的なアイデアを」と明示的に指示されているにもかかわらず、AI研究エージェントが生成する研究アイデアは人間の後続研究より意味的に集中している（コサイン類似度 0.82〜0.84 vs 0.77）、種文献の近傍に留まっている（種との類似度 0.92 vs 人間後続研究の 0.88）、低インパクト領域に偏っている（平均引用数 50.4 vs ベースライン 54.9、p < 0.001）、差異の源泉が「新しい問い」ではなく「手法の再組み合わせ」にある（研究課題の 85.1% が種文献に既存）——本論文（arXiv:2605.27905）は 4 フレームワーク × 6 LLM × 37,802 件の生成実験から、これら 4 つのパターンを全条件で安定的に再現した。AIが科学フォーカスを縮小するという問題は、フレームワーク設計の巧緻化（自己反省・多段階検証・マルチエージェント討論）によっても解消されない。
 - **タグ**: `main-area: AI-for-science-meta-analysis` / `sub-area: scientific-exploration; diversity; LLM-agent` / `method-tag: semantic-embedding; cosine-similarity; bibliographic-coupling`
-- **注目論文**: [arXiv:2605.27905](https://arxiv.org/abs/2605.27905) — Yixuan Tang, Yi Yang (HKUST), 2026-05-27
+- **注目論文**: [arXiv:2605.27905](https://arxiv.org/abs/2605.27905v2) — Yixuan Tang, Yi Yang (HKUST), 2026-05-27
 - DOI（arXiv版）　[10.48550/arXiv.2605.27905](https://doi.org/10.48550/arXiv.2605.27905)
 - ライセンス（[arXiv:2605.27905v2](https://arxiv.org/abs/2605.27905v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 著者：Tang, Yixuan、Yang, Yi
 - **参照論文数**: 7本
 - **この記事の中心的な問い**: 「より革新的なアイデアを生成せよ」と明示的に指示された AI 研究エージェントは、なぜそれでも人間の研究より意味的に集中したアイデアを生成するのか。スケールアップや設計の高度化はこの集中を解消するか。
 
@@ -64,7 +65,9 @@ AI・機械学習分野の論文 34,698 本（ICLR・NeurIPS・ICML、2019〜202
 
 ![研究領域を設定し、生成されたアイデアを比較する研究設計。](figures/2605.27905/source-2-fig1.png)
 
-原論文の図1　研究領域を設定し、生成されたアイデアを比較する研究設計。　Tang, Yixuan、Yang, Yi、[arXiv:2605.27905v2](https://arxiv.org/abs/2605.27905v2)、[Fig. 1（PDF 2ページ）](https://arxiv.org/pdf/2605.27905v2#page=2)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
+原論文の図1　研究領域を設定し、生成されたアイデアを比較する研究設計。
+
+<!-- original-fig1 p.2 https://arxiv.org/pdf/2605.27905v2#page=2 https://creativecommons.org/licenses/by/4.0/ -->
 
 ### パターン 1：AI アイデアは同領域の人間論文より集中している（Figure 2）
 

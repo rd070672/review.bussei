@@ -3,9 +3,10 @@
 - **執筆日**: 2026-04-27
 - **トピック**: ヌッジド弾性膜（Nudged Elastic Membrane）法による多次元ポテンシャルエネルギー曲面の探索とアダプティブ動的モンテカルロへの接続
 - **タグ**: Computation and Theory / Defects and Impurities; Nonequilibrium Phase Transitions / Monte Carlo; Machine Learning
-- **注目論文**: arXiv:2604.19964 — "Nudged Elastic Membranes for Constructing Reduced Two-Dimensional Potential Energy Surfaces"（Manoj, Drew, Dabo, Muechler, 2026年4月）
+- **注目論文**: [arXiv:2604.19964](https://arxiv.org/abs/2604.19964v1) — "Nudged Elastic Membranes for Constructing Reduced Two-Dimensional Potential Energy Surfaces"（Manoj, Drew, Dabo, Muechler, 2026年4月）
 - DOI（arXiv版）　[10.48550/arXiv.2604.19964](https://doi.org/10.48550/arXiv.2604.19964)
 - ライセンス（[arXiv:2604.19964v1](https://arxiv.org/abs/2604.19964v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 著者：Manoj, Uday Sankar、Drew, Nicole、Dabo, Ismaila ほか
 - **参照論文数**: 7本
 
 ---
@@ -42,7 +43,9 @@ arXiv:2604.19964「Nudged Elastic Membranes for Constructing Reduced Two-Dimensi
 
 ![エネルギー面を探索する膜の節点配置と、接線方向と垂直方向への力の分解。](figures/2604.19964/source-1-fig1.png)
 
-原論文の図1　エネルギー面を探索する膜の節点配置と、接線方向と垂直方向への力の分解。　Manoj, Uday Sankar、Drew, Nicole、Dabo, Ismaila ほか、[arXiv:2604.19964v1](https://arxiv.org/abs/2604.19964v1)、[Fig. 1（PDF 2ページ）](https://arxiv.org/pdf/2604.19964v1#page=2)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
+原論文の図1　エネルギー面を探索する膜の節点配置と、接線方向と垂直方向への力の分解。
+
+<!-- original-fig1 p.2 https://arxiv.org/pdf/2604.19964v1#page=2 https://creativecommons.org/licenses/by/4.0/ -->
 
 ### NEBの限界とNEMの発想
 

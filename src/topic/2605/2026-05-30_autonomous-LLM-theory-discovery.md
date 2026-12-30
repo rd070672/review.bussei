@@ -6,6 +6,7 @@
 - **注目論文**: [arXiv:2604.19789](https://arxiv.org/abs/2604.19789) — Samuel Onimpa Alfred, Veera Sundararaghavan (University of Michigan), 2026
 - DOI（arXiv版）　[10.48550/arXiv.2604.19789](https://doi.org/10.48550/arXiv.2604.19789)
 - ライセンス（[arXiv:2604.19789v1](https://arxiv.org/abs/2604.19789v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 著者：Alfred, Samuel Onimpa、Sundararaghavan, Veera
 - **参照論文数**: 7本
 - **この記事の中心的な問い**: LLM エージェントは材料科学のデータから支配方程式を人間の介在なしに「回復」できるか。またハルシネーション（もっともらしい誤り）は通常の検証指標では検出できない——この問題をどう克服すべきか。
 
@@ -161,7 +162,9 @@ $$\gamma(\epsilon) = 2.5\,\epsilon\!\left(1 - \frac{\epsilon}{0.25}\right), \qua
 
 ![理論モデルの当てはめに使う三つの機能と、その間の情報の流れ。](figures/2604.19789/source-1-fig1.png)
 
-原論文の図1　理論モデルの当てはめに使う三つの機能と、その間の情報の流れ。　Alfred, Samuel Onimpa、Sundararaghavan, Veera、[arXiv:2604.19789v1](https://arxiv.org/abs/2604.19789v1)、[Fig. 1（PDF 3ページ）](https://arxiv.org/pdf/2604.19789v1#page=3)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
+原論文の図1　理論モデルの当てはめに使う三つの機能と、その間の情報の流れ。
+
+<!-- original-fig1 p.3 https://arxiv.org/pdf/2604.19789v1#page=3 https://creativecommons.org/licenses/by/4.0/ -->
 
 ### 4 種類のハルシネーション失敗モード
 

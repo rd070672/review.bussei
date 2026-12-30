@@ -3,9 +3,10 @@
 - 執筆日：2026-05-29
 - 要旨：スピングラス・イジングモデル・自由エネルギーという統計物理の中核概念が、ホップフィールドネットワーク・制限ボルツマンマシン・深層学習まで貫く統一的な数理として機能することを論じる。arXiv:2605.06394（Hohm 2026）の講義ノートを主軸に、現代ホップフィールドネットワークとトランスフォーマーの等価性、繰り込み群との対応、拡散モデルの相転移解析など近年の進展を統合し、「統計物理としてのAI」という視座の今日的意義と限界を考察する。
 - タグ：Computation and Theory, Phase Transitions, Spin Liquids and Quantum Many-Body Systems, Machine Learning
-- 注目論文：[Lecture Notes on Statistical Physics and Neural Networks, Olaf Hohm (2026)](https://arxiv.org/abs/2605.06394)
+- 注目論文：[Lecture Notes on Statistical Physics and Neural Networks, Olaf Hohm (2026)](https://arxiv.org/abs/2605.06394v1)
 - DOI（arXiv版）　[10.48550/arXiv.2605.06394](https://doi.org/10.48550/arXiv.2605.06394)
 - ライセンス（[arXiv:2605.06394v1](https://arxiv.org/abs/2605.06394v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 著者：Hohm, Olaf
 - 参照論文数：6
 
 ---
@@ -46,7 +47,9 @@
 
 ![一次元イジング模型の繰り込み群の流れ。粗視化に伴う結合定数の変化を示す。](figures/2605.06394/source-1-fig3.png)
 
-原論文の図3　一次元イジング模型の繰り込み群の流れ。粗視化に伴う結合定数の変化を示す。　Hohm, Olaf、[arXiv:2605.06394v1](https://arxiv.org/abs/2605.06394v1)、[Fig. 3（PDF 19ページ）](https://arxiv.org/pdf/2605.06394v1#page=19)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
+原論文の図3　一次元イジング模型の繰り込み群の流れ。粗視化に伴う結合定数の変化を示す。
+
+<!-- original-fig3 p.19 https://arxiv.org/pdf/2605.06394v1#page=19 https://creativecommons.org/licenses/by/4.0/ -->
 
 ### 研究目的と対象現象
 

@@ -6,9 +6,10 @@
   - main-area: Computation and Theory
   - sub-area: Defects and Impurities; Low-Dimensional Materials; Surrogate Modeling
   - method-tag: Machine Learning; Molecular Dynamics; Variational Monte Carlo
-- **注目論文**: [Upscaling DFT-trained machine-learning interatomic potential toward Quantum Monte Carlo accuracy: Sulfur-vacancy migration in monolayer MoS2 as a testbed](https://arxiv.org/abs/2605.22601) (arXiv:2605.22601)
+- **注目論文**: [Upscaling DFT-trained machine-learning interatomic potential toward Quantum Monte Carlo accuracy: Sulfur-vacancy migration in monolayer MoS2 as a testbed](https://arxiv.org/abs/2605.22601v1) (arXiv:2605.22601)
 - DOI（arXiv版）　[10.48550/arXiv.2605.22601](https://doi.org/10.48550/arXiv.2605.22601)
 - ライセンス（[arXiv:2605.22601v1](https://arxiv.org/abs/2605.22601v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 著者：Hložný, Adam、Brndiar, Ján、Luo, Ye ほか
 - **参照論文数**: 7本
 - **この記事の中心的な問い**: DFT精度の機械学習ポテンシャルにQMCエネルギーデータを少量加えるだけでQMC精度まで「格上げ」できるか、そのボトルネックと設計原理は何か。
 
@@ -60,7 +61,9 @@ MACE（arXiv:2206.07697）は高次等変メッセージパッシングを採用
 
 ![単層MoS₂で硫黄空孔が移動するときのエネルギー障壁を計算法ごとに比較した結果。](figures/2605.22601/source-1-fig1.png)
 
-原論文の図1　単層MoS₂で硫黄空孔が移動するときのエネルギー障壁を計算法ごとに比較した結果。　Hložný, Adam、Brndiar, Ján、Luo, Ye ほか、[arXiv:2605.22601v1](https://arxiv.org/abs/2605.22601v1)、[Fig. 1（PDF 3ページ）](https://arxiv.org/pdf/2605.22601v1#page=3)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
+原論文の図1　単層MoS₂で硫黄空孔が移動するときのエネルギー障壁を計算法ごとに比較した結果。
+
+<!-- original-fig1 p.3 https://arxiv.org/pdf/2605.22601v1#page=3 https://creativecommons.org/licenses/by/4.0/ -->
 
 ### 結果の信頼性
 

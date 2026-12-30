@@ -3,9 +3,10 @@
 - 執筆日：2026-05-10
 - トピック：機械学習原子間ポテンシャル（MLIP）のエネルギー・力データだけから静電応答（ボルン有効電荷・分極・赤外/ラマンスペクトル）を抽出する手法の最前線と、そのAIによる物理理解（Science by AI）への含意
 - タグ：Computation and Theory, Phonons and Thermal Properties, Measurement and Spectroscopy, Thin Films and Interfaces, Molecular Dynamics, Machine Learning, First-Principles Calculations
-- 注目論文：[Polarizable atomic multipoles for learning long-range electrostatics (arXiv:2605.05746)](https://arxiv.org/abs/2605.05746)
+- 注目論文：[Polarizable atomic multipoles for learning long-range electrostatics (arXiv:2605.05746)](https://arxiv.org/abs/2605.05746v2)
 - DOI（arXiv版）　[10.48550/arXiv.2605.05746](https://doi.org/10.48550/arXiv.2605.05746)
 - ライセンス（[arXiv:2605.05746v2](https://arxiv.org/abs/2605.05746v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 著者：Park, Yoonjae、Kim, Dongjin、King, Daniel S. ほか
 - 参照論文数：7
 
 ---
@@ -74,7 +75,9 @@ $$I_{Raman}(\omega) \propto \int_{-\infty}^{\infty} \langle \dot{\boldsymbol{\al
 
 ![長距離相互作用の取り扱いを変えたときの原子間ポテンシャルの力の予測誤差。](figures/2605.05746/source-2-fig1.png)
 
-原論文の図1　長距離相互作用の取り扱いを変えたときの原子間ポテンシャルの力の予測誤差。　Park, Yoonjae、Kim, Dongjin、King, Daniel S. ほか、[arXiv:2605.05746v2](https://arxiv.org/abs/2605.05746v2)、[Fig. 1（PDF 6ページ）](https://arxiv.org/pdf/2605.05746v2#page=6)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
+原論文の図1　長距離相互作用の取り扱いを変えたときの原子間ポテンシャルの力の予測誤差。
+
+<!-- original-fig1 p.6 https://arxiv.org/pdf/2605.05746v2#page=6 https://creativecommons.org/licenses/by/4.0/ -->
 
 ### 3.1 研究の動機と目標
 

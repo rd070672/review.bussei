@@ -3,9 +3,10 @@
 - **執筆日**: 2026-05-30
 - **要旨**: 機械学習粗視化分子動力学（MLCG-MD）の標準的な訓練法「力マッチング（FM）」は自由エネルギー面の勾配（一階微分）しか拘束せず、曲率（ヘッセ行列、二階微分）が未拘束のため、メタ安定状態の再現性・転移可能性・長時間ダイナミクスに根本的問題を抱えていた。本論文（arXiv:2605.12823）は CG ヘッセ行列を「モデル非依存の投影 AA ヘッセ行列（Term 1）」と「モデル依存の共分散補正（Term 2）」に分解し、ランダムプローブベクトルを使ったヘッセ行列–ベクトル積（HVP）の確率的推定で完全ヘッセ行列を構築せずに曲率情報を学習する「HVP マッチング」フレームワークを提案した。訓練に使っていない 9 種の速折れタンパク質（Chignolin～Lambda repressor）のベンチマークで、HVP マッチングは 8/9 タンパク質で力マッチングより優れた遅い集団モード（TICA）の再現性を示し、最大タンパク質 Lambda repressor（N=80 ビーズ）では TIC 0 の KL ダイバージェンスが 10.19 から 1.49 へと 85% 改善した。
 - **タグ**: `main-area: computational-biophysics` / `sub-area: coarse-grained-MD; protein-folding; free-energy-surface` / `method-tag: Hessian-matching; HVP; force-matching; TICA`
-- **注目論文**: [arXiv:2605.12823](https://arxiv.org/abs/2605.12823) — Murdeshwar, Shashi, Bachelor, Noid, Lokapally, Marinescu（UC Santa Cruz / GiwoTech / Penn State）, 2026, CC BY 4.0
+- **注目論文**: [arXiv:2605.12823](https://arxiv.org/abs/2605.12823v2) — Murdeshwar, Shashi, Bachelor, Noid, Lokapally, Marinescu（UC Santa Cruz / GiwoTech / Penn State）, 2026, CC BY 4.0
 - DOI（arXiv版）　[10.48550/arXiv.2605.12823](https://doi.org/10.48550/arXiv.2605.12823)
 - ライセンス（[arXiv:2605.12823v2](https://arxiv.org/abs/2605.12823v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 著者：Murdeshwar, Sanya、Shashi, Sanjit、Bachelor, Kevin ほか
 - **参照論文数**: 7本
 - **この記事の中心的な問い**: 力マッチングだけでは CG ポテンシャルの自由エネルギー面の形（曲率）が正しく学習されないとはどういうことか。HVP マッチングはなぜそれを解決し、タンパク質フォールディングシミュレーションにとって何を意味するか。
 
@@ -78,7 +79,9 @@ $$H_{\rm AA} \tilde{\boldsymbol{v}}_k \approx -\frac{F_{\rm AA}(\boldsymbol{r} +
 
 ![ヘッセ行列とベクトルの積を用い、参照系とモデルの応答を比較する流れ。](figures/2605.12823/source-2-fig1.png)
 
-原論文の図1　ヘッセ行列とベクトルの積を用い、参照系とモデルの応答を比較する流れ。　Murdeshwar, Sanya、Shashi, Sanjit、Bachelor, Kevin ほか、[arXiv:2605.12823v2](https://arxiv.org/abs/2605.12823v2)、[Fig. 1（PDF 6ページ）](https://arxiv.org/pdf/2605.12823v2#page=6)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
+原論文の図1　ヘッセ行列とベクトルの積を用い、参照系とモデルの応答を比較する流れ。
+
+<!-- original-fig1 p.6 https://arxiv.org/pdf/2605.12823v2#page=6 https://creativecommons.org/licenses/by/4.0/ -->
 
 ### ベンチマーク設定と評価指標
 

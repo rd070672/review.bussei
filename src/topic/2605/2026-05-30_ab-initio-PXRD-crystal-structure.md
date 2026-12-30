@@ -6,9 +6,10 @@
   - main-area: Measurement and Spectroscopy
   - sub-area: Structure and Microstructure; Phase Transitions
   - method-tag: Machine Learning; First-Principles Calculations
-- **注目論文**: [Ab-initio Crystal Structure Determination from Powder X-Ray Diffraction](https://arxiv.org/abs/2605.24594) (arXiv:2605.24594)
+- **注目論文**: [Ab-initio Crystal Structure Determination from Powder X-Ray Diffraction](https://arxiv.org/abs/2605.24594v2) (arXiv:2605.24594)
 - DOI（arXiv版）　[10.48550/arXiv.2605.24594](https://doi.org/10.48550/arXiv.2605.24594)
 - ライセンス（[arXiv:2605.24594v2](https://arxiv.org/abs/2605.24594v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 著者：Su, Kaixiang、Ridwan, Osman Goni、Xue, Hongfei ほか
 - **参照論文数**: 7本
 - **この記事の中心的な問い**: 結晶の対称性制約を明示的な離散最適化として取り込むハイブリッドアプローチは、純粋なデータ駆動型 AI よりどの点で優れ、今後の AI 駆動材料解析にどんな設計原理を示唆するか。
 
@@ -110,7 +111,9 @@ $y_i^{\rm obs}$: 実験強度、$y_i^{\rm calc}$: シミュレーション強度
 
 ![結晶構造の類似性と粉末回折パターンの類似性が必ずしも対応しない二つの例。](figures/2605.24594/source-2-fig1.png)
 
-原論文の図1　結晶構造の類似性と粉末回折パターンの類似性が必ずしも対応しない二つの例。　Su, Kaixiang、Ridwan, Osman Goni、Xue, Hongfei ほか、[arXiv:2605.24594v2](https://arxiv.org/abs/2605.24594v2)、[Fig. 1（PDF 2ページ）](https://arxiv.org/pdf/2605.24594v2#page=2)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
+原論文の図1　結晶構造の類似性と粉末回折パターンの類似性が必ずしも対応しない二つの例。
+
+<!-- original-fig1 p.2 https://arxiv.org/pdf/2605.24594v2#page=2 https://creativecommons.org/licenses/by/4.0/ -->
 
 ### 先行研究との比較評価
 

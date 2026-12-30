@@ -3,10 +3,11 @@
 - 執筆日：2026-05-04
 - トピック：半導体スピン量子ビットにおける電荷安定性ダイアグラムのニューラルネットワーク自動チューニング
 - Devices and Functional Materials / Semiconductors and Electronic Materials / Memory and Information Functionality / Machine Learning
-- 注目論文：[arXiv:2604.13662](https://arxiv.org/abs/2604.13662) Samaha et al., "Automatic Charge State Tuning of 300 mm FDSOI Quantum Dots Using Neural Network Segmentation of Charge Stability Diagram" (2026)
+- 注目論文：[arXiv:2604.13662](https://arxiv.org/abs/2604.13662v1) Samaha et al., "Automatic Charge State Tuning of 300 mm FDSOI Quantum Dots Using Neural Network Segmentation of Charge Stability Diagram" (2026)
 - DOI（arXiv版）　[10.48550/arXiv.2604.13662](https://doi.org/10.48550/arXiv.2604.13662)
 - DOI（掲載誌）　[10.1088/2632-2153/ae7cda](https://doi.org/10.1088/2632-2153/ae7cda)
 - ライセンス（[arXiv:2604.13662v1](https://arxiv.org/abs/2604.13662v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 著者：Samaha, Peter、Torki, Amine、Renaud, Ysaline ほか
 - 参照論文数：6本
 
 ---
@@ -43,7 +44,9 @@ Samaha et al. (arXiv:2604.13662, 2026年4月) が取り組んだ問いは、「�
 
 ![量子ドットの測定と、測定パターンから調整対象を探す処理の対応。](figures/2604.13662/source-1-fig1.png)
 
-原論文の図1　量子ドットの測定と、測定パターンから調整対象を探す処理の対応。　Samaha, Peter、Torki, Amine、Renaud, Ysaline ほか、[arXiv:2604.13662v1](https://arxiv.org/abs/2604.13662v1)、[Fig. 1（PDF 2ページ）](https://arxiv.org/pdf/2604.13662v1#page=2)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
+原論文の図1　量子ドットの測定と、測定パターンから調整対象を探す処理の対応。
+
+<!-- original-fig1 p.2 https://arxiv.org/pdf/2604.13662v1#page=2 https://creativecommons.org/licenses/by/4.0/ -->
 
 **FDSOI（Fully Depleted Silicon-On-Insulator）** とは、半導体業界標準の 28 nm プロセスで作製される SOI（シリコン・オン・インシュレーター）構造であり、STMicroelectronics や GlobalFoundries が量産ラインを持つ。量子ドットをこの工業規格プロセスで作製できることは、将来の量子コンピュータ製造コストと歩留まりの観点から重要である。著者たちは CEA-Leti（フランス原子力庁の研究機関）と Université de Sherbrooke（カナダ）の共同チームであり、まさに産業応用を念頭に置いた研究グループである。
 

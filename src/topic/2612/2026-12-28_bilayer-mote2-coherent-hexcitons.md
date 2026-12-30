@@ -19,7 +19,9 @@
 
 ![二層MoTe₂のゲート制御と光学応答](figures/2612.37866/original-fig1.png)
 
-図1　（a）は上下のゲートを備えた素子の断面、（b）は変位場と電子密度による層占有の変化である。下段の（e）〜（h）で変位場を弱めたときの共鳴の変化を比べる。　Krastilevskiy, I.、Wang, L.、James, J.、Joseph, C.、Ma, X.、Kim, J.、Tuan, D. -V.、Watanabe, K.、Taniguchi, T.、Dery, H.、Smoleński, T.、[主論文の対象版](https://arxiv.org/abs/2612.37866v1) [Fig. 1, p. 2](https://arxiv.org/pdf/2612.37866v1#page=2)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図1　（a）は二層MoTe₂を上下のゲートで挟んだ素子、（b）はゲート電圧と変位場に応じた各層の電子・正孔の分布を示す。（e）〜（g）で変位場を弱めたときの反射スペクトルを比較する。（g）と（h）は変位場がほぼゼロのときの反射と発光にそれぞれ対応する。
+
+<!-- original-fig1 p.2 https://arxiv.org/pdf/2612.37866v1#page=2 https://creativecommons.org/licenses/by/4.0/ -->
 
 こうした実験には、近接する共鳴を分離できることが欠かせない。多くの二層半導体では、光で作った電子と正孔が異なる波数の低エネルギー状態へ移り、光学共鳴が広がる。MoTe₂では最低エネルギー付近の電子と正孔が同じ波数で直接光と結合できることを、二つの研究が支持している。層をまたぐ相互作用を、共鳴の位置、幅、偏光という複数の観測量から調べる条件が整った。
 
@@ -71,7 +73,9 @@
 
 ![二つの層にまたがる六体励起の構成](figures/2612.37866/original-fig3.png)
 
-図2　（a）では破線の間で電子が両層を占める。（b）と（c）はそれぞれ低い伝導帯と高い伝導帯に由来する共鳴の解釈である。上段は層ごとの粒子配置、下段は谷とスピンの関係を示す。　Krastilevskiy, I.、Wang, L.、James, J.、Joseph, C.、Ma, X.、Kim, J.、Tuan, D. -V.、Watanabe, K.、Taniguchi, T.、Dery, H.、Smoleński, T.、[主論文の対象版](https://arxiv.org/abs/2612.37866v1) [Fig. 3, p. 5](https://arxiv.org/pdf/2612.37866v1#page=5)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図2　（a）電子密度を約3.2×10¹² cm⁻²に固定して変位場を変えたときの反射スペクトル。水平破線の間では電子が両層を占める。（b）（c）の上段は粒子がどちらの層にいるか、下段は谷とスピンがどう対応するかを示す。
+
+<!-- original-fig3 p.5 https://arxiv.org/pdf/2612.37866v1#page=5 https://creativecommons.org/licenses/by/4.0/ -->
 
 重要なのは、電子状態の混成が許されるだけで、光励起が必ず二層に広がるわけではないことだ。電荷中性の試料では、二つの伝導帯への遷移を重ね合わせ、電子と正孔が同じ層で強く引き合う状態を作れる。両層に常在電子がいると、今度は両層の電子との重なりを増やす利点が生まれる。一定の円偏光で励起できるKとK′の遷移を重ね合わせると、光で生じた正孔の層も一方に固定されない。
 
@@ -109,7 +113,9 @@
 
 ![磁場下の円偏光別スペクトルとゼーマン分裂](figures/2612.37866/original-fig4.png)
 
-図3　（b）と（c）で磁場4 Tの赤と青の共鳴を、磁場ゼロのピーク位置を示す縦の破線と比べる。（d）は磁場に対する分裂幅の変化、（e）は電子密度に対する有効g因子の変化である。　Krastilevskiy, I.、Wang, L.、James, J.、Joseph, C.、Ma, X.、Kim, J.、Tuan, D. -V.、Watanabe, K.、Taniguchi, T.、Dery, H.、Smoleński, T.、[主論文の対象版](https://arxiv.org/abs/2612.37866v1) [Fig. 4, p. 6](https://arxiv.org/pdf/2612.37866v1#page=6)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図3　（b）（c）では磁場4 Tでの円偏光別の共鳴位置（赤と青）を、磁場ゼロでの位置（縦の破線）と比べる。（d）は磁場による分裂幅の変化、（e）は電子密度による有効g因子の変化を示す。
+
+<!-- original-fig4 p.6 https://arxiv.org/pdf/2612.37866v1#page=6 https://creativecommons.org/licenses/by/4.0/ -->
 
 分裂の大きさには別の検証がある。[主論文の磁場依存性と付録第8節の電子構造計算](https://arxiv.org/abs/2612.37866)では、分裂の傾きを表す無次元の光学的な $g$ 因子が、実測で中性励起子は約−4、$H_T$ は約−9だった。スピン軌道結合を含む密度汎関数理論で求めたバンドの磁場応答からは、それぞれ約−3.72と−9.04を得た。二種類の遷移が異なる伝導帯を使うという割り当てに整合する。計算では電荷密度に $15\times15\times1$ の波数メッシュを用い、K点で600状態を計算した。
 

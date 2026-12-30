@@ -5,7 +5,7 @@
 
 タグ: AI-for-science, solid-state-synthesis, machine-learning-interatomic-potential, Onsager-transport, ion-correlations, cellular-automaton, Ba-Ti-O, kinetic-selectivity
 
-- 注目論文：[Ion correlations explain kinetic selectivity in diffusion-limited solid-state synthesis reactions (Nature Materials 2026)](https://doi.org/10.1038/s41563-026-02596-5)、arXiv版：[arXiv:2501.08560](https://arxiv.org/abs/2501.08560)
+- 注目論文：[Ion correlations explain kinetic selectivity in diffusion-limited solid-state synthesis reactions (Nature Materials 2026)](https://doi.org/10.1038/s41563-026-02596-5)、arXiv版：[arXiv:2501.08560](https://arxiv.org/abs/2501.08560v2)
 - DOI（arXiv版）　[10.48550/arXiv.2501.08560](https://doi.org/10.48550/arXiv.2501.08560)
 - DOI（掲載誌）　[10.1038/s41563-026-02596-5](https://doi.org/10.1038/s41563-026-02596-5)
 - ライセンス（[arXiv:2501.08560v2](https://arxiv.org/abs/2501.08560v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
@@ -46,7 +46,9 @@
 
 ![二つの前駆体の反応界面。イオンが固体内を移動して生成相が形成される過程を示す。](figures/2501.08560/source-2-fig1.png)
 
-原論文の図1　二つの前駆体の反応界面。イオンが固体内を移動して生成相が形成される過程を示す。　Karan, Vir、Gallant, Max C.、Fei, Yuxing ほか、[arXiv:2501.08560v2](https://arxiv.org/abs/2501.08560v2)、[Fig. 1（PDF 3ページ）](https://arxiv.org/pdf/2501.08560v2#page=3)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
+原論文の図1　二つの前駆体の反応界面。イオンが固体内を移動して生成相が形成される過程を示す。
+
+<!-- original-fig1 p.3 https://arxiv.org/pdf/2501.08560v2#page=3 https://creativecommons.org/licenses/by/4.0/ -->
 
 ### 研究目的と核心仮説
 

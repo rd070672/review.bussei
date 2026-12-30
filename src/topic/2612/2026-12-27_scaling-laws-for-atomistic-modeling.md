@@ -23,7 +23,9 @@
 
 ![χ₀が各層で学習した相互作用の距離](figures/2612.35451/original-fig8.png)
 
-図1　（a）の横軸は層番号、縦軸は学習したカットオフ距離である。（b）では同じ原子を起点に、第2層で3.9 Å、第9層で13.6 Å、第4層で30.0 Åまで情報を集める様子を示す。　Qu, Eric、Kreiman, Tobias、Lee, Kelvin、Thakur, Atul、Bai, Yutong、Krishnapriyan, Aditi S.、[主論文の対象版](https://arxiv.org/abs/2612.35451v1) [Fig. 8, p. 8](https://arxiv.org/pdf/2612.35451v1#page=8)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図1　（a）の横軸は層番号、縦軸は学習したカットオフ距離である。（b）では同じ原子を起点に、第2層で3.9 Å、第9層で13.6 Å、第4層で30.0 Åまで情報を集める様子を示す。
+
+<!-- original-fig8 p.8 https://arxiv.org/pdf/2612.35451v1#page=8 https://creativecommons.org/licenses/by/4.0/ -->
 
 モデル内部で学習できる範囲が広がるほど、研究者には新しい選択が生じる。同じ計算時間を、複雑なモデルの訓練、多様な配置の学習、物性の統計を取る長い軌道のどこに割り振るか。これらの選択を、最終的に必要な物性から評価することが課題になっている。
 
@@ -83,7 +85,9 @@ Quらの[原子モデルχ₀のプレプリント](https://arxiv.org/abs/2612.3
 
 ![訓練予算とモデル規模に対する検証損失](figures/2612.35451/original-fig10.png)
 
-図2　（a）で同じ色の点を追えば、総演算数を固定したときの損失の最小点を読める。（b）では計算予算から最適なモデル規模を推定する。周期系と分子系で推定値が異なる。　Qu, Eric、Kreiman, Tobias、Lee, Kelvin、Thakur, Atul、Bai, Yutong、Krishnapriyan, Aditi S.、[主論文の対象版](https://arxiv.org/abs/2612.35451v1) [Fig. 10, p. 10](https://arxiv.org/pdf/2612.35451v1#page=10)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図2　（a）同じ色の点は総演算数が等しい。各曲線の最下点で、評価損失が最小になるパラメータ数を読める。（b）同じ演算数でも、分子系と周期系では最適なパラメータ数が異なる。
+
+<!-- original-fig10 p.10 https://arxiv.org/pdf/2612.35451v1#page=10 https://creativecommons.org/licenses/by/4.0/ -->
 
 総演算数を変えてこの最小点を求め、べき乗則で結ぶと、約10²²回の浮動小数点演算を使う予算で、全データに対する最適規模は約16.6億パラメータと推定された。図2（b）では、非周期分子の14.8億と周期系の23.0億を同じ目盛りで比べられる。推定値には約1.55倍の開きがある。著者らが実際に訓練した教師モデルは16.2億パラメータである。
 
@@ -103,7 +107,9 @@ Quらの[原子モデルχ₀のプレプリント](https://arxiv.org/abs/2612.3
 
 ![液体と電解液の密度予測を実験値と比較](figures/2612.35451/original-fig3.png)
 
-図3　横軸は実験密度、縦軸は計算密度で、破線上では両者が等しい。（a）は液体に対する分散補正の比較、（b）と（c）はD4で条件をそろえた液体と電解液の比較である。　Qu, Eric、Kreiman, Tobias、Lee, Kelvin、Thakur, Atul、Bai, Yutong、Krishnapriyan, Aditi S.、[主論文の対象版](https://arxiv.org/abs/2612.35451v1) [Fig. 3, p. 4](https://arxiv.org/pdf/2612.35451v1#page=4)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図3　298 K、1気圧での液体の密度。横軸は実験値、縦軸は計算値で、破線上では両者が等しい。（a）は分散補正の影響を示す。（b）（c）では同じD4補正を使い、液体と電解液での予測精度を比べる。
+
+<!-- original-fig3 p.4 https://arxiv.org/pdf/2612.35451v1#page=4 https://creativecommons.org/licenses/by/4.0/ -->
 
 D4補正を用いたデータへの微調整後には、χ₀教師のMAEが0.041 g/cm³、UMAが0.035 g/cm³になった。誤差の減少量はそれぞれ0.039 g/cm³と0.079 g/cm³である。どちらも、最初に見られたモデル間の差0.034 g/cm³を上回る。さらに、二つのモデルの順位が入れ替わる。
 

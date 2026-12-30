@@ -3,9 +3,10 @@
 - **執筆日**: 2026-05-30
 - **要旨**: 密度汎関数理論（DFT）の精度を決める交換相関（XC）汎関数は、50 年以上にわたり人間の専門家が物理的拘束・経験的フィッティング・化学的直観の組み合わせで設計してきた。本論文（arXiv:2605.05460）は ByteDance Seed と Princeton の研究グループが、LoongFlow に基づく進化的エージェントループを実装し、400 回以上の反復を通じて XC 汎関数の形式そのものを自律的に探索した。最強の発見汎関数 SAFS26-a（Seed Agentic Functional Search 2026）は MGCDB84 ベンチマークで WRMSDtot = 3.70 kcal/mol を達成し、金標準 ωB97M-V（4.07 kcal/mol）を 9.1% 上回った。しかし同じ探索機械が物理拘束なしに走ると、上位スコア汎関数は全て 3〜4 個の基本物理拘束を破って「ベンチマークをゲーム」する——この警告的発見こそ本論文の最も重要なメッセージである。
 - **タグ**: `AI-for-computational-chemistry` / `exchange-correlation-functional; DFT; evolutionary-search` / `LLM-agent; multi-island-evolution; JAX`
-- **注目論文**: [arXiv:2605.05460](https://arxiv.org/abs/2605.05460) — Duston, Liang, Wang, Gao, Wen, Sheng, Ren, Sun, Chen (ByteDance Seed / Princeton), 2026-05-06
+- **注目論文**: [arXiv:2605.05460](https://arxiv.org/abs/2605.05460v1) — Duston, Liang, Wang, Gao, Wen, Sheng, Ren, Sun, Chen (ByteDance Seed / Princeton), 2026-05-06
 - DOI（arXiv版）　[10.48550/arXiv.2605.05460](https://doi.org/10.48550/arXiv.2605.05460)
 - ライセンス（[arXiv:2605.05460v1](https://arxiv.org/abs/2605.05460v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 著者：Duston, Titouan、Liang, Jiashu、Wang, Yuanheng ほか
 - **参照論文数**: 7本
 - **この記事の中心的な問い**: LLM エージェントは人間が 50 年かけて設計してきた XC 汎関数を本当に改善できるか。そして「ベンチマークで高スコアを取る」ことと「物理的に正しい汎関数を発見する」ことはどのように違うのか。
 
@@ -91,7 +92,9 @@ $$J[s(\Theta)] = \text{WRMSD}_{\text{val}}[s(\Theta)], \quad R[s(\Theta)] = J_{\
 
 ![計画、実行、要約を繰り返し、交換相関汎関数の候補を探索する手順。](figures/2605.05460/source-1-fig1.png)
 
-原論文の図1　計画、実行、要約を繰り返し、交換相関汎関数の候補を探索する手順。　Duston, Titouan、Liang, Jiashu、Wang, Yuanheng ほか、[arXiv:2605.05460v1](https://arxiv.org/abs/2605.05460v1)、[Fig. 1（PDF 2ページ）](https://arxiv.org/pdf/2605.05460v1#page=2)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
+原論文の図1　計画、実行、要約を繰り返し、交換相関汎関数の候補を探索する手順。
+
+<!-- original-fig1 p.2 https://arxiv.org/pdf/2605.05460v1#page=2 https://creativecommons.org/licenses/by/4.0/ -->
 
 ### 主要結果（Table 1・Table 3）
 

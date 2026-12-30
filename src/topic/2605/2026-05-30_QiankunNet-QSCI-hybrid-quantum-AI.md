@@ -6,9 +6,10 @@
   - main-area: Computation and Theory
   - sub-area: Spin Liquids and Quantum Many-Body Systems; Electronic Structure; Devices and Functional Materials
   - method-tag: Machine Learning; Variational Monte Carlo; Neural Quantum States
-- **注目論文**: [Transformer refined quantum sampling for strongly correlated electronic structure](https://arxiv.org/abs/2605.24617) (arXiv:2605.24617)
+- **注目論文**: [Transformer refined quantum sampling for strongly correlated electronic structure](https://arxiv.org/abs/2605.24617v1) (arXiv:2605.24617)
 - DOI（arXiv版）　[10.48550/arXiv.2605.24617](https://doi.org/10.48550/arXiv.2605.24617)
 - ライセンス（[arXiv:2605.24617v1](https://arxiv.org/abs/2605.24617v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 著者：Zeng, Xiongzhi、Gong, Ming、Kan, Bowen ほか
 - **参照論文数**: 7本
 - **この記事の中心的な問い**: ノイズの多い量子プロセッサによる「スパースだが本質的な」電子配置のサンプリングと、トランスフォーマー波動関数の組み合わせは、強相関分子系を古典計算の限界を超えてどこまで精密にシミュレートできるか。
 
@@ -58,7 +59,9 @@ QiankunNet は電子スピン軌道配置を「トークン列」として処理
 
 ![量子計算、候補配置の生成、古典計算を組み合わせるQiankunNet-QSCIの構成。](figures/2605.24617/source-1-fig1.png)
 
-原論文の図1　量子計算、候補配置の生成、古典計算を組み合わせるQiankunNet-QSCIの構成。　Zeng, Xiongzhi、Gong, Ming、Kan, Bowen ほか、[arXiv:2605.24617v1](https://arxiv.org/abs/2605.24617v1)、[Fig. 1（PDF 4ページ）](https://arxiv.org/pdf/2605.24617v1#page=4)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
+原論文の図1　量子計算、候補配置の生成、古典計算を組み合わせるQiankunNet-QSCIの構成。
+
+<!-- original-fig1 p.4 https://arxiv.org/pdf/2605.24617v1#page=4 https://creativecommons.org/licenses/by/4.0/ -->
 
 ### 結果の文脈
 

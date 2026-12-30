@@ -3,9 +3,10 @@
 - 執筆日：2026-05-30
 - 要旨：相変化メモリ（PCM）に代表される不揮発性メモリデバイスの高性能化には、組成空間の広大な探索が不可欠だが、従来の試行錯誤的実験は非効率を極める。本記事では、XRD（X線回折）と電気抵抗測定という異種測定データをリアルタイムに統合しながら、未知の三元系Mn-Sb-Teを自律的に探索した「MAD（Multi-instrument Autonomous Discovery）フレームワーク」（arXiv:2605.18033）を核に、自律材料探索の現状と課題を論じる。
 - タグ：Materials Synthesis and Processing, Inverse Design, Measurement and Spectroscopy, Devices and Functional Materials, Machine Learning, Surrogate Modeling
-- 注目論文：[Real-time Multi-instrument Autonomous Discovery of Novel Phase-change Memory Materials](https://arxiv.org/abs/2605.18033)（arXiv:2605.18033）
+- 注目論文：[Real-time Multi-instrument Autonomous Discovery of Novel Phase-change Memory Materials](https://arxiv.org/abs/2605.18033v1)（arXiv:2605.18033）
 - DOI（arXiv版）　[10.48550/arXiv.2605.18033](https://doi.org/10.48550/arXiv.2605.18033)
 - ライセンス（[arXiv:2605.18033v1](https://arxiv.org/abs/2605.18033v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 著者：Lee, Chih-Yu、Liang, Haotong、Kim, Ryan ほか
 - 参照論文数：7
 - この記事の中心的な問い：複数の異種装置データをリアルタイムに統合した多目的自律実験ループは、これまで人間が担ってきた「構造探索と機能最適化の同時進行」を実現できるか？
 
@@ -65,7 +66,9 @@ MADは「複数の異種情報源のリアルタイム同時統合」という�
 
 ![試料作製、電気抵抗測定、計算を組み合わせた探索の流れと実験装置。](figures/2605.18033/source-1-fig1.png)
 
-原論文の図1　試料作製、電気抵抗測定、計算を組み合わせた探索の流れと実験装置。　Lee, Chih-Yu、Liang, Haotong、Kim, Ryan ほか、[arXiv:2605.18033v1](https://arxiv.org/abs/2605.18033v1)、[Fig. 1（PDF 6ページ）](https://arxiv.org/pdf/2605.18033v1#page=6)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
+原論文の図1　試料作製、電気抵抗測定、計算を組み合わせた探索の流れと実験装置。
+
+<!-- original-fig1 p.6 https://arxiv.org/pdf/2605.18033v1#page=6 https://creativecommons.org/licenses/by/4.0/ -->
 
 ### 多出力統合の有効性
 

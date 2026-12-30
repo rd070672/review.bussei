@@ -3,9 +3,10 @@
 - **執筆日**: 2026-05-02
 - **トピック**: 二次元スライディング強誘電体における超高速分極スイッチング機構の機械学習分子動力学による解明
 - **タグ**: Electronic Structure, Low-Dimensional Materials, Phase Transitions, Machine Learning, Molecular Dynamics
-- **注目論文**: arXiv:2604.27342（Wang, Chen, Mizoguchi, 2026）
+- **注目論文**: [arXiv:2604.27342](https://arxiv.org/abs/2604.27342v1)（Wang, Chen, Mizoguchi, 2026）
 - DOI（arXiv版）　[10.48550/arXiv.2604.27342](https://doi.org/10.48550/arXiv.2604.27342)
 - ライセンス（[arXiv:2604.27342v1](https://arxiv.org/abs/2604.27342v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 著者：Wang, Yinan、Chen, Poyen、Mizoguchi, Teruyasu
 - **参照論文数**: 7
 
 ---
@@ -43,7 +44,9 @@ Wang, Chen, Mizoguchi（arXiv:2604.27342, 2026年4月30日）は、「AB 積層�
 
 ![ボルン有効電荷の予測精度と、経路積分から求めた分極の検証。](figures/2604.27342/source-1-fig2.png)
 
-原論文の図2　ボルン有効電荷の予測精度と、経路積分から求めた分極の検証。　Wang, Yinan、Chen, Poyen、Mizoguchi, Teruyasu、[arXiv:2604.27342v1](https://arxiv.org/abs/2604.27342v1)、[Fig. 2（PDF 8ページ）](https://arxiv.org/pdf/2604.27342v1#page=8)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
+原論文の図2　ボルン有効電荷の予測精度と、経路積分から求めた分極の検証。
+
+<!-- original-fig2 p.8 https://arxiv.org/pdf/2604.27342v1#page=8 https://creativecommons.org/licenses/by/4.0/ -->
 
 **方法の革新性**
 

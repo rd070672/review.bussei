@@ -6,9 +6,10 @@
   - main-area: Computation and Theory
   - sub-area: Spin Liquids and Quantum Many-Body Systems; Surrogate Modeling; Phase Transitions
   - method-tag: Neural Quantum States; Variational Monte Carlo; Machine Learning
-- **注目論文**: [WF-Bench: A Benchmark for Neural Network WaveFunction Expressivity and Scaling Laws](https://arxiv.org/abs/2605.29683) (arXiv:2605.29683)
+- **注目論文**: [WF-Bench: A Benchmark for Neural Network WaveFunction Expressivity and Scaling Laws](https://arxiv.org/abs/2605.29683v2) (arXiv:2605.29683)
 - DOI（arXiv版）　[10.48550/arXiv.2605.29683](https://doi.org/10.48550/arXiv.2605.29683)
 - ライセンス（[arXiv:2605.29683v2](https://arxiv.org/abs/2605.29683v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 著者：Zhang, Lixing、Duan, Guijing、Luo, Di
 - **参照論文数**: 8本
 - **この記事の中心的な問い**: ニューラルネットワーク波動関数は量子多体状態の表現においてどのようなスケーリング則に従い、その限界の物理的起源は何か。
 
@@ -68,7 +69,9 @@ WF-Bench の最も重要な結果は3つに整理できる。
 
 ![WF-Benchの枠組み。対象とする波動関数、学習モデル、評価の関係を示す。](figures/2605.29683/source-2-fig1.png)
 
-原論文の図1　WF-Benchの枠組み。対象とする波動関数、学習モデル、評価の関係を示す。　Zhang, Lixing、Duan, Guijing、Luo, Di、[arXiv:2605.29683v2](https://arxiv.org/abs/2605.29683v2)、[Fig. 1（PDF 2ページ）](https://arxiv.org/pdf/2605.29683v2#page=2)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
+原論文の図1　WF-Benchの枠組み。対象とする波動関数、学習モデル、評価の関係を示す。
+
+<!-- original-fig1 p.2 https://arxiv.org/pdf/2605.29683v2#page=2 https://creativecommons.org/licenses/by/4.0/ -->
 
 ### 結果の信頼性
 

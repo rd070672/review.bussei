@@ -2,9 +2,10 @@
 
 - **執筆日**: 2026-03-28
 - **トピック**: ferroelectric-ultrafast-carrier
-- **注目論文**: Swain et al., arXiv:2603.25521 (2026) — "Anisotropic light-electron-phonon coupling and ultrafast carrier separation in ferroelectric BaTiO₃"
+- **注目論文**: Swain et al., [arXiv:2603.25521](https://arxiv.org/abs/2603.25521v2) (2026) — "Anisotropic light-electron-phonon coupling and ultrafast carrier separation in ferroelectric BaTiO₃"
 - DOI（arXiv版）　[10.48550/arXiv.2603.25521](https://doi.org/10.48550/arXiv.2603.25521)
 - ライセンス（[arXiv:2603.25521v2](https://arxiv.org/abs/2603.25521v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 著者：Swain, Atal Bihari、Kale, Somnath、Soni, Rohit ほか
 - **参照関連論文数**: 6
 
 ---
@@ -45,7 +46,9 @@
 
 ![強誘電体BaTiO₃の結晶構造と、光励起後の応答を測る実験配置。](figures/2603.25521/source-2-fig1.png)
 
-原論文の図1　強誘電体BaTiO₃の結晶構造と、光励起後の応答を測る実験配置。　Swain, Atal Bihari、Kale, Somnath、Soni, Rohit ほか、[arXiv:2603.25521v2](https://arxiv.org/abs/2603.25521v2)、[Fig. 1（PDF 3ページ）](https://arxiv.org/pdf/2603.25521v2#page=3)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
+原論文の図1　強誘電体BaTiO₃の結晶構造と、光励起後の応答を測る実験配置。
+
+<!-- original-fig1 p.3 https://arxiv.org/pdf/2603.25521v2#page=3 https://creativecommons.org/licenses/by/4.0/ -->
 
 ### 超高速電子回折による「異方的 EPC」の直接証明
 

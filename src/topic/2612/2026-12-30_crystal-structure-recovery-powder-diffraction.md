@@ -17,7 +17,9 @@
 
 ![回折を使うときは元素を固定する](figures/2612.41067/original-fig1.png)
 
-図1　開いた鍵は更新する量、閉じた鍵は固定する量を示す。新しい結晶の生成では格子、原子位置、元素を更新する。粉末X線回折から構造を復元するときは元素を固定し、格子と原子位置を更新する。　Gao, Hanyu、Cao, Bin、Chai, Chenlin、Liu, Qiang、[主論文の対象版](https://arxiv.org/abs/2612.41067v1) [Fig. 1, p. 1](https://arxiv.org/pdf/2612.41067v1#page=1)、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図1　開いた鍵は更新する量、閉じた鍵は固定する量を示す。新しい結晶の生成では格子、原子位置、元素を更新する。粉末X線回折から構造を復元するときは元素を固定し、格子と原子位置を更新する。
+
+<!-- original-fig1 p.1 https://arxiv.org/pdf/2612.41067v1#page=1 https://creativecommons.org/licenses/by-sa/4.0/ -->
 
 ## 2. 同じ組成の多形を見分けられるか
 
@@ -41,7 +43,9 @@
 
 ![格子と原子配置が回折情報を共有する](figures/2612.41067/original-fig2.png)
 
-図2　850点の模擬回折強度を重なりのある57区間に分ける。aで入力と二系列、bで原子側から単位胞側への集約と逆向きの参照、cで更新量の制御を追う。単位胞側は全14層、原子側は第4・8・12層で各区間を直接参照する。　Gao, Hanyu、Cao, Bin、Chai, Chenlin、Liu, Qiang、[主論文の対象版](https://arxiv.org/abs/2612.41067v1) [Fig. 2, p. 4](https://arxiv.org/pdf/2612.41067v1#page=4)、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図2　粉末X線回折の強度データ850点を、互いに重なる57区間に分けて入力する。（a）単位胞と原子を別々に表現し、（b）原子の情報を単位胞に集約して各原子に戻す。（c）は各段階で更新する量を制御する仕組みを示す。
+
+<!-- original-fig2 p.4 https://arxiv.org/pdf/2612.41067v1#page=4 https://creativecommons.org/licenses/by-sa/4.0/ -->
 
 元素別原子数が不明なら、含まれる元素と原始単位胞内の総原子数を与え、合計が合うように各元素の個数を先に推定する。その後は元素を固定し、雑音を含む格子と原子位置を25段階で更新する。
 
@@ -57,7 +61,9 @@
 
 ![学習に含まれない結晶構造の復元例](figures/2612.41067/original-fig11.png)
 
-図3　左から参照構造、元素別原子数が既知の場合の復元、元素と総原子数だけを与えた場合の復元、規格化した回折図形を示す。LiNbWO₆とLiMnBO₃では、いずれの入力条件でも原子配置と回折図形が参照構造に近い。個々の成功例と試験集合全体の復元率を区別して読む。　Gao, Hanyu、Cao, Bin、Chai, Chenlin、Liu, Qiang、[主論文の対象版](https://arxiv.org/abs/2612.41067v1) [Fig. 11, p. 26](https://arxiv.org/pdf/2612.41067v1#page=26)、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図3　左から参照構造、元素別原子数が既知の場合の復元、元素と総原子数だけを与えた場合の復元、規格化した回折図形を示す。LiNbWO₆とLiMnBO₃では、いずれの入力条件でも原子配置と回折図形が参照構造に近い。個々の成功例と試験集合全体の復元率を区別して読む。
+
+<!-- original-fig11 p.26 https://arxiv.org/pdf/2612.41067v1#page=26 https://creativecommons.org/licenses/by-sa/4.0/ -->
 
 実測では別の傾向がある。[XRDiffの入力表現の比較](https://arxiv.org/abs/2606.14003)は、実験雑音に合わせて学習した全強度分布より、ピークの特徴を抽出した入力の方が実測へよく適応すると報告した。[RealPXRD-Solverの実測評価](https://arxiv.org/abs/2603.00965)では面間隔と強度を使い、鉱物の回折データ集RRUFFで20候補以内の一致率が92.9％に達した。未知の構造型に限定した主論文とは試験集合も測定条件も異なる。
 
@@ -77,7 +83,9 @@
 
 ![単位胞を越えた近接原子も重なりに寄与する](figures/2612.41067/original-fig4.png)
 
-図4　中心原子iに対し、原子jとその周期像j′の寄与を足し合わせる。等方的な幅を固定すると距離が短いほど重なりが大きい。移動量ゼロの自己対を除き、原子対の重なりを近傍全体に集約する。生成モデル内部の幾何学的な特徴を表す。　Gao, Hanyu、Cao, Bin、Chai, Chenlin、Liu, Qiang、[主論文の対象版](https://arxiv.org/abs/2612.41067v1) [Fig. 4, p. 5](https://arxiv.org/pdf/2612.41067v1#page=5)、[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図4　中心原子iに対し、原子jとその周期像j′からの寄与を足し合わせる。ガウス分布の幅が同じなら、距離が短いほど重なりが大きい。この重なりを近傍の原子について集計し、中心原子の周囲の幾何学的な特徴を表す。
+
+<!-- original-fig4 p.5 https://arxiv.org/pdf/2612.41067v1#page=5 https://creativecommons.org/licenses/by-sa/4.0/ -->
 
 まず距離を決める。単位胞の三つの辺を表すベクトルを行に並べたものを$L$とする。原子位置は各辺を何倍ずつ進むかを表す分率座標で指定する。二原子の分率座標の差を各成分について最も近い整数だけ引いて折り返し、さらに整数の組$\mathbf n$を加えた列ベクトルを$\mathbf d_n$とする。実空間の変位は$L^\mathsf{T}\mathbf d_n$なので、距離の二乗は次のようになる。
 

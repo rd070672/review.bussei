@@ -23,7 +23,9 @@
 
 ![正方格子と三角格子でのバンドの変化](figures/2612.30493/original-fig2.png)
 
-図1　上段は正方格子、下段は三角格子の計算である。左は原子間スピン軌道結合が臨界値より小さい場合、右は大きい場合である。Γ点で赤と青の符号が入れ替わる。　Di Pietro, Adriano、Basso, Vittorio、Sola, Alessandro、[主論文の対象版](https://arxiv.org/abs/2612.30493v1) [Fig. 2, p. 3](https://arxiv.org/pdf/2612.30493v1#page=3)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図1　上段は正方格子、下段は三角格子のバンド構造。原子間スピン軌道結合が臨界値を超えると、どちらの格子でもΓ点の質量の符号が正（赤の＋）から負（青の−）に変わる。ほかの交差点では符号が変わらない。
+
+<!-- original-fig2 p.3 https://arxiv.org/pdf/2612.30493v1#page=3 https://creativecommons.org/licenses/by/4.0/ -->
 
 ## 2. 学術的な問い
 
@@ -85,7 +87,9 @@ $g$は無次元の構造因子で、符号は主論文の軌道基底に合わ�
 
 ![符号付き質量とベリー曲率の変化](figures/2612.30493/original-fig3.png)
 
-図2　上段は正方格子、下段は三角格子である。左列では原子間結合と原子内結合の比を変え、中央列と右列では転移前後のベリー曲率を比較する。　Di Pietro, Adriano、Basso, Vittorio、Sola, Alessandro、[主論文の対象版](https://arxiv.org/abs/2612.30493v1) [Fig. 3, p. 4](https://arxiv.org/pdf/2612.30493v1#page=4)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図2　左列の実線はΓ点の質量、破線は正方格子のM点（上段）と三角格子のK、K′点（下段）の質量を示す。実線がゼロを通る前後で、中央列と右列のΓ点付近のベリー曲率が青から赤に変わる。
+
+<!-- original-fig3 p.4 https://arxiv.org/pdf/2612.30493v1#page=4 https://creativecommons.org/licenses/by/4.0/ -->
 
 著者らは[交差点の巻き数を用いた判定とベリー曲率の計算](https://arxiv.org/abs/2612.30493)から、両格子で転移前のスピン別チャーン数がゼロ、転移後の絶対値が二になることを示した。ベリー曲率は波動関数が波数空間でどのように変化するかを表し、その積分がチャーン数を与える。上向きと下向きの値は互いに逆符号になる。
 
@@ -117,7 +121,9 @@ $g$は無次元の構造因子で、符号は主論文の軌道基底に合わ�
 
 ![リボンの端に現れる電子状態](figures/2612.30493/original-fig4.png)
 
-図3　上段は正方格子、下段は三角格子の帯状試料を示す。左列と右列で、結合が臨界値を超えたときにギャップを横切る枝が現れるかを比べる。色は端での重みを表す。　Di Pietro, Adriano、Basso, Vittorio、Sola, Alessandro、[主論文の対象版](https://arxiv.org/abs/2612.30493v1) [Fig. 4, p. 5](https://arxiv.org/pdf/2612.30493v1#page=5)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図3　上段は正方格子、下段は三角格子の帯状試料のエネルギー分散。色が明るいほど試料の端での重みが大きい。結合が臨界値を超えた右列では、どちらの格子でも端に局在した状態がギャップを横切る。
+
+<!-- original-fig4 p.5 https://arxiv.org/pdf/2612.30493v1#page=5 https://creativecommons.org/licenses/by/4.0/ -->
 
 ここで、整数の絶対値が二であることは、端状態を増やすと同時に保護の性質にも関わる。[主論文の時間反転対称性の解析](https://arxiv.org/abs/2612.30493)では、スピンが保存される極限で、二次元の時間反転対称な絶縁体を区別する二値の指標は上向きスピンのチャーン数の偶奇で求められる。二は偶数なので指標はゼロである。スピンを混ぜる摂動を許すと、一組の上向きの状態が別の組の下向きの状態と結合する余地が生じる。
 

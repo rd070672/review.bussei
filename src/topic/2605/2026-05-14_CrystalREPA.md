@@ -3,9 +3,10 @@
 - 執筆日：2026-05-14
 - トピック：万能機械学習ポテンシャル（MLIP）が獲得した安定性に関する原子表現を、結晶生成モデルへ対照学習で転移することで、生成結晶の熱力学的安定性を系統的に向上させる手法とその評価
 - タグ：Computation and Theory, Inverse Design, Machine Learning
-- 注目論文：[CrystalREPA: Transferring Physical Priors from Universal MLIPs to Crystal Generative Models](https://arxiv.org/abs/2605.08960)（arXiv:2605.08960）
+- 注目論文：[CrystalREPA: Transferring Physical Priors from Universal MLIPs to Crystal Generative Models](https://arxiv.org/abs/2605.08960v2)（arXiv:2605.08960）
 - DOI（arXiv版）　[10.48550/arXiv.2605.08960](https://doi.org/10.48550/arXiv.2605.08960)
 - ライセンス（[arXiv:2605.08960v2](https://arxiv.org/abs/2605.08960v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 著者：Zhang, Chengqian、Jin, Yucheng、Zhang, Duo ほか
 - 参照論文数：7本
 
 ---
@@ -58,7 +59,9 @@ MLIPを教師モデルとして用いる場合、「どのMLIPが最も有効な
 
 ![結晶生成モデルと学習済み原子間ポテンシャルの内部表現を比較し、安定性の情報を移す仕組み。](figures/2605.08960/source-2-fig1.png)
 
-原論文の図1　結晶生成モデルと学習済み原子間ポテンシャルの内部表現を比較し、安定性の情報を移す仕組み。　Zhang, Chengqian、Jin, Yucheng、Zhang, Duo ほか、[arXiv:2605.08960v2](https://arxiv.org/abs/2605.08960v2)、[Fig. 1（PDF 2ページ）](https://arxiv.org/pdf/2605.08960v2#page=2)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
+原論文の図1　結晶生成モデルと学習済み原子間ポテンシャルの内部表現を比較し、安定性の情報を移す仕組み。
+
+<!-- original-fig1 p.2 https://arxiv.org/pdf/2605.08960v2#page=2 https://creativecommons.org/licenses/by/4.0/ -->
 
 ### 研究目的と対象
 

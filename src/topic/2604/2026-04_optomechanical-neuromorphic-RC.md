@@ -3,9 +3,10 @@
 - 執筆日：2026-04-22
 - トピック：オプトメカニカル発振器を用いた物理ニューロモルフィックコンピューティング
 - タグ：Devices and Functional Materials / Nonlinear Response; Coupled-Field Response / Machine Learning
-- 注目論文：arXiv:2604.11658「Neuromorphic computing with optomechanical oscillators」(Gaspari et al., 2026)
+- 注目論文：[arXiv:2604.11658](https://arxiv.org/abs/2604.11658v1)「Neuromorphic computing with optomechanical oscillators」(Gaspari et al., 2026)
 - DOI（arXiv版）　[10.48550/arXiv.2604.11658](https://doi.org/10.48550/arXiv.2604.11658)
 - ライセンス（[arXiv:2604.11658v1](https://arxiv.org/abs/2604.11658v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 著者：Gaspari, Andrea、Avriller, Rémi、Marquardt, Florian ほか
 - 参照論文数：6
 
 ---
@@ -44,7 +45,9 @@ Gaspari らの論文は、OMOの動力学をKuramotoモデルに類似した位�
 
 ![共振器の光と機械振動が結合する二つの装置構成。](figures/2604.11658/source-1-fig1.png)
 
-原論文の図1　共振器の光と機械振動が結合する二つの装置構成。　Gaspari, Andrea、Avriller, Rémi、Marquardt, Florian ほか、[arXiv:2604.11658v1](https://arxiv.org/abs/2604.11658v1)、[Fig. 1（PDF 2ページ）](https://arxiv.org/pdf/2604.11658v1#page=2)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
+原論文の図1　共振器の光と機械振動が結合する二つの装置構成。
+
+<!-- original-fig1 p.2 https://arxiv.org/pdf/2604.11658v1#page=2 https://creativecommons.org/licenses/by/4.0/ -->
 
 ### オプトメカニカル発振器を位相コンピューターとして使う着想
 

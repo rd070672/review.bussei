@@ -3,9 +3,10 @@
 - **執筆日**: 2026-05-30
 - **要旨**: ハロゲン化ペロブスカイト太陽電池の安定化には（Cs/FA)Pb(Br/I)₃ および無鉛の（Cs/FA)Sn(Br/I)₃ という四元合金系の全組成空間にわたる熱力学安定性の理解が不可欠だが、FA 分子配向の無秩序と膨大な配置空間が DFT 単独での計算を事実上不可能にしていた。本論文（arXiv:2605.30012）は MACE（GNN-MLIP）によるDFT 精度の構造緩和と、緩和後の MACE 表現を特徴量とするカーネルリッジ回帰（KRR）モデルによる直接エネルギー予測という二段階 ML で計算を 10⁶ 倍加速し、Wang-Landau アルゴリズムで 300 K の自由エネルギーを全組成・四相にわたり計算した。MAE は最終的に Pb 系 3.21 meV/f.u.、Sn 系 3.14 meV/f.u. を達成し、全体で 20 億回以上のエネルギー評価を実施した。最大安定性は高 I 濃度域に集中し、組成空間中央部に安定化は見られない。特に Sn 系の安定組成域が Pb 系より顕著に狭いという結果は、無鉛ペロブスカイトの組成設計に定量的制約を与える。
 - **タグ**: `main-area: materials-informatics` / `sub-area: perovskite-photovoltaics; phase-stability; alloy-thermodynamics` / `method-tag: MACE-MLIP; kernel-ridge-regression; Wang-Landau; active-learning`
-- **注目論文**: [arXiv:2605.30012](https://arxiv.org/abs/2605.30012) — Jarno Laakso, Armi Tiihonen, Patrick Rinke（Aalto大学 / Chalmers大学 / TU Munich）, 2026-05-29, CC BY 4.0
+- **注目論文**: [arXiv:2605.30012](https://arxiv.org/abs/2605.30012v2) — Jarno Laakso, Armi Tiihonen, Patrick Rinke（Aalto大学 / Chalmers大学 / TU Munich）, 2026-05-29, CC BY 4.0
 - DOI（arXiv版）　[10.48550/arXiv.2605.30012](https://doi.org/10.48550/arXiv.2605.30012)
 - ライセンス（[arXiv:2605.30012v2](https://arxiv.org/abs/2605.30012v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 著者：Laakso, Jarno、Tiihonen, Armi、Rinke, Patrick
 - **参照論文数**: 7本
 - **この記事の中心的な問い**: 二段階 ML（MACE + KRR + Wang-Landau）は四元ハイブリッドペロブスカイト合金の自由エネルギー地形をどの精度・速度で再現するか。そして Sn 系の安定組成域はなぜ Pb 系より狭く、それは何を設計上意味するのか。
 
@@ -70,7 +71,9 @@ MACE の MAE 2.81〜3.07 meV/f.u. は DFT 相当の精度としてペロブス�
 
 ![原子間ポテンシャルの学習から構造の安定性評価までの計算手順。](figures/2605.30012/source-2-fig1.png)
 
-原論文の図1　原子間ポテンシャルの学習から構造の安定性評価までの計算手順。　Laakso, Jarno、Tiihonen, Armi、Rinke, Patrick、[arXiv:2605.30012v2](https://arxiv.org/abs/2605.30012v2)、[Fig. 1（PDF 2ページ）](https://arxiv.org/pdf/2605.30012v2#page=2)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
+原論文の図1　原子間ポテンシャルの学習から構造の安定性評価までの計算手順。
+
+<!-- original-fig1 p.2 https://arxiv.org/pdf/2605.30012v2#page=2 https://creativecommons.org/licenses/by/4.0/ -->
 
 ### 自由エネルギー混合ランドスケープ
 

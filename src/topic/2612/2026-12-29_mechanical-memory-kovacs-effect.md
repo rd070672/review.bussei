@@ -15,7 +15,9 @@
 
 ![伸長比を固定した後の力の回復](figures/2612.40744/original-fig1.png)
 
-図1　上段は伸長比、下段は引張力の時間変化である。除荷直後のKから極大のPまでの横幅が回復に要した時間、縦の差が力の回復量である。　Faulconnier, Antoine、Chamoy, Jules、Baup, Noé、Janke, Natan、Mungan, Muhittin、Vandembroucq, Damien、Steinberger, Audrey、Crauste-Thibierge, Caroline、[主論文の対象版](https://arxiv.org/abs/2612.40744v1) [Fig. 1, p. 2](https://arxiv.org/pdf/2612.40744v1#page=2)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図1　上段は伸長比、下段は引張力の時間変化を示す模式図。伸長比を一定に保っても、除荷直後のKから極大のPまで力が増す。KとPの横軸の差は回復時間、縦軸の差は力の回復量を表す。
+
+<!-- original-fig1 p.2 https://arxiv.org/pdf/2612.40744v1#page=2 https://creativecommons.org/licenses/by/4.0/ -->
 
 ## 2. 待ち時間は材料のどこに残るのか
 
@@ -41,7 +43,9 @@ Faulconnierらの[二段階引張実験](https://arxiv.org/abs/2612.40744)では
 
 ![高分子膜と編み布の緩和応答と模型の比較](figures/2612.40744/original-fig2.png)
 
-図2　上から高分子膜、編み布、弾塑性模型の順である。左の2列では待ち時間を固定し、右の2列では伸長比を戻す幅を固定した。右端で待ち時間とともに極大が移動する。　Faulconnier, Antoine、Chamoy, Jules、Baup, Noé、Janke, Natan、Mungan, Muhittin、Vandembroucq, Damien、Steinberger, Audrey、Crauste-Thibierge, Caroline、[主論文の対象版](https://arxiv.org/abs/2612.40744v1) [Fig. 2, p. 3](https://arxiv.org/pdf/2612.40744v1#page=3)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図2　上から高分子膜と編み布の測定結果、弾塑性模型の計算結果を示す。左の2列は待ち時間を固定して伸長比の戻し幅を変え、右の2列は戻し幅を固定して待ち時間を変えた。各段で極大が現れる時刻を比べる。
+
+<!-- original-fig2 p.3 https://arxiv.org/pdf/2612.40744v1#page=3 https://creativecommons.org/licenses/by/4.0/ -->
 
 著者らはさらに、試料を32×32の小領域に分け、各領域が弾性的に変形した後に局所的にすべる弾塑性模型を計算した。最もすべりやすい場所と向きを順に選び、累積したすべりの回数を領域数で割って時間とした。[数値計算の節と方法欄](https://arxiv.org/abs/2612.40744)によると、初期せん断ひずみ0.05から0.01戻す系列で、500実現を平均した応力のピークも、待ち時間に対してほぼ比例し、わずかに速く遅れていった。
 
@@ -91,7 +95,9 @@ $$
 
 ![降伏までの最小距離と応力の時間変化](figures/2612.40744/original-fig4.png)
 
-図3　青線と赤線はそれぞれ負荷方向と逆方向の降伏までの最小距離を左軸で示す。緑の破線は右軸の応力である。除荷後に二つの距離が一致する時刻と応力の極大はずれている。　Faulconnier, Antoine、Chamoy, Jules、Baup, Noé、Janke, Natan、Mungan, Muhittin、Vandembroucq, Damien、Steinberger, Audrey、Crauste-Thibierge, Caroline、[主論文の対象版](https://arxiv.org/abs/2612.40744v1) [Fig. 4, p. 6](https://arxiv.org/pdf/2612.40744v1#page=6)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図3　青線と赤線はそれぞれ負荷方向と逆方向の降伏までの最小距離を左軸で示す。緑の破線は右軸の応力である。除荷後に二つの距離が一致する時刻と応力の極大はずれている。
+
+<!-- original-fig4 p.6 https://arxiv.org/pdf/2612.40744v1#page=6 https://creativecommons.org/licenses/by/4.0/ -->
 
 全領域の中で最も近い閾値を方向ごとに選ぶ。原著の式（3）に従い、二つの最小距離を次のように定める。
 

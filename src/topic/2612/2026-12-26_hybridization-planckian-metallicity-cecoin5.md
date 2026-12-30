@@ -21,7 +21,9 @@ CeCoIn₅は、セリウム（Ce）、コバルト（Co）、インジウム（I
 
 ![Ce(Co,Ni)In₅の結晶構造と抵抗率](figures/2612.40748/original-fig1.png)
 
-図1　（a）はCeIn₃層と（Co,Ni）In₂層の積層を示す。（b）で母物質の赤線とNiを25％置換した試料の青線を比べると、抵抗率が極大になる温度が高温側へ動く。　Miyagawa, Reo、Nishihara, Kaito、Chen, Yitong、Okamoto, Rentaro、Takahashi, Ryunosuke、Nakamura, Takuto、Ohtsubo, Yoshiyuki、Kitamura, Miho、Iwasawa, Hideaki、Horiba, Koji、Kanda, Tatsuhiko、Yasui, Akira、Ozawa, Kenichi、Tanaka, Kiyohisa、Koizumi, Ryosuke、Takahashi, Teppei、Yokoyama, Makoto、Kimura, Shin-ichi、[主論文の対象版](https://arxiv.org/abs/2612.40748v1) [Fig. 1, p. 1](https://arxiv.org/pdf/2612.40748v1#page=1)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図1　（a）CeIn₃層と（Co,Ni）In₂層が交互に重なる。（b）矢印で示す抵抗率の極大は、Coの25％をNiで置換した試料（青）の方が母物質（赤）より高温にある。
+
+<!-- original-fig1 p.1 https://arxiv.org/pdf/2612.40748v1#page=1 https://creativecommons.org/licenses/by/4.0/ -->
 
 この組成変化に対して、低温の抵抗率の直線性は残る。そこで重要になるのが、電気抵抗に現れにくい変化を分光で捉えることだ。光を吸収するエネルギー、Ce原子に残る4f電子の数、電子が占める運動量の範囲を調べると、同じように温度に比例する抵抗率の背後で何が変化したかを比較できる。
 
@@ -71,7 +73,9 @@ Miyagawaらは、インジウムを溶媒として結晶を成長させる自己
 
 ![光学伝導度に現れる遠赤外と中赤外の成分](figures/2612.40748/original-fig2.png)
 
-図2　（a）と（b）で光学伝導度の温度依存性を比較し、（c）〜（e）で吸収の成分を分けている。（f）〜（h）の横軸はNi置換率である。　Miyagawa, Reo、Nishihara, Kaito、Chen, Yitong、Okamoto, Rentaro、Takahashi, Ryunosuke、Nakamura, Takuto、Ohtsubo, Yoshiyuki、Kitamura, Miho、Iwasawa, Hideaki、Horiba, Koji、Kanda, Tatsuhiko、Yasui, Akira、Ozawa, Kenichi、Tanaka, Kiyohisa、Koizumi, Ryosuke、Takahashi, Teppei、Yokoyama, Makoto、Kimura, Shin-ichi、[主論文の対象版](https://arxiv.org/abs/2612.40748v1) [Fig. 2, p. 3](https://arxiv.org/pdf/2612.40748v1#page=3)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図2　（a）は母物質、（b）はNiを25％置換した試料の光学伝導度を示す。（c）〜（e）は10 Kでのスペクトルを成分ごとに分けた結果。（f）〜（h）で遠赤外と中赤外のピークがNi置換率とともにどう変わるかを比較する。
+
+<!-- original-fig2 p.3 https://arxiv.org/pdf/2612.40748v1#page=3 https://creativecommons.org/licenses/by/4.0/ -->
 
 この解釈を原子側から確かめたのが、[第III節BのCe 3d硬X線光電子分光](https://arxiv.org/abs/2612.40748)である。7936 eVのX線でCeの内殻電子を放出させ、残された原子の電子配置を反映するスペクトルを測った。測定温度は20 K、エネルギー分解能は約180 meVで、光電子が非弾性散乱を受けずに進む平均距離は約80 Åと見積もられている。表面から比較的深い領域の状態を調べられる。
 
@@ -83,7 +87,9 @@ Miyagawaらは、インジウムを溶媒として結晶を成長させる自己
 
 ![Ce内殻光電子スペクトルから推定した4f電子数](figures/2612.40748/original-fig3.png)
 
-図3　（a）と（b）のスペクトルを配置ごとの成分に分けて解析する。（d）では4f電子が0個の配置の重みが増し、（e）では平均4f電子数が減る。誤差棒は推定の不確かさを示す。　Miyagawa, Reo、Nishihara, Kaito、Chen, Yitong、Okamoto, Rentaro、Takahashi, Ryunosuke、Nakamura, Takuto、Ohtsubo, Yoshiyuki、Kitamura, Miho、Iwasawa, Hideaki、Horiba, Koji、Kanda, Tatsuhiko、Yasui, Akira、Ozawa, Kenichi、Tanaka, Kiyohisa、Koizumi, Ryosuke、Takahashi, Teppei、Yokoyama, Makoto、Kimura, Shin-ichi、[主論文の対象版](https://arxiv.org/abs/2612.40748v1) [Fig. 3, p. 5](https://arxiv.org/pdf/2612.40748v1#page=5)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図3　（a）（b）は20 Kで測定したCe 3d内殻光電子スペクトルとその解析結果。Ni置換率を上げると、（d）では4f電子が0個の配置の重みが増し、（e）では平均4f電子数が減る。
+
+<!-- original-fig3 p.5 https://arxiv.org/pdf/2612.40748v1#page=5 https://creativecommons.org/licenses/by/4.0/ -->
 
 第三の測定は、光電子のエネルギーと放出方向を同時に測り、結晶内で電子が持っていたエネルギーと運動量を対応付ける角度分解光電子分光である。[第III節Cの共鳴光電子分光](https://arxiv.org/abs/2612.40748)では、Ceの4f成分を強調する122 eVの光を使い、10 K未満で測定した。エネルギー分解能は約60 meV、角度分解能は0.1度より良い。
 
@@ -105,7 +111,9 @@ Miyagawaらは、インジウムを溶媒として結晶を成長させる自己
 
 ![Ni置換に伴うバンド分散とフェルミ面の変化](figures/2612.40748/original-fig4.png)
 
-図4　（a）と（b）ではαバンドの底を比較する。（c）〜（e）はフェルミ面の測定結果である。（f）では電子型と正孔型でポケットの面積が異なる方向に変化する。　Miyagawa, Reo、Nishihara, Kaito、Chen, Yitong、Okamoto, Rentaro、Takahashi, Ryunosuke、Nakamura, Takuto、Ohtsubo, Yoshiyuki、Kitamura, Miho、Iwasawa, Hideaki、Horiba, Koji、Kanda, Tatsuhiko、Yasui, Akira、Ozawa, Kenichi、Tanaka, Kiyohisa、Koizumi, Ryosuke、Takahashi, Teppei、Yokoyama, Makoto、Kimura, Shin-ichi、[主論文の対象版](https://arxiv.org/abs/2612.40748v1) [Fig. 4, p. 6](https://arxiv.org/pdf/2612.40748v1#page=6)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図4　（a）（b）で求めたαバンドの底は、フェルミ準位を基準に母物質で−0.47 eV、Niを25％置換した試料で−0.61 eVである。（c）〜（e）のフェルミ面から求めた面積を（f）で比べると、電子型のβは増え、正孔型のγは減る。
+
+<!-- original-fig4 p.6 https://arxiv.org/pdf/2612.40748v1#page=6 https://creativecommons.org/licenses/by/4.0/ -->
 
 [主論文のフェルミ面解析](https://arxiv.org/abs/2612.40748)では、母物質から25％置換へ移ると、電子型αの面積は0.305から0.308 Å⁻²へわずかに増える。電子型βは0.236から0.416 Å⁻²へ拡大し、正孔型γは0.271から0.156 Å⁻²へ縮小する。αのバンド底の移動が明瞭でも、断面積の変化を主に担うのはβとγである。すべてのバンドを一つの放物線として扱うと、この違いを見落とす。
 

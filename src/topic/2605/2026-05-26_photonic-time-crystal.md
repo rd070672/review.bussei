@@ -3,9 +3,10 @@
 - 執筆日：2026-05-26
 - 要旨：電磁媒質の誘電率を時間的に周期変調することで実現される「フォトニック時間結晶（Photonic Time Crystal, PTC）」は、空間周期構造（フォトニック結晶）の時間的類似物であり、エネルギーではなく運動量に関するバンドギャップを生み出す。このモーメンタムバンドギャップ内では電磁波が指数関数的に増幅され、空間的な共振器なしにブロードバンドな利得を得られる。本記事では、2026年5月に報告されたマイクロ波帯での広帯域PTC増幅の初の実験実証（2605.21014）を核として、時間変調媒質の基礎物理・設計理論・多様な実現例・波及応用を有機的に論じる。特に「なぜ損失を乗り越えて正の利得が実現できるのか」「空間フォトニック結晶との根本的な違いは何か」「どの実現形態が実用に近いか」を中心的な問いとして据え、関連論文6本を文脈的に統合する。
 - タグ：Nonequilibrium and Dynamic Response, Nonequilibrium Phase Transitions, Nonlinear Response, Transport Measurements, Finite Element Method
-- 注目論文：[2605.21014 Demonstration of Broadband Non-Resonant Time-Crystal Amplification in Microwaves](https://arxiv.org/abs/2605.21014)
+- 注目論文：[2605.21014 Demonstration of Broadband Non-Resonant Time-Crystal Amplification in Microwaves](https://arxiv.org/abs/2605.21014v1)
 - DOI（arXiv版）　[10.48550/arXiv.2605.21014](https://doi.org/10.48550/arXiv.2605.21014)
 - ライセンス（[arXiv:2605.21014v1](https://arxiv.org/abs/2605.21014v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 著者：Jones, Thomas R.、Prokopeva, Ludmila J.、Kildishev, Alexander V. ほか
 - 参照論文数：7
 
 ---
@@ -42,7 +43,9 @@ Jones らの研究（2605.21014）が立てた仮説は明快である。「時�
 
 ![時間変調を受ける媒質を、周期的な変調から有限時間の変調まで比較した理論図。](figures/2605.21014/source-1-fig1.png)
 
-原論文の図1　時間変調を受ける媒質を、周期的な変調から有限時間の変調まで比較した理論図。　Jones, Thomas R.、Prokopeva, Ludmila J.、Kildishev, Alexander V. ほか、[arXiv:2605.21014v1](https://arxiv.org/abs/2605.21014v1)、[Fig. 1（PDF 6ページ）](https://arxiv.org/pdf/2605.21014v1#page=6)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
+原論文の図1　時間変調を受ける媒質を、周期的な変調から有限時間の変調まで比較した理論図。
+
+<!-- original-fig1 p.6 https://arxiv.org/pdf/2605.21014v1#page=6 https://creativecommons.org/licenses/by/4.0/ -->
 
 研究の対象は、マイクロストリップ伝送線路上に周期的に配置された時間変調キャパシタ（TMC）アレイである。各 TMC は逆バイアスをかけたフォトダイオードで構成されており、外部から照射する光パルスの強度を変調することでキャパシタンスを高速かつ精密に制御できる。光変調を選んだ理由は、電気配線による寄生容量や干渉を排除しながら高い変調深度を実現できるためである。変調周波数は $f_m = 200$ MHz であり、これが系のフォトニック時間結晶としての動作周波数帯を決める。
 

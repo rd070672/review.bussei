@@ -3,9 +3,10 @@
 - **執筆日**: 2026-05-30
 - **要旨**: 高エントロピー合金・多成分ペロブスカイト・複雑酸化物など、現代材料科学の最重要材料クラスは「化学的無秩序（複数元素の混合占有）」を本質的な特徴として持つ。しかし実験（部分占有率・集合平均としての観測）と原子シミュレーション（完全指定配置が必要）の間には根本的な「表現ギャップ」があり、これを無視した AI ワークフローは安定性の序列を誤り、新規性を誤判断し、実験を誤った方向に誘導しうる。本論文（arXiv:2605.19124）はこの問題を体系的に整理し、平均場・クラスター展開・SQS・モンテカルロという古典手法から、AI による加速（ユニバーサル MLIP + MC）と「無秩序ネイティブ AI」能力——ワークフロートリアージ・秩序依存表現・錬金術的表現・生成モデル・反応速度論的無秩序予測——というロードマップを示した。化学的無秩序を「表現の障壁」から「制御可能な変数」へと変えることが最終目標として提示されている。
 - **タグ**: `main-area: materials-informatics` / `sub-area: chemical-disorder; high-entropy-alloy; SQS; cluster-expansion` / `method-tag: universal-MLIP; generative-model; alchemical-representation; Monte-Carlo`
-- **注目論文**: [arXiv:2605.19124](https://arxiv.org/abs/2605.19124) — Jiayu Peng, Peichen Zhong, 2026-05-18（CC BY-NC-ND 4.0）
+- **注目論文**: [arXiv:2605.19124](https://arxiv.org/abs/2605.19124v2) — Jiayu Peng, Peichen Zhong, 2026-05-18（CC BY-NC-ND 4.0）
 - DOI（arXiv版）　[10.48550/arXiv.2605.19124](https://doi.org/10.48550/arXiv.2605.19124)
 - ライセンス（[arXiv:2605.19124v2](https://arxiv.org/abs/2605.19124v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 著者：Peng, Jiayu、Zhong, Peichen
 - **参照論文数**: 7本
 - **この記事の中心的な問い**: 「表現ギャップ」とは何か、古典手法と AI 手法はそれぞれどの部分を解決し、どの部分を解決できないのか。そして「無秩序ネイティブ AI」という新しいパラダイムは何を意味するのか。
 
@@ -117,7 +118,9 @@ arXiv:2404.10746（Peng, Nam, Gómez-Bombarelli, MIT → Nature Communications 2
 
 ![化学的な乱れと構造的な乱れの区別。元素の占有と原子位置の変化を分けて考える。](figures/2605.19124/source-2-fig1.png)
 
-原論文の図1　化学的な乱れと構造的な乱れの区別。元素の占有と原子位置の変化を分けて考える。　Peng, Jiayu、Zhong, Peichen、[arXiv:2605.19124v2](https://arxiv.org/abs/2605.19124v2)、[Fig. 1（PDF 6ページ）](https://arxiv.org/pdf/2605.19124v2#page=6)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
+原論文の図1　化学的な乱れと構造的な乱れの区別。元素の占有と原子位置の変化を分けて考える。
+
+<!-- original-fig1 p.6 https://arxiv.org/pdf/2605.19124v2#page=6 https://creativecommons.org/licenses/by/4.0/ -->
 
 ### 各手法の適用範囲マトリクス
 

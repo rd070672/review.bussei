@@ -21,7 +21,9 @@
 
 ![スピンに依存する混成と外部磁場による準位の交差](figures/2612.29239/original-fig1.png)
 
-図1　（a）電極の化学ポテンシャルμと、反発エネルギーUだけ離れた二つの準位。矢印の太さはスピンによる混成の違いを示す。（b）外場を変えて準位が交わる点で交換磁場が打ち消される。　Cornaglia, Pablo S.、Aligia, Armando A.、[主論文の対象版](https://arxiv.org/abs/2612.29239v1) [Fig. 1, p. 2](https://arxiv.org/pdf/2612.29239v1#page=2)、[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図1　（a）電極の化学ポテンシャルμと、反発エネルギーUだけ離れた二つの準位。矢印の太さはスピンによる混成の違いを示す。（b）外場を変えて準位が交わる点で交換磁場が打ち消される。
+
+<!-- original-fig1 p.2 https://arxiv.org/pdf/2612.29239v1#page=2 https://creativecommons.org/publicdomain/zero/1.0/ -->
 
 実験との対応で重要なのは、電圧を変えるとスピンの状態に加えて軌道の電子数も変わりうることである。[量子ドットの時間発展を追った計算](https://arxiv.org/abs/1512.06127)からは、電極間に電圧差があると電子の集団的な共鳴自体が弱まることも分かる。電圧による変化のうち、平衡状態で準位を動かすだけで説明できる部分を見極める必要がある。
 
@@ -77,7 +79,9 @@ CornagliaとAligiaの[交換磁場の数値繰り込み群計算](https://arxiv.
 
 ![軌道準位に対する交換磁場と数値繰り込み群の結果からの相対偏差](figures/2612.29239/original-fig3.png)
 
-図2　（a）白丸は数値繰り込み群による交換磁場、各線は近似式の予測。（b）各近似値の相対偏差。横軸のゼロが電荷縮退点で、赤い一点鎖線は寿命幅を取り入れた対数式を示す。　Cornaglia, Pablo S.、Aligia, Armando A.、[主論文の対象版](https://arxiv.org/abs/2612.29239v1) [Fig. 3, p. 4](https://arxiv.org/pdf/2612.29239v1#page=4)、[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図2　（a）白丸は数値繰り込み群で求めた交換磁場、各線は近似式の予測を示す。（b）横軸がゼロの電荷縮退点では、寿命幅を取り入れた対数式（赤の一点鎖線）の相対偏差は約−40％になる。
+
+<!-- original-fig3 p.4 https://arxiv.org/pdf/2612.29239v1#page=4 https://creativecommons.org/publicdomain/zero/1.0/ -->
 
 一方、単占有が安定な領域では別の修正が効いた。電極に電子が一時的に移る間、局在軌道のスピンに作用する外場の効果は弱まる。著者らは電子が移った途中の状態のエネルギーにも外場を含め、局在スピンの減少分を表す係数 $\kappa$ を導いた。従来の有限帯域の対数式を $1-\kappa$ で割ると、対称点近傍の傾きが数値計算によく一致した。
 

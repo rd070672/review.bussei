@@ -21,7 +21,9 @@
 
 ![光子のエネルギーを変えたときの検出器の応答](figures/2612.34893/original-fig3.png)
 
-図1　（a）はβ相タンタルの細線を備えた検出器の顕微鏡写真である。（b）の実測と（c）の計算で、光子の波長ごとに信号の立ち上がり直後と尾部の減衰を比較する。　de Rooij, Steven A. H.、Syaifoel, Kian、Rugers, Thomas、Kouwenhoven, Kevin、Coppens, Tonny、Thoen, David J.、Baselmans, Jochem J. A.、de Visser, Pieter J.、[主論文の対象版](https://arxiv.org/abs/2612.34893v1) [Fig. 3, p. 8](https://arxiv.org/pdf/2612.34893v1#page=8)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図1　（a）β相タンタルの細線を備えた単一光子検出器。（b）の測定と（c）の計算で、入射光の波長ごとにパルスのピーク直後と尾部の減衰を比較する。
+
+<!-- original-fig3 p.8 https://arxiv.org/pdf/2612.34893v1#page=8 https://creativecommons.org/licenses/by/4.0/ -->
 
 [アルミニウムの薄膜検出器実験](https://arxiv.org/abs/2103.06723)は、光子のエネルギーが格子振動として逃げるのを抑えることで、光子ごとの測定精度を改善した。一方、[β-Taの平衡付近の緩和測定](https://arxiv.org/abs/2410.18802)は、格子振動との相互作用が準粒子の再結合の速さにも関わることを示した。光子が入った直後から熱平衡に近づくまで、同じ過程が信号の持続時間を決めるのかが次の問題となる。
 
@@ -67,7 +69,9 @@ de Rooijらの[β-Taを用いた非平衡準粒子の測定](https://arxiv.org/a
 
 ![準粒子が動ける体積と信号の初期減衰](figures/2612.34893/original-fig4.png)
 
-図2　（a）では細線の長さを変えた素子を示す。（b）は測定、（c）は模型による計算である。体積の小さい素子ほど初期の減衰が速くなる。　de Rooij, Steven A. H.、Syaifoel, Kian、Rugers, Thomas、Kouwenhoven, Kevin、Coppens, Tonny、Thoen, David J.、Baselmans, Jochem J. A.、de Visser, Pieter J.、[主論文の対象版](https://arxiv.org/abs/2612.34893v1) [Fig. 4, p. 9](https://arxiv.org/pdf/2612.34893v1#page=9)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図2　（a）破線で囲んだ区画に準粒子が広がる。細線の全長をほぼ一定に保ち、障壁の間隔を変えて区画の体積を調整した。（b）は波長402 nmでの測定、（c）は計算で、区画が小さいほど初期の減衰が速い。
+
+<!-- original-fig4 p.9 https://arxiv.org/pdf/2612.34893v1#page=9 https://creativecommons.org/licenses/by/4.0/ -->
 
 著者らは、この違いが空間的な密度の偏りを無視したために生じた可能性も検討した。光子が吸収された直後、準粒子は吸収点の近くに集中している。120 mKで点状の励起が100 µmにわたって広がる時間の見積もりは、アルミニウムの約2 µsに対してβ-Taでは約240 µsだった。薄膜全体の平均密度が低くても、吸収点付近では自己再結合が無視できないかもしれない。
 
@@ -97,7 +101,9 @@ de Rooijらの[β-Taを用いた非平衡準粒子の測定](https://arxiv.org/a
 
 ![準粒子の局在と再結合がもたらす二段階の減衰](figures/2612.34893/original-fig5.png)
 
-図3　（a）はエネルギー緩和で局在して再結合する経路、（b）は局在した準粒子がフォノンを吸収してから再結合する経路を示す。（c）の急速な初期減衰と緩やかな尾部に対応する。　de Rooij, Steven A. H.、Syaifoel, Kian、Rugers, Thomas、Kouwenhoven, Kevin、Coppens, Tonny、Thoen, David J.、Baselmans, Jochem J. A.、de Visser, Pieter J.、[主論文の対象版](https://arxiv.org/abs/2612.34893v1) [Fig. 5, p. 11](https://arxiv.org/pdf/2612.34893v1#page=11)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図3　（a）準粒子がフォノンを放出してエネルギーを失うと、動ける範囲が狭まり再結合が速くなる。（b）局在した準粒子はフォノンを吸収した後に再結合する。（c）で初期の急な減衰と緩やかな尾部を比較できる。
+
+<!-- original-fig5 p.11 https://arxiv.org/pdf/2612.34893v1#page=11 https://creativecommons.org/licenses/by/4.0/ -->
 
 数値を詳しく見ると、局在の成立には未解決の点もある。[エネルギー緩和後の状態の見積もり](https://arxiv.org/abs/2612.34893)では、$1.18\Delta_0$の準粒子が一度フォノンを放出した後の平均エネルギーは$1.03\Delta_0$である。基準ギャップとの差は$0.03\Delta_0$残る。一方、同じ薄膜について著者らが先に評価した乱れによる状態密度の変化のエネルギー尺度は$0.0014\Delta_0$だった。平均エネルギーと局所的な状態の広がりは異なる量であり、約8 µsという一致から、放出直後に何割が局在するかまでは決まらない。
 

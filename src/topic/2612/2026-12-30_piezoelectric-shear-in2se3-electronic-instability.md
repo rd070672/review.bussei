@@ -17,7 +17,9 @@
 
 ![In₂Se₃の積層構造と分極反転](figures/2612.44433/original-fig1.png)
 
-図1　（a）は断面、（b）は面内から見た原子配列である。（c）の素子に面直方向の電場を加えたときの分極応答を（d）〜（f）に示す。面内方向に電場を加える図2の実験と区別してほしい。　Ghosh, Jishnu、De, Binoy Krishna、Parate, Shubham、Patra, Anshuman、Basak, Arup、Agarwal, Shreyas、Dey, Vivek、Mukhopadhyay, Krishnendu、Agarwal, Abhinav、Gupta, Gopesh Kumar、Watanabe, Kenji、Taniguchi, Takashi、Agarwal, Ritesh、Nath, Digbijoy、Nukala, Pavan、[主論文の対象版](https://arxiv.org/abs/2612.44433v1) [Fig. 1, p. 22](https://arxiv.org/pdf/2612.44433v1#page=22)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図1　In₂Se₃を（a）断面と（b）層に垂直な方向から観察した原子像。（c）の素子に面直電場を加え、（d）分極の履歴、（e）圧電応答の振幅と位相、（f）面外変位を測定した。
+
+<!-- original-fig1 p.22 https://arxiv.org/pdf/2612.44433v1#page=22 https://creativecommons.org/licenses/by/4.0/ -->
 
 ## 2. 電流を抑えるのは電荷か格子の変形か
 
@@ -47,7 +49,9 @@ In₂Se₃で必要だったのは、電流が減る電場を特定し、そこ�
 
 ![面外変位から見積もったせん断ひずみと電流](figures/2612.44433/original-fig3.png)
 
-図2　（a）の面外変位と（b）の計算を（c）で位置ごとに比較する。（d）はゲート電圧0 Vでの電流と固有せん断ひずみで、二つの極大にはわずかなずれがある。　Ghosh, Jishnu、De, Binoy Krishna、Parate, Shubham、Patra, Anshuman、Basak, Arup、Agarwal, Shreyas、Dey, Vivek、Mukhopadhyay, Krishnendu、Agarwal, Abhinav、Gupta, Gopesh Kumar、Watanabe, Kenji、Taniguchi, Takashi、Agarwal, Ritesh、Nath, Digbijoy、Nukala, Pavan、[主論文の対象版](https://arxiv.org/abs/2612.44433v1) [Fig. 3, p. 24](https://arxiv.org/pdf/2612.44433v1#page=24)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図2　（a）面内電圧を変えて測定した面外変位と（b）シミュレーションによる変位を、（c）で位置ごとに照合する。（d）ゲート電圧0 Vで、電流と固有せん断ひずみが極大になるドレイン電圧はわずかに異なる。
+
+<!-- original-fig3 p.24 https://arxiv.org/pdf/2612.44433v1#page=24 https://creativecommons.org/licenses/by/4.0/ -->
 
 転移前のα相で得た有効圧電せん断係数は約2800 pm/Vに達する。一方、別の積層型コンデンサーで測った厚さ方向の係数は26 pm/Vだった。変形の方向によって応答が二桁も異なる点が際立つ。
 
@@ -57,7 +61,9 @@ In₂Se₃で必要だったのは、電流が減る電場を特定し、そこ�
 
 ![電流の減少とラマン散乱に現れる相変化](figures/2612.44433/original-fig2.png)
 
-図3　（c）の電流が減少する領域に着目する。（e）の1.5 Vと6 Vのスペクトルを比べると、6 Vでは赤い矢印の位置にβ′相のピークが現れる。（f）下段ではα相に対するβ′相の信号強度比を追える。　Ghosh, Jishnu、De, Binoy Krishna、Parate, Shubham、Patra, Anshuman、Basak, Arup、Agarwal, Shreyas、Dey, Vivek、Mukhopadhyay, Krishnendu、Agarwal, Abhinav、Gupta, Gopesh Kumar、Watanabe, Kenji、Taniguchi, Takashi、Agarwal, Ritesh、Nath, Digbijoy、Nukala, Pavan、[主論文の対象版](https://arxiv.org/abs/2612.44433v1) [Fig. 2, p. 23](https://arxiv.org/pdf/2612.44433v1#page=23)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図3　（c）ではドレイン電圧を上げても電流が減る領域がある。（e）で1.5 Vと6 Vのラマンスペクトルを比べると、6 Vでは赤い矢印の位置にβ′相のピークが現れる。（f）下段はα相に対するβ′相のピーク強度比を示す。
+
+<!-- original-fig2 p.23 https://arxiv.org/pdf/2612.44433v1#page=23 https://creativecommons.org/licenses/by/4.0/ -->
 
 ひずみの極大は6.2 kV/cmで、分光による新相の検出と近い。ただし、[測定光の有無を比べた電流測定](https://arxiv.org/abs/2612.44433)では、波長473 nm、出力0.5 mWの光で極大が高電圧側へ動いた。振動計の光は532 nmである。[多層硫化スズの光励起実験](https://arxiv.org/abs/2602.09275)では、光で生じた電子状態の変化が圧電効果による収縮を上回り、分極軸が伸びた。In₂Se₃でも照射条件をそろえない限り、二つの開始電場の差を転移の順序に読み替えられない。
 

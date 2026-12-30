@@ -6,10 +6,11 @@
   - main-area: Devices and Functional Materials
   - sub-area: Phase Transitions; Nonequilibrium and Dynamic Response; Thin Films and Interfaces
   - method-tag: Machine Learning; Molecular Dynamics
-- **注目論文**: [Anisotropic Crystallization Kinetics and Interfacial Dynamics of Phase-Change Material Sb2S3 from Machine Learning Force Field Simulations](https://arxiv.org/abs/2605.20785) (arXiv:2605.20785)
+- **注目論文**: [Anisotropic Crystallization Kinetics and Interfacial Dynamics of Phase-Change Material Sb2S3 from Machine Learning Force Field Simulations](https://arxiv.org/abs/2605.20785v2) (arXiv:2605.20785)
 - DOI（arXiv版）　[10.48550/arXiv.2605.20785](https://doi.org/10.48550/arXiv.2605.20785)
 - DOI（掲載誌）　[10.1039/D6MA01400C](https://doi.org/10.1039/D6MA01400C)
 - ライセンス（[arXiv:2605.20785v2](https://arxiv.org/abs/2605.20785v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 著者：Chakraborty, Souvik、Li, Wen-Qing、Liu, Yun
 - **参照論文数**: 7本
 - **この記事の中心的な問い**: Sb2S3 の結晶化はなぜ異方的か、界面律速という特性はデバイス設計にどのような意味を持つか、そして機械学習力場は相変化材料研究をどこまで変えるか。
 
@@ -65,7 +66,9 @@ $$u(T) \propto D(T) \left[1 - \exp\!\left(-\frac{\Delta G}{k_B T}\right)\right]$
 
 ![訓練データのエネルギーと力の比較、原子配置および構造の評価。](figures/2605.20785/source-2-fig1.png)
 
-原論文の図1　訓練データのエネルギーと力の比較、原子配置および構造の評価。　Chakraborty, Souvik、Li, Wen-Qing、Liu, Yun、[arXiv:2605.20785v2](https://arxiv.org/abs/2605.20785v2)、[Fig. 1（PDF 4ページ）](https://arxiv.org/pdf/2605.20785v2#page=4)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
+原論文の図1　訓練データのエネルギーと力の比較、原子配置および構造の評価。
+
+<!-- original-fig1 p.4 https://arxiv.org/pdf/2605.20785v2#page=4 https://creativecommons.org/licenses/by/4.0/ -->
 
 ### 他の相変化材料との比較
 

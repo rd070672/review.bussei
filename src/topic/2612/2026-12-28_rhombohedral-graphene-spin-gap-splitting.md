@@ -21,7 +21,9 @@
 
 ![五層グラフェンの絶縁状態と光電流スペクトル](figures/2612.35851/original-fig2.png)
 
-図1　素子1の（a）は光学像、（b）は菱面体積層の模式図である。（d）で絶縁状態を確認し、（e）の黒線と赤線でピーク付近の形状を比べる。（f）と（g）は温度依存性を示す。　Kim, Dasol、Seo, Junseok、Li, Jiangxu、Lu, Zhengguang、Han, Tonghang、Yao, Yuxuan、Xu, Wei、Aronson, Samuel H.、Yang, Jixiang、Ye, Shenyong、Butler, Jackson P.、Watanabe, Kenji、Taniguchi, Takashi、Homes, Christopher、Carr, G. L.、Liu, Zhenxian、Ashoori, Raymond、Zhang, Fan、Ju, Long、[主論文の対象版](https://arxiv.org/abs/2612.35851v1) [Fig. 2, p. 8](https://arxiv.org/pdf/2612.35851v1#page=8)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図1　（a）は素子1の光学像、（b）は菱面体積層の模式図。（d）では変位場がゼロ付近で抵抗が極大になる。（e）の黒線と赤線は異なる変位場での光電流を示し、（f）（g）ではそれぞれのピークの温度依存性を比較できる。
+
+<!-- original-fig2 p.8 https://arxiv.org/pdf/2612.35851v1#page=8 https://creativecommons.org/licenses/by/4.0/ -->
 
 [五層の放射光光電流分光](https://arxiv.org/abs/2612.35851)で興味深いのは、図1（e）のように、電場の異なる二条件でピークの位置がほぼ重なることである。一方には幅広い応答があり、もう一方には鋭い吸収の立ち上がりがある。ピークがどこにあるかに加え、その形と動きが電子の配置を調べる手掛かりになる。
 
@@ -71,7 +73,9 @@ Kimらの[五層グラフェンの分光研究](https://arxiv.org/abs/2612.35851
 
 ![放射光による赤外光電流分光と光源の比較](figures/2612.35851/original-fig1.png)
 
-図2　（a）は放射光を使った測定系である。（b）の黒線は熱光源、赤線は放射光で得たスペクトルを示す。低エネルギー側で雑音の違いが大きい。　Kim, Dasol、Seo, Junseok、Li, Jiangxu、Lu, Zhengguang、Han, Tonghang、Yao, Yuxuan、Xu, Wei、Aronson, Samuel H.、Yang, Jixiang、Ye, Shenyong、Butler, Jackson P.、Watanabe, Kenji、Taniguchi, Takashi、Homes, Christopher、Carr, G. L.、Liu, Zhenxian、Ashoori, Raymond、Zhang, Fan、Ju, Long、[主論文の対象版](https://arxiv.org/abs/2612.35851v1) [Fig. 1, p. 5](https://arxiv.org/pdf/2612.35851v1#page=5)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図2　（a）は放射光を使った測定系である。（b）の黒線は熱光源、赤線は放射光で得たスペクトルを示す。低エネルギー側で雑音の違いが大きい。
+
+<!-- original-fig1 p.5 https://arxiv.org/pdf/2612.35851v1#page=5 https://creativecommons.org/licenses/by/4.0/ -->
 
 独立な雑音を平均すると、信号対雑音比は測定時間の平方根に比例する。この条件なら、同じ精度に達する時間の比は35の二乗、約1225倍に相当する。[五層素子2での連続測定の比較](https://arxiv.org/abs/2612.35851)でも、同じ条件で続けて測った二つのスペクトルの比を取り、30～40 meVのばらつきから約40倍の信号対雑音比の改善を得た。光源の違いによる改善を別の試料と評価方法でも確認した点が重要である。
 
@@ -109,7 +113,9 @@ Kimらの[五層グラフェンの分光研究](https://arxiv.org/abs/2612.35851
 
 ![電気変位場に対する二つの遷移エネルギーの変化](figures/2612.35851/original-fig3.png)
 
-図3　素子2のスペクトル（a、b）から抽出した遷移エネルギーを（d）に示す。（c）の白い破線と（d）の黒と赤の点を追うと、低電場側で二つの枝が離れる。　Kim, Dasol、Seo, Junseok、Li, Jiangxu、Lu, Zhengguang、Han, Tonghang、Yao, Yuxuan、Xu, Wei、Aronson, Samuel H.、Yang, Jixiang、Ye, Shenyong、Butler, Jackson P.、Watanabe, Kenji、Taniguchi, Takashi、Homes, Christopher、Carr, G. L.、Liu, Zhenxian、Ashoori, Raymond、Zhang, Fan、Ju, Long、[主論文の対象版](https://arxiv.org/abs/2612.35851v1) [Fig. 3, p. 10](https://arxiv.org/pdf/2612.35851v1#page=10)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図3　（a）（b）は素子2の光電流スペクトルで、四角と丸は二つの遷移のピークを示す。（c）下段の白い破線と（d）の黒と赤の点をたどると、弱い変位場で二つの遷移エネルギーが離れていく。
+
+<!-- original-fig3 p.10 https://arxiv.org/pdf/2612.35851v1#page=10 https://creativecommons.org/licenses/by/4.0/ -->
 
 高い枝が肩として見える以上、解析で作られた特徴ではないかという疑問も残る。[規格化の参照条件を変更した検証](https://arxiv.org/abs/2612.35851)では、参照スペクトルを0.242、0.253、0.094 V/nmの三条件に替えている。参照側に対象と似た共鳴があると、割り算によって一部の信号が消える。それでもゼロ電場近くの共鳴と有限電場での二枝は三条件で再現された。正負の場と2個の素子で再現した点も、特定の参照スペクトルに起因する説明を弱める。
 
@@ -143,7 +149,9 @@ Kimらの[五層グラフェンの分光研究](https://arxiv.org/abs/2612.35851
 
 ![層反強磁性と層偏極状態の光学遷移](figures/2612.35851/original-fig4.png)
 
-図4　（a）は層とスピンの配置、（b）は光学応答の計算結果を示す。（c）では、最外層間の電位エネルギー差を増すと、スピンごとの遷移が一度分かれ、層偏極状態で再び重なる。　Kim, Dasol、Seo, Junseok、Li, Jiangxu、Lu, Zhengguang、Han, Tonghang、Yao, Yuxuan、Xu, Wei、Aronson, Samuel H.、Yang, Jixiang、Ye, Shenyong、Butler, Jackson P.、Watanabe, Kenji、Taniguchi, Takashi、Homes, Christopher、Carr, G. L.、Liu, Zhenxian、Ashoori, Raymond、Zhang, Fan、Ju, Long、[主論文の対象版](https://arxiv.org/abs/2612.35851v1) [Fig. 4, p. 13](https://arxiv.org/pdf/2612.35851v1#page=13)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
+図4　（a）は層とスピンの配置、（b）は光学応答の計算結果を示す。（c）では、最外層間の電位エネルギー差を増すと、スピンごとの遷移が一度分かれ、層偏極状態で再び重なる。
+
+<!-- original-fig4 p.13 https://arxiv.org/pdf/2612.35851v1#page=13 https://creativecommons.org/licenses/by/4.0/ -->
 
 この仕組みを、谷の中心で上下の層の混ざりを無視した最小模型で考えよう。相互作用が自発的に作る層間のエネルギー差の大きさを $G$、外部から付け加える層間のエネルギー差を $u$ とする。層反強磁性では自発的な差の符号がスピンごとに逆になる。同じ外部電位差を加えた後の二つの遷移エネルギーは、次のように表せる。
 
