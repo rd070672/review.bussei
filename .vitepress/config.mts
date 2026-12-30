@@ -12,7 +12,7 @@ import dates from './theme/dates.json'
 import published from './published.json'
 import { fileURLToPath, URL } from 'node:url'
 import { defineConfig } from 'vitepress'
-import { fields, renderArticle, siteOrigin } from './fields.mjs'
+import { articleFields, fields, renderArticle, siteOrigin } from './fields.mjs'
 import { addResearchLinks } from './research.mjs'
 import { groupHomeArticles } from './home-articles.mjs'
 import { addRelated, relatedArticles } from './related.mjs'
@@ -66,7 +66,10 @@ export default defineConfig(withEnglish({
     originalUpdate(page, dates.updated[page.relativePath])
     if (/^(topic|focus)\//.test(page.relativePath)) {
       page.frontmatter.lastUpdated = false
-      const first = published[page.relativePath.replace(/\.md$/, '')]
+      const slug = page.relativePath.replace(/\.md$/, '')
+      const [field] = articleFields(slug)
+      page.frontmatter.parents = [{ text: field.name, link: '/fields/' + field.id }]
+      const first = published[slug]
       if (page.lastUpdated) {
         const updated = new Date(page.lastUpdated + 9 * 3600000).toISOString().slice(0,10)
         if (!first || updated > first) page.frontmatter.reviewUpdated = updated
@@ -153,6 +156,7 @@ export default defineConfig(withEnglish({
 
       { text: '2026年12月', collapsed: false, items: [
         { text: '2026-12-31', collapsed: false, items: [
+          { text: "アモルファスシリコンはなぜ加圧で軟らかくなるのか――四面体の乱れがつながるまで", link: '/topic/2612/2026-12-31_amorphous-silicon-pressure-percolation' },
           { text: "乱れた平坦バンドで電子対の流れを決める最小量子計量", link: '/topic/2612/2026-12-31_minimal-quantum-metric-disordered-flat-bands' },
         ]},
         { text: '2026-12-30', collapsed: false, items: [

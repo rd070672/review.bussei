@@ -70,10 +70,10 @@ const related = computed(() => links[slug.value.replace(/^\/en\//, '/').replace(
     </nav>
     <small>© 2026– Bussei.jp. All rights reserved.</small>
   </footer>
-  <nav v-else-if="area==='trail'" class="bussei-trail" aria-label="パンくず">
+  <nav v-else-if="area==='trail'" class="bussei-trail" :aria-label="locale?'Breadcrumb':'パンくず'">
     <a href="https://bussei.jp/">Bussei.jp</a>
-    <template v-if="current!=='Bussei'"> / <a href="/">{{ current }}</a></template>
-    / {{ page.title }}
+    <a v-if="current!=='Bussei'" href="/">{{ current }}</a>
+    <a v-for="{link,text} in frontmatter.parents" :key="link" :href="link">{{ text }}</a>
   </nav>
   <section v-else-if="area==='related' && related.length" class="bussei-related" aria-label="関連コンテンツ">
     <a v-for="[section,title,url] of related" :key="url" :href="url">

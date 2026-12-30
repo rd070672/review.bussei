@@ -44,17 +44,28 @@
 :root.dark .bussei-strip > div > a, :root.dark #bussei-menu > a {
   color:var(--vp-c-text-1);
 }
-.bussei-strip > div > a:is(:hover,[aria-current="page"]),
-#bussei-menu > a:is(:hover,[aria-current="page"]) {
+.bussei-strip > div > a:is(:hover,:focus-visible,[aria-current="page"]),
+#bussei-menu > a:is(:hover,:focus-visible,[aria-current="page"]) {
   color:color-mix(in srgb,var(--site-accent, var(--accent)) 85%,#101923);
 }
-:root.dark .bussei-strip > div > a:is(:hover,[aria-current="page"]),
-:root.dark #bussei-menu > a:is(:hover,[aria-current="page"]) {
+:root.dark .bussei-strip > div > a:is(:hover,:focus-visible,[aria-current="page"]),
+:root.dark #bussei-menu > a:is(:hover,:focus-visible,[aria-current="page"]) {
   color:color-mix(in srgb,var(--site-accent, var(--accent)) 40%,#fff);
 }
 .bussei-strip > div > a { display:flex; height:100%; align-items:center; gap:6px; font-weight:600 }
 .bussei-strip > div > a:first-child { letter-spacing:-.04em; font-weight:750; margin-right:8px }
-.bussei-trail { font-size:12px; line-height:1.7; color:var(--vp-c-text-2); margin:0 0 18px; overflow-wrap:anywhere }
+.bussei-trail {
+  display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 0;
+  font-size:14px; line-height:1.7; margin:0 0 16px; overflow-wrap:anywhere;
+}
+.bussei-trail a { font-weight:600 }
+.bussei-trail a + a::before { content:"/"; margin-inline:12px; color:var(--vp-c-text-2); font-weight:400 }
+.bussei-trail a:is(:hover,:focus-visible) { text-decoration:underline; text-underline-offset:3px }
+.VPPage > .bussei-trail, .VPHome > .bussei-trail { width:var(--series-width); margin:20px auto 0 }
+@media(max-width:767px) {
+  .bussei-trail { font-size:13px }
+  .bussei-trail a + a::before { margin-inline:8px }
+}
 .bussei-trail a,.bussei-related strong,.bussei-missing a { color:var(--vp-c-brand-1) }
 .bussei-related { width:var(--series-width); margin:24px auto; display:grid; gap:10px }
 .bussei-related a { display:flex; gap:12px; padding:14px 16px; font-size:14px; border:1px solid var(--vp-c-divider); border-radius:12px }

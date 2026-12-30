@@ -696,6 +696,12 @@
   "topic/2612/2026-12-18_hydrogen-scattering-from-tungsten-surfaces"
  ],
  [
+  "ポリアモルフィズム",
+  "Polyamorphism",
+  "同じ化学組成の物質が、局所構造や密度の異なる複数の非晶質相をとる現象。",
+  "topic/2612/2026-12-31_amorphous-silicon-pressure-percolation"
+ ],
+ [
   "ボルン有効電荷",
   "Born effective charge",
   "結晶中の原子を少し動かしたとき、分極がどれだけ変わるかを単位胞体積を掛けて表す量。",
@@ -1506,6 +1512,12 @@
   "topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy"
  ],
  [
+  "四面体秩序度",
+  "Tetrahedral order parameter",
+  "中心原子から四つの最近接原子に向かう結合の角度が、理想的な正四面体配置にどれほど近いかを表す指標。",
+  "topic/2612/2026-12-31_amorphous-silicon-pressure-percolation"
+ ],
+ [
   "時間反転対称性",
   "Time-reversal symmetry",
   "時間の向きを反転し、運動量やスピンなども対応して変換したときに運動法則が不変に保たれる性質。",
@@ -1836,6 +1848,12 @@
   "topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy"
  ],
  [
+  "相関長",
+  "Correlation length",
+  "物理量の空間的な相関が距離とともに減衰する尺度を表す長さ。",
+  "topic/2612/2026-12-31_amorphous-silicon-pressure-percolation"
+ ],
+ [
   "相似変換",
   "Similarity transformation",
   "正方行列の左から可逆行列を、右からその逆行列を掛けて固有値を保つ変換である。",
@@ -1876,6 +1894,12 @@
   "Polymorph",
   "同じ化学組成で結晶構造が異なる固体。",
   "topic/2612/2026-12-16_chiral-boron-phosphide-nonlinear-optics"
+ ],
+ [
+  "体積弾性率",
+  "Bulk modulus",
+  "等方的な圧力の微小な増分を、それに伴う体積の相対的な減少量で割った弾性率。",
+  "topic/2612/2026-12-31_amorphous-silicon-pressure-percolation"
  ],
  [
   "対数時計",
@@ -2338,6 +2362,12 @@
   "Added noise",
   "入力の揺らぎを理想的に変換した成分に加わる余分な揺らぎをいう。",
   "topic/2612/2026-12-21_single-electron-squeezing-and-upconversion"
+ ],
+ [
+  "負の熱膨張",
+  "Negative thermal expansion",
+  "一定圧力下で温度の上昇に伴い、物質の体積または特定方向の長さが減少する現象。",
+  "topic/2612/2026-12-31_amorphous-silicon-pressure-percolation"
  ],
  [
   "負性微分抵抗",

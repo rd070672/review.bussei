@@ -22,6 +22,7 @@ hero:
 ## トピック記事
 
 ### 2026年12月31日更新
+- [アモルファスシリコンはなぜ加圧で軟らかくなるのか――四面体の乱れがつながるまで](topic/2612/2026-12-31_amorphous-silicon-pressure-percolation)
 - [乱れた平坦バンドで電子対の流れを決める最小量子計量](topic/2612/2026-12-31_minimal-quantum-metric-disordered-flat-bands)
 
 ### 2026年12月30日更新
