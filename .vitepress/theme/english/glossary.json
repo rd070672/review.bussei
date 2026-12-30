@@ -498,6 +498,12 @@
   "topic/2612/2026-12-26_hybridization-planckian-metallicity-cecoin5"
  ],
  [
+  "ドリュード重み",
+  "Drude weight",
+  "電気伝導度の実部に現れるゼロ周波数のデルタ関数の強度を表す量。",
+  "topic/2612/2026-12-31_minimal-quantum-metric-disordered-flat-bands"
+ ],
+ [
   "ネールベクトル",
   "Néel vector",
   "二つの副格子の磁化の差で定義する秩序の向きと大きさ。",
@@ -916,6 +922,12 @@
   "Anisotropic van der Waals interaction",
   "電気双極子の量子揺らぎの相関に由来する分散相互作用のうち、粒子の配向や粒子間軸の向きに依存する成分。",
   "topic/2612/2026-12-21_dysprosium-halo-states-feshbach-resonances"
+ ],
+ [
+  "一様対形成条件",
+  "Uniform pairing condition",
+  "対象とする平坦バンドへの直交射影演算子の対角成分が、実空間のすべての対象格子点と軌道で共通の正の値をとる条件。",
+  "topic/2612/2026-12-31_minimal-quantum-metric-disordered-flat-bands"
  ],
  [
   "隠れた角運動量",
@@ -1606,6 +1618,12 @@
   "Mapped Fourier grid method",
   "座標変換により物理空間の不等間隔格子を計算空間の等間隔格子に写し、フーリエ基底を用いて量子力学の固有値問題を解く数値計算法。",
   "topic/2612/2026-12-21_dysprosium-halo-states-feshbach-resonances"
+ ],
+ [
+  "射影演算子",
+  "Projection operator",
+  "指定した部分空間への成分を取り出し、繰り返し作用させても結果が変わらない線形演算子。",
+  "topic/2612/2026-12-31_minimal-quantum-metric-disordered-flat-bands"
  ],
  [
   "若返り",

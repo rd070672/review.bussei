@@ -1488,5 +1488,8 @@
   "レプリカ": "Replica",
   "レプリカ対称性の破れ": "Replica symmetry breaking",
   "熱力学極限": "Thermodynamic limit",
-  "その他のサイトと設定": "More sites and settings"
+  "その他のサイトと設定": "More sites and settings",
+  "ドリュード重み": "Drude weight",
+  "一様対形成条件": "Uniform pairing condition",
+  "射影演算子": "Projection operator"
 }

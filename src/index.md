@@ -21,6 +21,9 @@ hero:
 
 ## トピック記事
 
+### 2026年12月31日更新
+- [乱れた平坦バンドで電子対の流れを決める最小量子計量](topic/2612/2026-12-31_minimal-quantum-metric-disordered-flat-bands)
+
 ### 2026年12月30日更新
 - [長距離相互作用はなぜスピングラス秩序を支えられるのか](topic/2612/2026-12-30_long-range-ising-spin-glass-order)
 - [位相を保存する雑音のもとでも二次元XY模型の長距離秩序はなぜ消えるのか](topic/2612/2026-12-30_phase-slips-destroy-xy-order)

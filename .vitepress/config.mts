@@ -152,6 +152,9 @@ export default defineConfig(withEnglish({
     sidebar: [
 
       { text: '2026年12月', collapsed: false, items: [
+        { text: '2026-12-31', collapsed: false, items: [
+          { text: "乱れた平坦バンドで電子対の流れを決める最小量子計量", link: '/topic/2612/2026-12-31_minimal-quantum-metric-disordered-flat-bands' },
+        ]},
         { text: '2026-12-30', collapsed: false, items: [
           { text: "長距離相互作用はなぜスピングラス秩序を支えられるのか", link: '/topic/2612/2026-12-30_long-range-ising-spin-glass-order' },
           { text: "位相を保存する雑音のもとでも二次元XY模型の長距離秩序はなぜ消えるのか", link: '/topic/2612/2026-12-30_phase-slips-destroy-xy-order' },
