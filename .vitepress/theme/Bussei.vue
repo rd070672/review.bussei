@@ -21,9 +21,12 @@ const switchPath = computed(() => {
 function switchLanguage(event) {
   if (event.currentTarget) event.currentTarget.href = switchPath.value + location.search + location.hash
 }
-const sites = ['Bussei','Review','Notes','Tools','Data & AI','LLM']
+const primary = ['Bussei','Features','Review','Notes','Tools']
+const more = ['Data & AI','LLM','Jobs','Statics']
+const sites = [...primary, ...more]
 const current = computed(() => site.value.title.split(' |')[0].replace(/^Bussei\.jp$/, 'Bussei'))
-const address = name => 'https://' + (name === 'Bussei' ? '' : (name==='Data & AI'?'ai':name.toLowerCase())+'.') + 'bussei.jp/'
+const section = computed(() => current.value === 'Bussei' && /^(?:en\/)?features\//.test(page.value.relativePath) ? 'Features' : current.value)
+const address = name => name === 'Features' ? (current.value === 'Bussei' ? '/features/' : 'https://bussei.jp/features/') : 'https://' + (name === 'Bussei' ? '' : (name==='Data & AI'?'ai':name.toLowerCase())+'.') + 'bussei.jp/'
 const slug = computed(() => frontmatter.value.articleLink || '/' + page.value.relativePath.replace(/^tool-/, 'tools/').replace(/\.md$/, ''))
 const actions = { Notes:'原理を学ぶ', Review:'論文を読む', Tools:'計算する', AI:'データを調べる' }
 const related = computed(() => links[slug.value.replace(/^\/en\//, '/').replace(/\/index$/, '')] || [])
@@ -31,24 +34,28 @@ const related = computed(() => links[slug.value.replace(/^\/en\//, '/').replace(
 <template>
   <nav v-if="area==='top'" class="bussei-strip" aria-label="Bussei サイト一覧">
     <div>
-      <a v-for="name in sites" :key="name" :href="address(name)" :aria-current="name===current?'site':undefined">
-        <img v-if="name==='Bussei'" width="24" height="24" src="/bussei.svg" alt=""><span v-if="name==='Data & AI'"><span class="ai-prefix">Data &amp; </span>AI</span><template v-else>{{ name==='Bussei'?'Bussei.jp':name }}</template>
+      <a v-for="name in primary" :key="name" :href="address(name)" :aria-current="name===section?'page':undefined">
+        <img v-if="name==='Bussei'" width="24" height="24" src="/bussei.svg" alt=""><span>{{ name==='Bussei'?'Bussei.jp':name }}</span>
       </a>
-      <span class="bussei-controls">
-        <span class="bussei-language" translate="no">
-          <span v-if="!switchPath" class="unavailable" title="この記事は日本語のみです">JP | <span>EN 未翻訳</span></span>
-          <a v-else :href="switchPath" target="_self" :hreflang="locale?'ja':'en'" :aria-label="locale?'日本語':'English'" @click="switchLanguage">
-            <span :class="{active:!locale}">JP</span><span aria-hidden="true"> | </span><span :class="{active:locale}">EN</span>
-          </a>
+      <button type="button" class="bussei-more" popovertarget="bussei-menu" :aria-label="locale?'More sites and settings':'その他のサイトと設定'">•••</button>
+      <div id="bussei-menu" popover="auto">
+        <a v-for="name in more" :key="name" :href="address(name)" :aria-current="name===section?'page':undefined">{{ name }}</a>
+        <span class="bussei-controls">
+          <span class="bussei-language" translate="no">
+            <span v-if="!switchPath" class="unavailable" title="この記事は日本語のみです">JP | <span>EN 未翻訳</span></span>
+            <a v-else :href="switchPath" target="_self" :hreflang="locale?'ja':'en'" :aria-label="locale?'日本語':'English'" @click="switchLanguage">
+              <span :class="{active:!locale}">JP</span><span aria-hidden="true"> | </span><span :class="{active:locale}">EN</span>
+            </a>
+          </span>
+          <button type="button" role="switch" :aria-label="locale?'Dark mode':'ダークモード'" :aria-checked="darkActive"
+            :title="locale ? (darkActive?'Switch to light mode':'Switch to dark mode') : (darkActive?'ライトモードに切り替え':'ダークモードに切り替え')"
+            @click="isDark = !isDark">
+            <span class="bussei-slider"><span><i class="vpi-sun" /><i class="vpi-moon" /></span></span>
+          </button>
+          <VPSocialLink v-for="item in theme.busseiLinks" :key="item.icon" v-bind="item"
+            :aria-label="item.icon === 'x' ? 'X（@antimeron）' : 'GitHub（' + current + '）'" />
         </span>
-        <button type="button" role="switch" :aria-label="locale?'Dark mode':'ダークモード'" :aria-checked="darkActive"
-          :title="locale ? (darkActive?'Switch to light mode':'Switch to dark mode') : (darkActive?'ライトモードに切り替え':'ダークモードに切り替え')"
-          @click="isDark = !isDark">
-          <span class="bussei-slider"><span><i class="vpi-sun" /><i class="vpi-moon" /></span></span>
-        </button>
-        <VPSocialLink v-for="item in theme.busseiLinks" :key="item.icon" v-bind="item"
-          :aria-label="item.icon === 'x' ? 'X（@antimeron）' : 'GitHub（' + current + '）'" />
-      </span>
+      </div>
     </div>
   </nav>
   <footer v-else-if="area==='footer'" class="site-links">
@@ -61,8 +68,6 @@ const related = computed(() => links[slug.value.replace(/^\/en\//, '/').replace(
     </nav>
     <nav aria-label="関連サイト">
       <a v-for="name in sites" :key="name" :href="address(name)">{{ name==='Bussei'?'Bussei.jp':name }}</a>
-      <a href="https://jobs.bussei.jp/">Jobs</a>
-      <a href="https://statics.bussei.jp/">Statics</a>
     </nav>
     <small>© 2026– Bussei.jp. All rights reserved.</small>
   </footer>
