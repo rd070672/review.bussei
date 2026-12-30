@@ -2,6 +2,7 @@
 export function analyticsScript(origin) {
   return String.raw`(function(w,d){
     if (w.location.origin !== ` + JSON.stringify(new URL(origin).origin) + String.raw` || d.getElementById('bussei-gtm')) return;
+    try { if (/(?:^|;\s*)bussei_analytics_exclude=1(?:;|$)/.test(d.cookie)) return; } catch {}
     w.dataLayer = w.dataLayer || [];
     w.dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});
     var tag = d.createElement('script');
@@ -12,15 +13,32 @@ export function analyticsScript(origin) {
 
     const sites={'bussei.jp':'portal','review.bussei.jp':'review','notes.bussei.jp':'notes',
                  'tools.bussei.jp':'tools','ai.bussei.jp':'ai','jobs.bussei.jp':'jobs',
-                 'llm.bussei.jp':'llm','statics.bussei.jp':'statics'};
+                 'features.bussei.jp':'features','llm.bussei.jp':'llm','statics.bussei.jp':'statics'};
     const site=sites[location.hostname];
     function gtag(){w.dataLayer.push(arguments)}
     function emit(name){
-      gtag('event','bs_'+name,{send_to:'G-Z2W81MLMKJ',page_location:location.origin+location.pathname});
+      gtag('event',name.startsWith('event:')?name.slice(6):'bs_'+name,{send_to:'G-Z2W81MLMKJ',page_location:location.origin+location.pathname});
     }
+    const actions=new Set(['simulation_start','simulation_complete','simulation_error','simulation_cancel','simulation_unconverged','file_upload','favorite_add','favorite_remove','preset_select','csv_download','image_download','data_download']);
+    w.addEventListener('bussei:metric',e=>{
+      if(actions.has(e.detail))emit('event:'+e.detail)
+    });
+    let searchTimer, input;
+    function search(){
+      clearTimeout(searchTimer);
+      if(!input||!input.value.trim())return;
+      emit('event:site_search');
+      if(d.querySelector('.VPLocalSearchBox .no-results'))emit('event:search_no_result');
+      input=null;
+    }
+    d.addEventListener('input',e=>{
+      if(!e.isTrusted||e.isComposing||!e.target.matches('#localsearch-input'))return;
+      input=e.target;clearTimeout(searchTimer);searchTimer=setTimeout(search,900)
+    },true);
+    d.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing&&e.target===input)search()},true);
     let path, seen;
     function checkRoute(){
-      if(path!==location.pathname){path=location.pathname;seen=new Set()}
+      if(path!==location.pathname){path=location.pathname;seen=new Set();if(site)emit('view_'+site)}
     }
     checkRoute();
     w.addEventListener('popstate',checkRoute);
@@ -39,8 +57,11 @@ export function analyticsScript(origin) {
       if(!e.isTrusted || !(e.target instanceof Element)) return;
       const el=e.target.closest('a,button,[data-bs-run],[data-bs-export]');
       if(!el) return;
+      if(el.closest('.bussei-language,.language')||el.matches('a[hreflang]'))emit('event:language_switch');
+      if(el.matches('[data-bs-preset],.examples button'))emit('event:preset_select');
       if(el.hasAttribute('download') || el.hasAttribute('data-bs-export')){
         if(isTool(el))once('interact');
+        if(el.hasAttribute('download'))emit('event:'+(/\.csv$/i.test(el.download)?'csv_download':/\.(png|svg|webp|jpg)$/i.test(el.download)?'image_download':'data_download'));
         emit('export');return
       }
       if(el.matches('a[href]')){
@@ -52,8 +73,8 @@ export function analyticsScript(origin) {
           if(dest!==site) emit('to_'+dest);
           else if(url.pathname!==location.pathname) emit('internal');
           else return;
-        } else if(/(^|\.)(amazon\.co\.jp|amazon\.com|amzn\.to|a\.co)$/.test(url.hostname)) emit('book');
-        else if(/(^|\.)(doi\.org|arxiv\.org|pubmed\.ncbi\.nlm\.nih\.gov)$/.test(url.hostname)) emit('paper');
+        } else if(/(^|\.)(amazon\.co\.jp|amazon\.com|amzn\.to|a\.co)$/.test(url.hostname)) emit('event:affiliate_click');
+        else if(/(^|\.)(doi\.org|arxiv\.org|pubmed\.ncbi\.nlm\.nih\.gov)$/.test(url.hostname)) emit('event:paper_click');
         else emit('external');
         emit('link');
       } else if(isTool(el)){
@@ -62,7 +83,7 @@ export function analyticsScript(origin) {
       }
     },true);
     d.addEventListener('change',function(e){
-      if(e.isTrusted && e.target instanceof Element && e.target.matches('input,select,textarea') && isTool(e.target)) once('interact');
+      if(e.isTrusted && e.target instanceof Element && e.target.matches('input,select,textarea') && isTool(e.target)&&e.target.type!=='file'){once('interact');emit('event:parameter_change')}
     },true);
     let scheduled=false;
     w.addEventListener('scroll',function(){

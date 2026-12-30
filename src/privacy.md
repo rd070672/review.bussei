@@ -34,11 +34,13 @@ Amazonのアソシエイトとして、Bussei Reviewは適格販売により収�
 
 ## サイトの配信とアクセス解析
 
-記事やツールの人気度を集計するため、スクロールの到達割合、リンクの種類、ツールの操作・計算開始・保存ボタンの選択を記録します。これらの追加イベントには入力値、ファイル名、計算結果を含めません。集計した順位は 利用統計 で公開する場合があります。
+利用状況を把握するため、ページ表示、スクロール、リンクの種類、計算の開始・完了・中断・未収束・エラー、条件変更、ファイルの読み込み・出力、お気に入り、言語切替、サイト内検索の操作を集計します。独自イベントに入力値、ファイル名、計算結果、検索文字列を含めません。集計した順位を利用統計で公開する場合があります。
+
+[アクセス解析の設定](https://statics.bussei.jp/measurement.html)から、このブラウザでの計測を停止・再開できます。停止の設定は bussei.jp とそのサブドメインで共通の Cookie に最長400日間保存されます。
 
 当サイトの配信には GitHub Pages を利用しています。GitHub はセキュリティのために閲覧者の IP アドレスを記録します。詳しくは [GitHub のプライバシーに関する声明](https://docs.github.com/ja/site-policy/privacy-policies/github-general-privacy-statement)をご覧ください。
 
-Bussei.jp、Review、Notes、Tools、AI では、記事や機能の改善とサイト間の移動の把握に Google アナリティクスを共同で利用しています。Google タグ マネージャーを通じて、閲覧したページの URL、参照元、端末・ブラウザの情報、スクロールやリンクのクリックなどの操作に関する情報が Google に送信されます。集計には Cookie が使われることがあります。
+Bussei.jp、Review、Notes、Tools、AI、Features、Jobs、Statics では、記事や機能の改善とサイト間の移動の把握に Google アナリティクスを共同で利用しています。Google タグ マネージャーを通じて、閲覧したページの URL、参照元、端末・ブラウザの情報、スクロールやリンクのクリックなどの操作に関する情報が Google に送信されます。集計には Cookie が使われることがあります。
 
 詳しくは [Google による情報の利用方法](https://policies.google.com/technologies/partner-sites?hl=ja)をご覧ください。対応ブラウザでは [Google アナリティクス オプトアウト アドオン](https://tools.google.com/dlpage/gaoptout?hl=ja)を利用できます。
 

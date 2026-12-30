@@ -28,6 +28,7 @@ export function useFavorites(refresh: () => void) {
       const firstLike = save && savedAt(slug) === null
       localStorage.setItem(prefix + slug, save ? String(Date.now()) : '0')
       sync()
+      if (!error.value) window.dispatchEvent(new CustomEvent('bussei:metric', { detail: save ? 'favorite_add' : 'favorite_remove' }))
       return firstLike
     } catch {
       error.value = 'お気に入りを変更できませんでした。ブラウザの保存設定や空き容量をご確認ください。'
