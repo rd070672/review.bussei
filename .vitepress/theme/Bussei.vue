@@ -25,8 +25,7 @@ const primary = ['Bussei','Features','Review','Notes','Tools']
 const more = ['Data & AI','LLM','Jobs','Statics']
 const sites = [...primary, ...more]
 const current = computed(() => site.value.title.split(' |')[0].replace(/^Bussei\.jp$/, 'Bussei'))
-const section = computed(() => current.value === 'Bussei' && /^(?:en\/)?features\//.test(page.value.relativePath) ? 'Features' : current.value)
-const address = name => name === 'Features' ? (current.value === 'Bussei' ? '/features/' : 'https://bussei.jp/features/') : 'https://' + (name === 'Bussei' ? '' : (name==='Data & AI'?'ai':name.toLowerCase())+'.') + 'bussei.jp/'
+const address = name => 'https://' + (name === 'Bussei' ? '' : (name==='Data & AI'?'ai':name.toLowerCase())+'.') + 'bussei.jp/'
 const slug = computed(() => frontmatter.value.articleLink || '/' + page.value.relativePath.replace(/^tool-/, 'tools/').replace(/\.md$/, ''))
 const actions = { Notes:'原理を学ぶ', Review:'論文を読む', Tools:'計算する', AI:'データを調べる' }
 const related = computed(() => links[slug.value.replace(/^\/en\//, '/').replace(/\/index$/, '')] || [])
@@ -34,12 +33,12 @@ const related = computed(() => links[slug.value.replace(/^\/en\//, '/').replace(
 <template>
   <nav v-if="area==='top'" class="bussei-strip" aria-label="Bussei サイト一覧">
     <div>
-      <a v-for="name in primary" :key="name" :href="address(name)" :aria-current="name===section?'page':undefined">
+      <a v-for="name in primary" :key="name" :href="address(name)" :aria-current="name===current?'page':undefined">
         <img v-if="name==='Bussei'" width="24" height="24" src="/bussei.svg" alt=""><span>{{ name==='Bussei'?'Bussei.jp':name }}</span>
       </a>
       <button type="button" class="bussei-more" popovertarget="bussei-menu" :aria-label="locale?'More sites and settings':'その他のサイトと設定'">•••</button>
       <div id="bussei-menu" popover="auto">
-        <a v-for="name in more" :key="name" :href="address(name)" :aria-current="name===section?'page':undefined">{{ name }}</a>
+        <a v-for="name in more" :key="name" :href="address(name)" :aria-current="name===current?'page':undefined">{{ name }}</a>
         <span class="bussei-controls">
           <span class="bussei-language" translate="no">
             <span v-if="!switchPath" class="unavailable" title="この記事は日本語のみです">JP | <span>EN 未翻訳</span></span>
