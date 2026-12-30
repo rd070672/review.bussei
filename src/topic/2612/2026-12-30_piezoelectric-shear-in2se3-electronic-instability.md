@@ -13,11 +13,11 @@
 
 電場で分極の向きを切り替えられる強誘電体では、電荷の分布と結晶の形がともに変わり得る。[層状半導体の光誘起変形](https://arxiv.org/abs/2602.09275)や[電荷秩序と格子の時間分解測定](https://arxiv.org/abs/2612.07065)でも、両者を別々に測ることで変形の起源が見えてきた。
 
-図1では、左右の電極間に生じる電場と、レーザーで測る変位の向きに注目したい。[In₂Se₃の電気輸送と振動計測](https://arxiv.org/abs/2612.44433)は、この直交する二つの方向を結ぶ変形に着目した。
+図1（a）の断面で層の向きを確認しよう。以下で扱うせん断の実験では、層に沿って電場を加え、層に垂直な変位をレーザーで測る。[In₂Se₃の電気輸送と振動計測](https://arxiv.org/abs/2612.44433)は、この直交する二つの方向を結ぶ変形に着目した。
 
-![面内電場で電流と面外変位が変わる](figures/2612.44433/overview.svg)
+![In₂Se₃の積層構造と分極反転](figures/2612.44433/original-fig1.png)
 
-図1　正電位のドレインからソースへ向かう面内電場と、レーザーで測る面外変位は直交する。左はα-In₂Se₃の五原子層が隙間を隔てて重なる様子を示す。各層の厚さは実際の寸法比とは異なる。
+図1　（a）は断面、（b）は面内から見た原子配列である。（c）の素子に面直方向の電場を加えたときの分極応答を（d）〜（f）に示す。面内方向に電場を加える図2の実験と区別してほしい。　Ghosh, Jishnu、De, Binoy Krishna、Parate, Shubham、Patra, Anshuman、Basak, Arup、Agarwal, Shreyas、Dey, Vivek、Mukhopadhyay, Krishnendu、Agarwal, Abhinav、Gupta, Gopesh Kumar、Watanabe, Kenji、Taniguchi, Takashi、Agarwal, Ritesh、Nath, Digbijoy、Nukala, Pavan、[主論文の対象版](https://arxiv.org/abs/2612.44433v1) [Fig. 1, p. 22](https://arxiv.org/pdf/2612.44433v1#page=22)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
 
 ## 2. 電流を抑えるのは電荷か格子の変形か
 
@@ -43,21 +43,21 @@ In₂Se₃で必要だったのは、電流が減る電場を特定し、そこ�
 
 決め手となったのが、[圧電せん断の測定と力学解析](https://arxiv.org/abs/2612.44433)である。ゲート電圧を0 Vとし、周波数6 kHzで電極間の面外変位をレーザードップラー振動計で走査した。著者らは電極で両端を固定した板を考え、測定した形状を解析解と有限要素計算に照らして、拘束がなければ生じる固有ひずみを推定した。
 
-図2の左はその推定原理、右は原著の圧電せん断評価の節と変位分布の比較に基づく傾向である。固有ひずみは約5 V、面内電場6.2 kV/cmで約0.46％に達して減少に転じた。暗所の電流極大はその少し手前にある。著者らは差を測定光の影響と解釈した。
+図2（c）で変位分布からひずみを見積もり、（d）で電流と比べる。固有ひずみは約5 V、面内電場6.2 kV/cmで約0.46％に達して減少に転じた。暗所の電流極大はその少し手前にある。著者らは差を測定光の影響と解釈した。
 
-![せん断ひずみと電流は近い電圧で極大になる](figures/2612.44433/innovation.svg)
+![面外変位から見積もったせん断ひずみと電流](figures/2612.44433/original-fig3.png)
 
-図2　左は両端を固定した薄片の理論変位分布。右の矢印はゲート電圧0 Vでの増減を示す。レーザー照射下で推定した固有せん断ひずみは約5 Vで極大となり、暗所の電流はその少し手前で減少に転じる。
+図2　（a）の面外変位と（b）の計算を（c）で位置ごとに比較する。（d）はゲート電圧0 Vでの電流と固有せん断ひずみで、二つの極大にはわずかなずれがある。　Ghosh, Jishnu、De, Binoy Krishna、Parate, Shubham、Patra, Anshuman、Basak, Arup、Agarwal, Shreyas、Dey, Vivek、Mukhopadhyay, Krishnendu、Agarwal, Abhinav、Gupta, Gopesh Kumar、Watanabe, Kenji、Taniguchi, Takashi、Agarwal, Ritesh、Nath, Digbijoy、Nukala, Pavan、[主論文の対象版](https://arxiv.org/abs/2612.44433v1) [Fig. 3, p. 24](https://arxiv.org/pdf/2612.44433v1#page=24)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
 
 転移前のα相で得た有効圧電せん断係数は約2800 pm/Vに達する。一方、別の積層型コンデンサーで測った厚さ方向の係数は26 pm/Vだった。変形の方向によって応答が二桁も異なる点が際立つ。
 
 ## 5. 結晶相の共存は電流の減少をどこまで説明するか
 
-電流の極大は、新しい相が生じ始める目印になるだろうか。[電場下のラマン分光](https://arxiv.org/abs/2612.44433)では、ゲート電圧0 Vで同じ場所を測ると、4.5 V、5.5 kV/cmでβ′相に特徴的な168 cm⁻¹の振動が現れた。図3の下段を見ると、7 V、8.7 kV/cmでもα相の181 cm⁻¹の振動が残る。電流が減る領域でも二つの相が共存するという解釈を支持する。
+電流の極大は、新しい相が生じ始める目印になるだろうか。[電場下のラマン分光](https://arxiv.org/abs/2612.44433)では、ゲート電圧0 Vで同じ場所を測ると、4.5 V、5.5 kV/cmでβ′相に特徴的な168 cm⁻¹の振動が現れた。図3（f）上段でα相のピークを追うと、7 V、8.7 kV/cmでもα相の181 cm⁻¹の振動が残る。電流が減る領域でも二つの相が共存するという解釈を支持する。
 
-![高電場でβ′相の信号が現れてもα相の信号は残る](figures/2612.44433/figure3.svg)
+![電流の減少とラマン散乱に現れる相変化](figures/2612.44433/original-fig2.png)
 
-図3　同じ測定点でのラマン信号を比較した。菱形はβ′相、丸はα相の振動を示し、記号の面積は強度や相分率を表さない。168 cm⁻¹の信号は4.5 Vで現れ、電圧とともに強くなる。7 Vでも181 cm⁻¹の信号が残る。
+図3　（c）の電流が減少する領域に着目する。（e）の1.5 Vと6 Vのスペクトルを比べると、6 Vでは赤い矢印の位置にβ′相のピークが現れる。（f）下段ではα相に対するβ′相の信号強度比を追える。　Ghosh, Jishnu、De, Binoy Krishna、Parate, Shubham、Patra, Anshuman、Basak, Arup、Agarwal, Shreyas、Dey, Vivek、Mukhopadhyay, Krishnendu、Agarwal, Abhinav、Gupta, Gopesh Kumar、Watanabe, Kenji、Taniguchi, Takashi、Agarwal, Ritesh、Nath, Digbijoy、Nukala, Pavan、[主論文の対象版](https://arxiv.org/abs/2612.44433v1) [Fig. 2, p. 23](https://arxiv.org/pdf/2612.44433v1#page=23)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。PDFから図全体を白背景のPNGとして書き出した。
 
 ひずみの極大は6.2 kV/cmで、分光による新相の検出と近い。ただし、[測定光の有無を比べた電流測定](https://arxiv.org/abs/2612.44433)では、波長473 nm、出力0.5 mWの光で極大が高電圧側へ動いた。振動計の光は532 nmである。[多層硫化スズの光励起実験](https://arxiv.org/abs/2602.09275)では、光で生じた電子状態の変化が圧電効果による収縮を上回り、分極軸が伸びた。In₂Se₃でも照射条件をそろえない限り、二つの開始電場の差を転移の順序に読み替えられない。
 
@@ -119,7 +119,7 @@ $$
 u(x)=\frac{\gamma_e x(L-x)(L-2x)}{L^2+12YI/(kGA)}
 $$
 
-これは原著の補足資料にある変位式を因数分解した形である。分子の長さの3乗を分母の長さの2乗で割るので、変位の単位は長さになる。両端と中央で変位がゼロになり、中央を挟んで符号が反転する。図2左の形はこの予測を示す。最大の高さだけでなく、左右の位置ごとの変位を使えば、仮定した固定条件も点検できる。
+これは原著の補足資料にある変位式を因数分解した形である。分子の長さの3乗を分母の長さの2乗で割るので、変位の単位は長さになる。両端と中央で変位がゼロになり、中央を挟んで符号が反転する。図2（c）でこの予測と変位の測定点を比較できる。最大の高さだけでなく、左右の位置ごとの変位を使えば、仮定した固定条件も点検できる。
 
 最後に係数の大きさを確かめよう。2800 pm/Vを一定と仮定し、面内電場1 kV/cmを掛けると、固有ひずみは0.028％になる。同じ比例関係を6.2 kV/cmまで延ばすと約0.17％で、報告された極大の0.46％には届かない。転移前の有効係数と極大値を、原点を通る一本の直線で同時には説明できない。
 
@@ -185,4 +185,4 @@ $$
 6. [Electronically driven ultrafast polarization in charge-ordered ferroelectric YbFe&#36;&#95;2&#36;O&#36;&#95;4&#36;](https://arxiv.org/abs/2612.07065)　電荷秩序と格子変形の時間差を分離した実験から、電子応答と構造応答の因果関係を検証する方法を示す。
 7. [Intrinsic structural instabilities of domain walls driven by gradient couplings: meandering anferrodistortive-ferroelectric domain walls in BiFeO3](https://arxiv.org/abs/1810.06668)　強誘電体の分域壁が内部の構造的な結合によって不安定になる理論を示し、局所構造の解釈を補う。
 
-（本文5,898字・読了目安 約7分）
+（本文5,928字・読了目安 約7分）
