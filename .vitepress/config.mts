@@ -153,6 +153,7 @@ export default defineConfig(withEnglish({
 
       { text: '2026年12月', collapsed: false, items: [
         { text: '2026-12-30', collapsed: false, items: [
+          { text: "長距離相互作用はなぜスピングラス秩序を支えられるのか", link: '/topic/2612/2026-12-30_long-range-ising-spin-glass-order' },
           { text: "位相を保存する雑音のもとでも二次元XY模型の長距離秩序はなぜ消えるのか", link: '/topic/2612/2026-12-30_phase-slips-destroy-xy-order' },
           { text: "層状強誘電体In₂Se₃の巨大な圧電せん断が電流を減らす仕組み", link: '/topic/2612/2026-12-30_piezoelectric-shear-in2se3-electronic-instability' },
           { text: "スピン波の分散から読み解く多体量子もつれの深さ", link: '/topic/2612/2026-12-30_magnon-dispersion-and-entanglement-depth' },

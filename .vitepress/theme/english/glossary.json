@@ -120,6 +120,12 @@
   "topic/2612/2026-12-17_zak-topology-in-p-wave-magnets"
  ],
  [
+  "イジング模型",
+  "Ising model",
+  "各格子点に互いに反対の二つの値を取るスピンを置き、スピン間の相互作用を定めた統計力学模型。",
+  "topic/2612/2026-12-30_long-range-ising-spin-glass-order"
+ ],
+ [
   "エイジング",
   "Aging",
   "非平衡系の物性や応答が、系を準備してからの経過時間に依存して変化する現象。",
@@ -154,6 +160,12 @@
   "Gaussian unitary ensemble",
   "ユニタリ相似変換に対して不変なガウス分布に従う複素エルミート行列の集団。",
   "topic/2612/2026-12-24_quantum-vortex-instability-random-matrices"
+ ],
+ [
+  "ガウス摂動",
+  "Gaussian perturbation",
+  "系のハミルトニアンや模型のパラメータなどに加える、ガウス分布に従う確率的な変化。",
+  "topic/2612/2026-12-30_long-range-ising-spin-glass-order"
  ],
  [
   "ガウス対揺らぎ",
@@ -334,6 +346,18 @@
   "Spin ice",
   "磁気モーメントが四面体の頂点に並び、各四面体で二つが内向き、二つが外向きになる磁性体である。",
   "topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy"
+ ],
+ [
+  "スピングラス",
+  "Spin glass",
+  "磁気相互作用の競合などにより、スピンが空間的に不規則な向きに凍結する磁性体またはその相。",
+  "topic/2612/2026-12-30_long-range-ising-spin-glass-order"
+ ],
+ [
+  "スピンの重なり",
+  "Spin overlap",
+  "二つのスピン配置の類似度を表す量で、イジングスピンでは対応する格子点のスピンの積を空間平均したもの。",
+  "topic/2612/2026-12-30_long-range-ising-spin-glass-order"
  ],
  [
   "スピン軌道結合",
@@ -826,6 +850,18 @@
   "Leggett mode",
   "複数の凝縮成分の相対位相が揺れる集団振動。",
   "topic/2612/2026-12-16_flat-band-superconductors-subgap-phase-absorption"
+ ],
+ [
+  "レプリカ",
+  "Replica",
+  "不規則系の統計力学において、同一の凍結不規則性のもとで独立に熱平衡分布に従う系の複製。",
+  "topic/2612/2026-12-30_long-range-ising-spin-glass-order"
+ ],
+ [
+  "レプリカ対称性の破れ",
+  "Replica symmetry breaking",
+  "不規則系のレプリカ理論において、レプリカ間の重なりを表す秩序パラメータがレプリカの任意の置換に対する対称性を失う現象。",
+  "topic/2612/2026-12-30_long-range-ising-spin-glass-order"
  ],
  [
   "圧電せん断係数",
@@ -2176,6 +2212,12 @@
   "Heat capacity",
   "ある部分を単位温度だけ温めるのに必要なエネルギー。",
   "topic/2612/2026-12-17_identifying-layers-in-thermal-networks"
+ ],
+ [
+  "熱力学極限",
+  "Thermodynamic limit",
+  "粒子密度などの示強変数を一定に保ちながら、系の体積と自由度の数をともに無限大にする極限。",
+  "topic/2612/2026-12-30_long-range-ising-spin-glass-order"
  ],
  [
   "波数メッシュ",
