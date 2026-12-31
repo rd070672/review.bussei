@@ -21,7 +21,12 @@ export default {
     "/topic/2701/2027-01-01_bilayer-spins-fibonacci-topological-order",
     "/topic/2612/2026-12-31_electron-density-reciprocal-space-learning",
     "/topic/2612/2026-12-31_polar-vortex-gradient-energy-dynamics",
-    "/topic/2612/2026-12-31_exploration-exploitation-solid-electrolyte-discovery"
+    "/topic/2612/2026-12-31_exploration-exploitation-solid-electrolyte-discovery",
+    "/topic/2612/2026-12-31_amorphous-silicon-pressure-percolation",
+    "/topic/2612/2026-12-31_minimal-quantum-metric-disordered-flat-bands",
+    "/topic/2612/2026-12-30_long-range-ising-spin-glass-order",
+    "/topic/2612/2026-12-30_phase-slips-destroy-xy-order",
+    "/topic/2612/2026-12-30_piezoelectric-shear-in2se3-electronic-instability"
   ],
   "https://notes.bussei.jp": [
     "/elem/15-p",
