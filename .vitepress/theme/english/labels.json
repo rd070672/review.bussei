@@ -1859,5 +1859,6 @@
   "リチウム析出": "Lithium plating",
   "充電率": "State of charge (SOC)",
   "超体積": "Hypervolume indicator",
-  "電気的に孤立したリチウム": "Electrically isolated lithium"
+  "電気的に孤立したリチウム": "Electrically isolated lithium",
+  "リチウムイオン電池の充電波形は、表し方で最適な条件の見つけやすさが変わる": "How the choice of waveform representation affects the search for optimal lithium-ion battery charging protocols"
 }
