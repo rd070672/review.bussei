@@ -168,12 +168,17 @@ export function renderArticle(source, slug) {
   return content.replace('<ArticleHeart />', byline + '\n\n<ArticleHeart />' + summary)
 }
 
-// Older articles can use complete sentences from their own conclusion.
-// Skip references, equations, headings, sentence fragments and questions.
+// Use the opening sentence of each of the three conclusion paragraphs.
 function conclusionLines(source) {
   const section = source.split(/^## (?:\d+[.．]\s*)?(?:総括|まとめ|結論)[^\n]*$/m)[1]?.split(/^## /m)[0]
   if (!section) return []
-  const rows = section.split(/\n\s*\n/).map(p => p.trim().split(/(?<=。)/)[0])
-    .filter(line => /^[\p{L}0-9「]/u.test(line) && line.endsWith('。') && !/[\n<>$*\[\]#]/.test(line) && line.length >= 18 && line.length <= 110)
-  return rows.length >= 3 ? rows.slice(0, 3) : []
+  const rows = section.trim().split(/\n\s*\n/).map(p => p.trim().split(/(?<=。)/)[0])
+    .filter(line => /^[\p{L}0-9「]/u.test(line) && line.endsWith('。') && !/[\n<>$*\[\]#]/.test(line))
+  if (rows.length === 3 && rows.every(line => {
+    const length = Array.from(line).length
+    return length >= 14 && length <= 36
+  })) return rows
+  // Preserve the summaries of older reviews written under the previous limits.
+  const legacy = rows.filter(line => line.length >= 18 && line.length <= 110)
+  return legacy.length >= 3 ? legacy.slice(0, 3) : []
 }
