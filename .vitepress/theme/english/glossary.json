@@ -504,6 +504,12 @@
   "topic/2612/2026-12-31_minimal-quantum-metric-disordered-flat-bands"
  ],
  [
+  "ニューラル作用素",
+  "Neural operator",
+  "関数空間の間の写像をデータから学習するニューラルネットワーク。",
+  "topic/2612/2026-12-31_electron-density-reciprocal-space-learning"
+ ],
+ [
   "ネールベクトル",
   "Néel vector",
   "二つの副格子の磁化の差で定義する秩序の向きと大きさ。",
@@ -1788,6 +1794,12 @@
   "topic/2612/2026-12-24_polarization-stacking-chiral-phonons-nbocl2"
  ],
  [
+  "正規化平均絶対誤差",
+  "Normalized mean absolute error",
+  "予測値と参照値の差の絶対値の平均を、同じ次元をもつ所定の基準量で割った無次元の誤差指標。",
+  "topic/2612/2026-12-31_electron-density-reciprocal-space-learning"
+ ],
+ [
   "正定値行列",
   "Positive definite matrix",
   "任意の非零ベクトルに対して対応する二次形式が正の値を取る実対称行列または複素エルミート行列。",
@@ -2164,6 +2176,12 @@
   "Electron spin resonance",
   "磁場中でエネルギーが分かれたスピン状態の間に、適切な周波数の電磁場を加えて遷移を起こす現象。",
   "topic/2612/2026-12-21_exchange-field-and-charge-fluctuations"
+ ],
+ [
+  "電子密度",
+  "Electron density",
+  "空間の各位置における単位体積当たりの電子数の期待値を表す量。",
+  "topic/2612/2026-12-31_electron-density-reciprocal-space-learning"
  ],
  [
   "凍結不規則性",

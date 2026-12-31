@@ -22,6 +22,7 @@ hero:
 ## トピック記事
 
 ### 2026年12月31日更新
+- [結晶の単位胞を変えても電子密度を予測できるのはなぜか](topic/2612/2026-12-31_electron-density-reciprocal-space-learning)
 - [分極渦の形がほとんど変わらなくても振動はなぜ遅くなるのか](topic/2612/2026-12-31_polar-vortex-gradient-energy-dynamics)
 - [大規模言語モデルはなぜ似た結晶ばかり提案するのか―固体電解質の探索と改良を切り替える](topic/2612/2026-12-31_exploration-exploitation-solid-electrolyte-discovery)
 - [アモルファスシリコンはなぜ加圧で軟らかくなるのか――四面体の乱れがつながるまで](topic/2612/2026-12-31_amorphous-silicon-pressure-percolation)

@@ -1506,5 +1506,8 @@
   "脱分極場": "Depolarization field",
   "動的フェーズフィールド法": "Dynamic phase-field method",
   "分極渦": "Polarization vortex",
-  "分極勾配エネルギー": "Polarization gradient energy"
+  "分極勾配エネルギー": "Polarization gradient energy",
+  "ニューラル作用素": "Neural operator",
+  "正規化平均絶対誤差": "Normalized mean absolute error",
+  "電子密度": "Electron density"
 }

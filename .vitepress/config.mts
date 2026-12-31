@@ -157,6 +157,7 @@ export default defineConfig(withEnglish({
 
       { text: '2026年12月', collapsed: false, items: [
         { text: '2026-12-31', collapsed: false, items: [
+          { text: "結晶の単位胞を変えても電子密度を予測できるのはなぜか", link: '/topic/2612/2026-12-31_electron-density-reciprocal-space-learning' },
           { text: "分極渦の形がほとんど変わらなくても振動はなぜ遅くなるのか", link: '/topic/2612/2026-12-31_polar-vortex-gradient-energy-dynamics' },
           { text: "大規模言語モデルはなぜ似た結晶ばかり提案するのか―固体電解質の探索と改良を切り替える", link: '/topic/2612/2026-12-31_exploration-exploitation-solid-electrolyte-discovery' },
           { text: "アモルファスシリコンはなぜ加圧で軟らかくなるのか――四面体の乱れがつながるまで", link: '/topic/2612/2026-12-31_amorphous-silicon-pressure-percolation' },
