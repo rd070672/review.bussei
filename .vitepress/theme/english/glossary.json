@@ -510,6 +510,12 @@
   "topic/2612/2026-12-16_altermagnetic-multipoles-charge-and-pairing"
  ],
  [
+  "ネルンスト・アインシュタインの関係",
+  "Nernst–Einstein relation",
+  "荷電粒子間の運動の相関を無視できる場合に、電気伝導率を各粒子種の数密度、電荷、自己拡散係数および絶対温度に結び付ける関係。",
+  "topic/2612/2026-12-31_exploration-exploitation-solid-electrolyte-discovery"
+ ],
+ [
   "パーコレーション",
   "Percolation",
   "局所的なつながりが広がり、系の一端から他端まで通じる経路が生じる現象。",
@@ -1320,6 +1326,12 @@
   "topic/2612/2026-12-18_force-errors-and-crystal-relaxation"
  ],
  [
+  "固体電解質",
+  "Solid electrolyte",
+  "固体状態でイオンを伝導し、電子伝導がイオン伝導に比べて十分に小さい材料。",
+  "topic/2612/2026-12-31_exploration-exploitation-solid-electrolyte-discovery"
+ ],
+ [
   "固定配置評価",
   "Fixed-geometry evaluation",
   "座標と格子を保持した一点でエネルギー、力、応力を基準と比較する試験。",
@@ -1962,6 +1974,12 @@
   "topic/2612/2026-12-17_mattergen2-high-k-dielectrics"
  ],
  [
+  "探索と活用",
+  "Exploration and exploitation",
+  "未知の選択肢に関する情報を得る探索と、既知の情報を利用して利益を得る活用に、限られた試行を配分する意思決定の問題。",
+  "topic/2612/2026-12-31_exploration-exploitation-solid-electrolyte-discovery"
+ ],
+ [
   "端末内推論",
   "On-device inference",
   "ダウンロードしたモデルを利用者の端末で実行し、入力に対する予測や回答を求める処理。",
@@ -2428,6 +2446,12 @@
   "Mean drift velocity",
   "多数の粒子の符号付き変位を平均し、時間当たりに換算した速度である。",
   "topic/2612/2026-12-19_active-particle-transport-through-soft-obstacles"
+ ],
+ [
+  "平均最小距離",
+  "Average minimum distances (AMD)",
+  "周期点集合の各点から第何近接かに応じて隣接点までの距離を求め、近接順位ごとに平均した値を並べた構造記述子。",
+  "topic/2612/2026-12-31_exploration-exploitation-solid-electrolyte-discovery"
  ],
  [
   "平均初到達時間",

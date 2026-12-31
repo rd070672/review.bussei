@@ -22,6 +22,7 @@ hero:
 ## トピック記事
 
 ### 2026年12月31日更新
+- [大規模言語モデルはなぜ似た結晶ばかり提案するのか―固体電解質の探索と改良を切り替える](topic/2612/2026-12-31_exploration-exploitation-solid-electrolyte-discovery)
 - [アモルファスシリコンはなぜ加圧で軟らかくなるのか――四面体の乱れがつながるまで](topic/2612/2026-12-31_amorphous-silicon-pressure-percolation)
 - [乱れた平坦バンドで電子対の流れを決める最小量子計量](topic/2612/2026-12-31_minimal-quantum-metric-disordered-flat-bands)
 

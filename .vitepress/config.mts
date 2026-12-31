@@ -156,6 +156,7 @@ export default defineConfig(withEnglish({
 
       { text: '2026年12月', collapsed: false, items: [
         { text: '2026-12-31', collapsed: false, items: [
+          { text: "大規模言語モデルはなぜ似た結晶ばかり提案するのか―固体電解質の探索と改良を切り替える", link: '/topic/2612/2026-12-31_exploration-exploitation-solid-electrolyte-discovery' },
           { text: "アモルファスシリコンはなぜ加圧で軟らかくなるのか――四面体の乱れがつながるまで", link: '/topic/2612/2026-12-31_amorphous-silicon-pressure-percolation' },
           { text: "乱れた平坦バンドで電子対の流れを決める最小量子計量", link: '/topic/2612/2026-12-31_minimal-quantum-metric-disordered-flat-bands' },
         ]},
