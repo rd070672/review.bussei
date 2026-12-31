@@ -22,6 +22,7 @@ hero:
 ## トピック記事
 
 ### 2027年1月1日更新
+- [リチウムイオン電池の充電波形は、表し方で最適な条件の見つけやすさが変わる](topic/2701/2027-01-01_battery-charging-waveform-search)
 - [二層の量子磁石から純粋なフィボナッチ位相を探す](topic/2701/2027-01-01_bilayer-spins-fibonacci-topological-order)
 
 ### 2026年12月31日更新

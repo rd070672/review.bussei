@@ -260,11 +260,21 @@ html { scroll-padding-top:calc(var(--vp-nav-height) + var(--vp-layout-top-height
   #bussei-menu > a {height:100%}
 }
 @media(max-width:959px){
-  :root .bussei-strip > div {width:min(var(--series-width),100% - 16px);--gap:clamp(8px,3vw,24px);justify-content:flex-start}
+  :root .bussei-strip > div {--gap:6px;justify-content:space-between}
+  /* Reserve the logo and menu hit areas even when the device enlarges text. */
+  :root .bussei-strip > div > a:not(:first-child) {
+    flex:0 1 auto;min-width:0;display:block;line-height:var(--vp-layout-top-height);
+    overflow:hidden;text-overflow:ellipsis
+  }
   .bussei-strip button.bussei-more {
-    margin-inline-start:auto;
-    display:block;border:0;border-radius:6px;background:transparent;color:var(--vp-c-text-1);
-    font:700 16px/1 var(--vp-font-family-base);letter-spacing:1px;cursor:pointer;padding:0;width:36px;height:36px
+    flex:none;display:flex;align-items:center;justify-content:center;
+    width:36px;height:36px;margin:0;padding:0;
+    border:0;border-radius:6px;background:transparent;color:var(--vp-c-text-1);
+    font-size:0;letter-spacing:0;cursor:pointer
+  }
+  .bussei-strip button.bussei-more::before {
+    content:"";width:4px;height:4px;border-radius:50%;background:currentColor;
+    box-shadow:-7px 0 currentColor,7px 0 currentColor
   }
   .bussei-strip .bussei-more:is(:hover,:has(+ :popover-open)){background:var(--vp-c-brand-soft)}
   #bussei-menu {
@@ -292,10 +302,13 @@ html { scroll-padding-top:calc(var(--vp-nav-height) + var(--vp-layout-top-height
   .site-links nav:has(> a[href^="https://jobs.bussei.jp/"]) > a:nth-child(n+5) {order:2}
 }
 @media(max-width:600px){
-  :root .bussei-strip > div {width:calc(100% - 20px);--gap:clamp(10px,4vw,20px);font-size:clamp(12px,3.15vw,15px)}
+  :root .bussei-strip > div {
+    width:max-content;min-width:var(--series-width);max-width:calc(100% - 16px);
+    --gap:0px;font-size:clamp(12px,3.15vw,15px)
+  }
+  :root .bussei-strip > div > a:not(:first-child) {flex-grow:1;text-align:center;padding-inline:3px}
   :root .bussei-strip > div > a:first-child {font-size:16px;margin:0}
   :root .bussei-strip > div > a:first-child::after {display:none}
-  .bussei-strip > div > a:not(:first-child)::before {content:"";position:absolute;inset:0 calc(var(--gap) / -2)}
   .site-links nav,.associate-disclosure {font-size:14px}
 }
 @media(max-width:500px){
@@ -305,7 +318,7 @@ html { scroll-padding-top:calc(var(--vp-nav-height) + var(--vp-layout-top-height
   .site-links nav {--footer-gap:10px}
 }
 @media(max-width:359px){
-  :root .bussei-strip > div {width:calc(100% - 12px);--gap:10px}
+  :root .bussei-strip > div > a:not(:first-child) {padding-inline:2px;letter-spacing:-.025em}
 }
 
 /* Shared page controls */

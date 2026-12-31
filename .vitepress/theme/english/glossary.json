@@ -582,6 +582,12 @@
   "topic/2612/2026-12-28_bilayer-mote2-coherent-hexcitons"
  ],
  [
+  "パレート前線",
+  "Pareto front",
+  "多目的最適化において、他の目的を悪化させずにはどの目的も改善できない実行可能解の目的関数値の集合。",
+  "topic/2701/2027-01-01_battery-charging-waveform-search"
+ ],
+ [
   "ハロー状態",
   "Halo state",
   "粒子間の結合が弱く、相互作用が強く働く領域の外側にまで波動関数が大きく広がった束縛状態。",
@@ -904,6 +910,12 @@
   "Lieb–Liniger model",
   "直線上を動く同種のボース粒子が、同じ位置に来たときに相互作用する量子多体系の模型。",
   "topic/2612/2026-12-20_gaussian-pair-fluctuations-fermi-gas"
+ ],
+ [
+  "リチウム析出",
+  "Lithium plating",
+  "リチウムイオンが電極表面で電子を受け取り、金属リチウムとして析出する電気化学反応。",
+  "topic/2701/2027-01-01_battery-charging-waveform-search"
  ],
  [
   "リフシッツ点",
@@ -1740,6 +1752,12 @@
   "topic/2612/2026-12-18_self-bound-rotating-molecular-condensates"
  ],
  [
+  "充電率",
+  "State of charge (SOC)",
+  "電池の満充電時の容量に対する、現在の残存容量の割合。",
+  "topic/2701/2027-01-01_battery-charging-waveform-search"
+ ],
+ [
   "重い電子系",
   "Heavy-fermion system",
   "強い電子相関により、低温で自由電子の質量を大幅に上回る有効質量を持つ準粒子が現れる電子系。",
@@ -2118,6 +2136,12 @@
   "topic/2612/2026-12-24_polarization-stacking-chiral-phonons-nbocl2"
  ],
  [
+  "超体積",
+  "Hypervolume indicator",
+  "多目的最適化において、解集合の少なくとも一つの目的ベクトルが優越し、基準点を優越する目的空間内の領域の体積。",
+  "topic/2701/2027-01-01_battery-charging-waveform-search"
+ ],
+ [
   "超伝導ギャップ",
   "Superconducting gap",
   "超伝導に伴って生じる準粒子の励起スペクトルのエネルギーギャップ。",
@@ -2212,6 +2236,12 @@
   "Charge density wave",
   "平均電子密度が空間的に周期変調した状態。",
   "topic/2612/2026-12-16_altermagnetic-multipoles-charge-and-pairing"
+ ],
+ [
+  "電気的に孤立したリチウム",
+  "Electrically isolated lithium",
+  "電極との電子伝導経路を失い、電極を介した電気化学的な酸化還元に参加できなくなった金属リチウム。",
+  "topic/2701/2027-01-01_battery-charging-waveform-search"
  ],
  [
   "電気変位場",
