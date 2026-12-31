@@ -16,7 +16,12 @@ export default {
     "/topic/2612/2026-12-18_heavy-tailed-forcing-shapes-stationary-distributions",
     "/topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy",
     "/topic/2612/2026-12-18_self-bound-rotating-molecular-condensates",
-    "/topic/2612/2026-12-18_force-errors-and-crystal-relaxation"
+    "/topic/2612/2026-12-18_force-errors-and-crystal-relaxation",
+    "/topic/2701/2027-01-01_battery-charging-waveform-search",
+    "/topic/2701/2027-01-01_bilayer-spins-fibonacci-topological-order",
+    "/topic/2612/2026-12-31_electron-density-reciprocal-space-learning",
+    "/topic/2612/2026-12-31_polar-vortex-gradient-energy-dynamics",
+    "/topic/2612/2026-12-31_exploration-exploitation-solid-electrolyte-discovery"
   ],
   "https://notes.bussei.jp": [
     "/elem/15-p",
@@ -33,6 +38,10 @@ export default {
     "/calc/amorphous",
     "/calc/wien2k",
     "/calc/bloch",
-    "/data/free-energy-principle"
+    "/data/free-energy-principle",
+    "/sys/linux",
+    "/sys/good-code",
+    "/calc/berry",
+    "/calc/thermodynamics-calc"
   ]
 }
