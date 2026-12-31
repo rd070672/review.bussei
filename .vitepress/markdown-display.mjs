@@ -32,3 +32,20 @@ export function articleEmphasis(md) {
     }
   })
 }
+
+// Inspect actual Markdown links and embedded book cards, ignoring code samples.
+export function flagAmazonLinks(md) {
+  const affiliate = /^https?:\/\/(?:www\.)?amazon\.co\.jp\/[^\s]*[?&]tag=bussei-22(?:[&#]|$)/i
+  function isPlacement(token) {
+    if (token.type === 'link_open') return affiliate.test(token.attrGet('href') || '')
+    if (token.type === 'inline') return token.children?.some(isPlacement)
+    if (token.type !== 'html_block' && token.type !== 'html_inline') return false
+    for (const [, href] of token.content.matchAll(/<a\s[^>]*?\bhref\s*=\s*["']([^"']+)["']/gi)) {
+      if (affiliate.test(href.replaceAll('&amp;', '&'))) return true
+    }
+    return false
+  }
+  md.core.ruler.after('inline', 'amazon-links', state => {
+    if (state.env.frontmatter && state.tokens.some(isPlacement)) state.env.frontmatter.hasAmazonLink = true
+  })
+}

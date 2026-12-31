@@ -54,7 +54,12 @@ export default {
             ]
           : null
       },
-      'layout-bottom': () => [h(Bussei, {area:'footer'}), h(PageScroll)]
+      'layout-bottom': () => [
+        page.value.frontmatter.hasAmazonLink ? h('p', {class:'associate-disclosure'},
+          'Amazonのアソシエイトとして、Bussei.jpは適格販売により収入を得ています。') : null,
+        h(Bussei, {area:'footer'}),
+        h(PageScroll)
+      ]
     })
   },
   enhanceApp({ app }) {

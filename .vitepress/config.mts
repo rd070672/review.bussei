@@ -16,7 +16,7 @@ import { articleFields, fields, renderArticle, siteOrigin } from './fields.mjs'
 import { addResearchLinks } from './research.mjs'
 import { groupHomeArticles } from './home-articles.mjs'
 import { addRelated, relatedArticles } from './related.mjs'
-import { articleEmphasis } from './markdown-display.mjs'
+import { articleEmphasis, flagAmazonLinks } from './markdown-display.mjs'
 import { mathRendering } from './math-cache.mjs'
 
 const math = mathRendering()
@@ -45,6 +45,7 @@ export default defineConfig(withEnglish({
     config(md) {
       math.config?.(md)
       articleEmphasis(md)
+      flagAmazonLinks(md)
       md.core.ruler.before('block', 'home-articles', (state) => {
         if (state.env.relativePath === 'index.md' && state.env.frontmatter?.layout === 'home') {
           state.src = groupHomeArticles(state.src, published).replace(/^### (\d+)年(\d+)月(\d+)日更新$/gm,

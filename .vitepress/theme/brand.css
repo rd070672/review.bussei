@@ -29,12 +29,12 @@
 .bussei-strip > div { width: var(--series-width); margin: auto; display:flex; align-items:center; height:100%; }
 /* Use the destination site's accent for both Japanese and English links. */
 .bussei-strip a[href^="https://bussei.jp/"]          { --site-accent:#1E3A5F }
-.bussei-strip a[href^="https://features.bussei.jp/"] { --site-accent:#11685E }
+.bussei-strip a[href^="https://features.bussei.jp/"] { --site-accent:#AC7608 }
 .bussei-strip a[href^="https://review.bussei.jp/"]   { --site-accent:#2563EB }
 .bussei-strip a[href^="https://notes.bussei.jp/"]    { --site-accent:#0D9488 }
 .bussei-strip a[href^="https://tools.bussei.jp/"]    { --site-accent:#7C3AED }
 .bussei-strip a[href^="https://ai.bussei.jp/"]       { --site-accent:#C24C0B }
-.bussei-strip a[href^="https://llm.bussei.jp/"]      { --site-accent:#AC7608 }
+.bussei-strip a[href^="https://llm.bussei.jp/"]      { --site-accent:#702D61 }
 .bussei-strip a[href^="https://jobs.bussei.jp/"]     { --site-accent:#397524 }
 .bussei-strip a[href^="https://statics.bussei.jp/"]  { --site-accent:#B32259 }
 .bussei-strip > div > a, #bussei-menu > a {
@@ -203,13 +203,24 @@ html { scroll-padding-top:calc(var(--vp-nav-height) + var(--vp-layout-top-height
   .article-page .VPContent::before, .VPDoc:has(.article-heart)::before {display:none}
 }
 .site-links {position:relative; z-index:1; margin-top:32px; padding:24px 16px 30px; border-top:1px solid var(--vp-c-divider); background:var(--vp-c-bg); text-align:center; color:var(--vp-c-text-2); font-size:14px}
-.site-links nav {display:flex; flex-wrap:wrap; gap:4px 20px; justify-content:center; margin-bottom:10px}
+.site-links nav {--footer-gap:20px; display:flex; flex-wrap:wrap; gap:4px var(--footer-gap); justify-content:center; margin-bottom:10px}
 .site-links a {white-space:nowrap; padding-block:4px}
+.site-links nav > a:first-child:has(+ a[href^="https://features.bussei.jp/"]) {position:relative}
+.site-links nav > a:first-child:has(+ a[href^="https://features.bussei.jp/"])::after {
+  content:"";position:absolute;right:calc(var(--footer-gap) / -2);top:50%;transform:translateY(-50%);
+  width:1px;height:1em;background:var(--vp-c-text-2);opacity:.75;pointer-events:none
+}
+.associate-disclosure {
+  position:relative;z-index:1;margin:32px 0 0;padding:24px 16px 14px;
+  border-top:1px solid var(--vp-c-divider);background:var(--vp-c-bg);
+  color:var(--vp-c-text-2);text-align:center;line-height:1.7;text-wrap:pretty
+}
+.associate-disclosure + .site-links {margin-top:0;padding-top:0;border-top:0}
 .site-links a:hover {color:var(--vp-c-brand-1);text-decoration:underline}
 .bussei-language .unavailable {white-space:nowrap;font-size:12px;cursor:default}
 .bussei-language .unavailable span {color:var(--vp-c-text-2)}
 @media(max-width:959px) {
-  .site-links nav {gap:3px 12px}
+  .site-links nav {--footer-gap:12px;row-gap:3px}
   .bussei-language .unavailable {font-size:11px}
 }
 
@@ -234,7 +245,7 @@ html { scroll-padding-top:calc(var(--vp-nav-height) + var(--vp-layout-top-height
 :root .bussei-language {font-size:13px}
 .bussei-strip .bussei-language {line-height:1.35}
 .bussei-strip > div > a {line-height:1.35}
-.site-links nav {font-size:15px}
+.site-links nav,.associate-disclosure {font-size:15px}
 
 .bussei-strip .bussei-more {display:none}
 .bussei-strip :is(a,button):focus-visible {outline:2px solid currentColor;outline-offset:-2px}
@@ -249,8 +260,9 @@ html { scroll-padding-top:calc(var(--vp-nav-height) + var(--vp-layout-top-height
   #bussei-menu > a {height:100%}
 }
 @media(max-width:959px){
-  :root .bussei-strip > div {width:min(var(--series-width),100% - 16px);--gap:clamp(8px,3vw,24px);justify-content:space-between}
+  :root .bussei-strip > div {width:min(var(--series-width),100% - 16px);--gap:clamp(8px,3vw,24px);justify-content:flex-start}
   .bussei-strip button.bussei-more {
+    margin-inline-start:auto;
     display:block;border:0;border-radius:6px;background:transparent;color:var(--vp-c-text-1);
     font:700 16px/1 var(--vp-font-family-base);letter-spacing:1px;cursor:pointer;padding:0;width:36px;height:36px
   }
@@ -268,7 +280,7 @@ html { scroll-padding-top:calc(var(--vp-nav-height) + var(--vp-layout-top-height
   /* Keep the nine site links in two centered rows, with Tools starting the second. */
   .site-links nav:has(> a[href^="https://jobs.bussei.jp/"]) {
     font-size:clamp(12px,3.5vw,15px);
-    gap:0 clamp(4px,2vw,16px);
+    --footer-gap:clamp(4px,2vw,16px);row-gap:0;
   }
   .site-links nav:has(> a[href^="https://jobs.bussei.jp/"]) > a {
     padding:7px 4px;
@@ -280,19 +292,20 @@ html { scroll-padding-top:calc(var(--vp-nav-height) + var(--vp-layout-top-height
   .site-links nav:has(> a[href^="https://jobs.bussei.jp/"]) > a:nth-child(n+5) {order:2}
 }
 @media(max-width:600px){
-  :root .bussei-strip > div {width:calc(100% - 20px);--gap:clamp(5px,1.8vw,10px);font-size:clamp(12px,3.15vw,15px)}
+  :root .bussei-strip > div {width:calc(100% - 20px);--gap:clamp(10px,4vw,20px);font-size:clamp(12px,3.15vw,15px)}
   :root .bussei-strip > div > a:first-child {font-size:16px;margin:0}
   :root .bussei-strip > div > a:first-child::after {display:none}
   .bussei-strip > div > a:not(:first-child)::before {content:"";position:absolute;inset:0 calc(var(--gap) / -2)}
-  .site-links nav {font-size:14px;column-gap:12px}
+  .site-links nav,.associate-disclosure {font-size:14px}
 }
 @media(max-width:500px){
   .bussei-strip > div > a:first-child span {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
   :root .bussei-strip > div {font-size:clamp(12px,3.6vw,15px)}
-  .site-links nav {font-size:13px;column-gap:10px}
+  .site-links nav,.associate-disclosure {font-size:13px}
+  .site-links nav {--footer-gap:10px}
 }
 @media(max-width:359px){
-  :root .bussei-strip > div {width:calc(100% - 12px);--gap:4px}
+  :root .bussei-strip > div {width:calc(100% - 12px);--gap:10px}
 }
 
 /* Shared page controls */
