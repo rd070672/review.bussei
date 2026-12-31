@@ -155,6 +155,12 @@ export default defineConfig(withEnglish({
 
     sidebar: [
 
+      { text: '2027年1月', collapsed: false, items: [
+        { text: '2027-01-01', collapsed: false, items: [
+          { text: "二層の量子磁石から純粋なフィボナッチ位相を探す", link: '/topic/2701/2027-01-01_bilayer-spins-fibonacci-topological-order' },
+        ]},
+      ]},
+
       { text: '2026年12月', collapsed: false, items: [
         { text: '2026-12-31', collapsed: false, items: [
           { text: "結晶の単位胞を変えても電子密度を予測できるのはなぜか", link: '/topic/2612/2026-12-31_electron-density-reciprocal-space-learning' },

@@ -21,6 +21,9 @@ hero:
 
 ## トピック記事
 
+### 2027年1月1日更新
+- [二層の量子磁石から純粋なフィボナッチ位相を探す](topic/2701/2027-01-01_bilayer-spins-fibonacci-topological-order)
+
 ### 2026年12月31日更新
 - [結晶の単位胞を変えても電子密度を予測できるのはなぜか](topic/2612/2026-12-31_electron-density-reciprocal-space-learning)
 - [分極渦の形がほとんど変わらなくても振動はなぜ遅くなるのか](topic/2612/2026-12-31_polar-vortex-gradient-energy-dynamics)

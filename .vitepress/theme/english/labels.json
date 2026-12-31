@@ -1509,5 +1509,14 @@
   "分極勾配エネルギー": "Polarization gradient energy",
   "ニューラル作用素": "Neural operator",
   "正規化平均絶対誤差": "Normalized mean absolute error",
-  "電子密度": "Electron density"
+  "電子密度": "Electron density",
+  "エニオン": "Anyon",
+  "エニオン凝縮": "Anyon condensation",
+  "カイラルスピン液体": "Chiral spin liquid",
+  "セミオン": "Semion",
+  "トポロジカル秩序": "Topological order",
+  "フィボナッチエニオン": "Fibonacci anyon",
+  "モジュラーS行列": "Modular S matrix",
+  "基底状態の縮退": "Ground-state degeneracy",
+  "最小もつれ状態": "Minimally entangled state"
 }

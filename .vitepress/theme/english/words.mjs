@@ -12,6 +12,7 @@ function makeEnglish(dict,missing=()=>{},found=()=>{}){
    if(!japanese.test(key))return key==='Favorite'?'Favorites':key
    if(key.startsWith('/ '))return '/ '+translate(key.slice(2))
    let m
+   if(m=key.match(/^原図 Fig\. (S?\d+)$/))return 'Original Fig. '+m[1]
    if(m=key.match(/^記事更新日? (\d{4}-\d\d-\d\d)$/))return 'Updated '+m[1]
    if(m=key.match(/^(\d+) 記事$/))return m[1]+' articles'
    if(m=key.match(/^(\d{4})年(\d+)月$/))return ['January','February','March','April','May','June','July','August','September','October','November','December'][+m[2]-1]+' '+m[1]

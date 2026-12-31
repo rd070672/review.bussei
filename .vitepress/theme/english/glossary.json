@@ -132,6 +132,18 @@
   "topic/2612/2026-12-29_mechanical-memory-kovacs-effect"
  ],
  [
+  "エニオン",
+  "Anyon",
+  "二次元系でボース統計やフェルミ統計とは異なる交換統計に従う粒子または準粒子である。",
+  "topic/2701/2027-01-01_bilayer-spins-fibonacci-topological-order"
+ ],
+ [
+  "エニオン凝縮",
+  "Anyon condensation",
+  "ボソン的なエニオンが新たな相の真空と同一視され、準粒子の種類や統計が再編される現象である。",
+  "topic/2701/2027-01-01_bilayer-spins-fibonacci-topological-order"
+ ],
+ [
   "エネルギー損失関数",
   "Energy-loss function",
   "電子が物質を通過するときに、どのエネルギーの励起を起こしやすいかを示す無次元の関数である。",
@@ -154,6 +166,12 @@
   "Chiral indices",
   "グラフェンの二つの格子ベクトルで管の円周を指定する整数対。",
   "topic/2612/2026-12-17_carbon-nanotube-chirality-and-transport"
+ ],
+ [
+  "カイラルスピン液体",
+  "Chiral spin liquid",
+  "通常の磁気長距離秩序を持たず、時間反転対称性が破れた量子スピン液体である。",
+  "topic/2701/2027-01-01_bilayer-spins-fibonacci-topological-order"
  ],
  [
   "ガウスユニタリ集団",
@@ -432,6 +450,12 @@
   "topic/2612/2026-12-28_bilayer-mote2-coherent-hexcitons"
  ],
  [
+  "セミオン",
+  "Semion",
+  "同種の二粒子を反時計回りに交換すると波動関数の位相が正の四分の一周期だけ変化する可換エニオンである。",
+  "topic/2701/2027-01-01_bilayer-spins-fibonacci-topological-order"
+ ],
+ [
   "セミディラック点",
   "Semi-Dirac point",
   "二つのバンドが接し、直交する一方向ではエネルギー差が変位の絶対値に、もう一方向では変位の二乗に比例する点。",
@@ -478,6 +502,12 @@
   "De Gennes narrowing",
   "粒子の配置に特徴的な間隔があると、その間隔に対応する密度の揺らぎがゆっくり緩和し、散乱スペクトルの幅が狭くなる現象。",
   "topic/2612/2026-12-20_benzene-diffusion-on-supported-monolayers"
+ ],
+ [
+  "トポロジカル秩序",
+  "Topological order",
+  "多体系の基底状態における長距離量子もつれによって特徴づけられる秩序である。",
+  "topic/2701/2027-01-01_bilayer-spins-fibonacci-topological-order"
  ],
  [
   "トリオン",
@@ -568,6 +598,12 @@
   "Band curvature",
   "結晶中の励起のエネルギーを波数の関数として描いたときの曲がり方で、波数に関する二階微分で表す。",
   "topic/2612/2026-12-19_magnon-trapping-real-space-quantum-geometry"
+ ],
+ [
+  "フィボナッチエニオン",
+  "Fibonacci anyon",
+  "同種の二粒子の融合結果が真空または元と同種の粒子となる非可換エニオンである。",
+  "topic/2701/2027-01-01_bilayer-spins-fibonacci-topological-order"
  ],
  [
   "フーリエ係数",
@@ -784,6 +820,12 @@
   "Mode hybridization",
   "複数のモードが相互に結合し、元の各モードの特徴を併せ持つ固有モードが形成される現象。",
   "topic/2612/2026-12-24_polarization-stacking-chiral-phonons-nbocl2"
+ ],
+ [
+  "モジュラーS行列",
+  "Modular S matrix",
+  "トーラスの二つの基本周期を交換して一方の向きを反転する変換を、基底状態空間上で表す行列である。",
+  "topic/2701/2027-01-01_bilayer-spins-fibonacci-topological-order"
  ],
  [
   "もつれの深さ",
@@ -1102,6 +1144,12 @@
   "Intermittent forcing",
   "一定値を保つ区間が不規則に続き、区間の境界で値を引き直す外力である。",
   "topic/2612/2026-12-18_heavy-tailed-forcing-shapes-stationary-distributions"
+ ],
+ [
+  "基底状態の縮退",
+  "Ground-state degeneracy",
+  "系の最低エネルギーに対応する線形独立な量子状態が複数存在することである。",
+  "topic/2701/2027-01-01_bilayer-spins-fibonacci-topological-order"
  ],
  [
   "幾何学的魔法角",
@@ -1474,6 +1522,12 @@
   "First turning point",
   "入射中に表面へ向いていた原子の法線方向の速度が、最初に外向きへ転じる位置。",
   "topic/2612/2026-12-18_hydrogen-scattering-from-tungsten-surfaces"
+ ],
+ [
+  "最小もつれ状態",
+  "Minimally entangled state",
+  "系の二分割を固定したとき、所定の状態部分空間内でもつれエントロピーが極小となる量子状態である。",
+  "topic/2701/2027-01-01_bilayer-spins-fibonacci-topological-order"
  ],
  [
   "最小周期",

@@ -268,6 +268,40 @@
   background-color: #fff;
 }
 
+/* Article numbering and explanatory text stay outside the source image. */
+.vp-doc .review-figure {
+  margin: 2rem 0;
+  padding: 1.25rem 0 1rem;
+  border-top: 2px solid var(--accent);
+  border-bottom: 1px solid var(--vp-c-divider);
+  break-inside: avoid;
+}
+.vp-doc .review-figure figcaption {
+  color: #1e3a5f;
+  font-size: clamp(1.14rem, 2.6vw, 1.42rem);
+  font-weight: 700;
+  line-height: 1.45;
+  text-align: left;
+}
+.vp-doc .review-figure figcaption span {
+  display: block;
+  color: var(--accent);
+  margin-bottom: .35rem;
+  font-size: .875rem;
+  letter-spacing: .06em;
+}
+.dark .vp-doc .review-figure figcaption { color: var(--vp-c-text-1); }
+.dark .vp-doc .review-figure figcaption span { color: var(--vp-c-brand-1); }
+.vp-doc .review-figure > p { margin: 1rem 0 0; }
+.vp-doc .review-figure img { display: block; margin: auto; max-width: 100%; height: auto; }
+.vp-doc .review-figure > p:last-of-type {
+  border-top: 1px solid var(--vp-c-divider);
+  padding-top: .9rem;
+  font-size: .9rem;
+  line-height: 1.75;
+  color: var(--vp-c-text-2);
+}
+
 /* Article fields */
 .vp-doc .field-badge {
   display: inline-flex;
