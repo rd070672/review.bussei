@@ -22,7 +22,11 @@
 .vp-doc :is(ul,p):has(.field-badge) {list-style:none;font-size:.92rem}
 .vp-doc ul:has(.field-badge) li {margin:0; padding:6px 0; line-height:1.7}
 .vp-doc ul:has(.field-badge) li + li {border-top:1px solid var(--vp-c-divider)}
-@media(max-width:600px){.vp-doc .findings,.vp-doc :is(ul,p):has(.field-badge){padding:12px 14px}}
+@media(max-width:600px){
+  .vp-doc .findings,.vp-doc :is(ul,p):has(.field-badge){padding:12px 14px}
+  .home-articles.vp-doc ul:lang(ja):has(.field-badge){padding-inline:8px;margin-inline:-8px}
+}
+.vp-doc li > a > .field-badge + span:lang(ja){word-break:auto-phrase;line-break:strict;overflow-wrap:anywhere}
 
 .research-links{gap:10px 20px;line-height:1.7;margin-bottom:16px}
 .vp-doc .research-links{display:grid;border:1px solid var(--vp-c-divider);background:var(--vp-c-bg-soft);border-radius:10px;margin-top:30px;padding:18px}
