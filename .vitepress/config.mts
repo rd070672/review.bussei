@@ -155,6 +155,7 @@ export default defineConfig(withEnglish({
 
       { text: '2027年1月', collapsed: false, items: [
         { text: '2027-01-01', collapsed: false, items: [
+          { text: "鉄系超伝導接合で界面磁化はなぜ超電流に方向性を生むのか", link: '/topic/2701/2027-01-01_interfacial-magnetization-josephson-diode' },
           { text: "量子ドットでマヨラナ交換の測定結果を補正する", link: '/topic/2701/2027-01-01_majorana-braiding-quantum-dot-feedback' },
           { text: "リチウムイオン電池の充電波形は、表し方で最適な条件の見つけやすさが変わる", link: '/topic/2701/2027-01-01_battery-charging-waveform-search' },
           { text: "二層の量子磁石から純粋なフィボナッチ位相を探す", link: '/topic/2701/2027-01-01_bilayer-spins-fibonacci-topological-order' },

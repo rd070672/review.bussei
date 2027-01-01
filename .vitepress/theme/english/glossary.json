@@ -324,10 +324,28 @@
   "topic/2612/2026-12-16_chiral-boron-phosphide-nonlinear-optics"
  ],
  [
+  "シャピロステップ",
+  "Shapiro steps",
+  "交流駆動されたジョセフソン接合で、位相差の時間発展が外部駆動に同期して電流電圧特性に現れる定電圧の階段状構造。",
+  "topic/2701/2027-01-01_interfacial-magnetization-josephson-diode"
+ ],
+ [
   "ジャロシンスキー・守谷相互作用",
   "Dzyaloshinskii–Moriya interaction",
   "二つのスピンの外積と結晶構造などで決まるベクトルとの内積で表される反対称交換相互作用。",
   "topic/2612/2026-12-30_phase-slips-destroy-xy-order"
+ ],
+ [
+  "ジョセフソンダイオード効果",
+  "Josephson diode effect",
+  "ジョセフソン接合において、正方向と負方向の臨界電流の絶対値が異なる現象。",
+  "topic/2701/2027-01-01_interfacial-magnetization-josephson-diode"
+ ],
+ [
+  "ジョセフソン接合",
+  "Josephson junction",
+  "二つの超伝導体を弱く結合し、両側の超伝導秩序パラメータの位相差に応じて超電流が流れる接合。",
+  "topic/2701/2027-01-01_interfacial-magnetization-josephson-diode"
  ],
  [
   "ジョルダン・ウィグナー変換",
@@ -664,6 +682,12 @@
   "Förster transfer",
   "遷移双極子間の相互作用で、電子励起が分子間を移る過程。",
   "topic/2612/2026-12-15_exciton-decay-at-organic-metal-interfaces"
+ ],
+ [
+  "フラウンホーファー干渉パターン",
+  "Fraunhofer interference pattern",
+  "ジョセフソン接合の各位置を流れる超電流の干渉により、臨界電流の磁束依存性に現れる単スリット回折に似たパターン。",
+  "topic/2701/2027-01-01_interfacial-magnetization-josephson-diode"
  ],
  [
   "プランキアン散逸",
@@ -1644,6 +1668,12 @@
   "topic/2612/2026-12-19_magnon-trapping-real-space-quantum-geometry"
  ],
  [
+  "磁気共鳴",
+  "Magnetic resonance",
+  "磁気モーメントや磁化を周期的に駆動すると、その固有振動数付近で振動振幅やエネルギー吸収が増大する現象。",
+  "topic/2701/2027-01-01_interfacial-magnetization-josephson-diode"
+ ],
+ [
   "磁気空間群",
   "Magnetic space group",
   "結晶の原子配置と磁気モーメントの配列を保つ、時間反転を伴う場合も含めた空間対称操作の群である。",
@@ -2286,6 +2316,12 @@
   "topic/2612/2026-12-31_electron-density-reciprocal-space-learning"
  ],
  [
+  "電流位相関係",
+  "Current–phase relation",
+  "ジョセフソン接合を流れる超電流を、接合両側の超伝導秩序パラメータのゲージ不変な位相差の関数として表す関係。",
+  "topic/2701/2027-01-01_interfacial-magnetization-josephson-diode"
+ ],
+ [
   "凍結不規則性",
   "Quenched disorder",
   "障害物の場所を無作為に選び、その後は動かさずに粒子を追う条件である。",
@@ -2830,6 +2866,12 @@
   "Critical rotation",
   "回転角周波数が面内の調和トラップの角周波数に等しくなり、遠心効果が面内の閉じ込めを打ち消す条件。",
   "topic/2612/2026-12-18_self-bound-rotating-molecular-condensates"
+ ],
+ [
+  "臨界電流",
+  "Critical current",
+  "所定の条件下で超伝導体や超伝導接合が電圧を生じずに定常的に流せる電流の限界値。",
+  "topic/2701/2027-01-01_interfacial-magnetization-josephson-diode"
  ],
  [
   "臨界粒径",
