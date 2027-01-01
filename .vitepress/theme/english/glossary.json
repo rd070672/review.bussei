@@ -1164,6 +1164,12 @@
   "topic/2701/2027-01-01_bilayer-spins-fibonacci-topological-order"
  ],
  [
+  "幾何学的位相",
+  "Geometric phase",
+  "量子状態の時間発展に伴う位相のうち、動力学的位相を除いた、射影ヒルベルト空間での経路の幾何学的性質に依存する成分。",
+  "topic/2701/2027-01-01_majorana-braiding-quantum-dot-feedback"
+ ],
+ [
   "幾何学的魔法角",
   "Geometric magic angle",
   "二層の逆格子と低エネルギー状態を担う高対称点の配置で決まり、対応する格子比のもとで近づくとモアレブリルアンゾーンの縮小によりバンドが平坦化するねじれ角。",
@@ -1902,6 +1908,12 @@
   "topic/2612/2026-12-19_spin-projected-orbital-optimized-configuration-interaction"
  ],
  [
+  "全編み込み",
+  "Full braid",
+  "二つのエニオンを同じ向きに二度交換し、一方が他方の周囲を一周するのと等価な軌跡を描かせる操作。",
+  "topic/2701/2027-01-01_majorana-braiding-quantum-dot-feedback"
+ ],
+ [
   "塑性なだれ",
   "Plastic avalanche",
   "力を取り除いても元に戻らない局所的な再配置が連続し、まとまった変形を生む現象をいう。",
@@ -2086,6 +2098,12 @@
   "Elastoplastic model",
   "可逆的な弾性変形と不可逆的な塑性変形を組み合わせて材料の力学的応答を記述する模型。",
   "topic/2612/2026-12-29_mechanical-memory-kovacs-effect"
+ ],
+ [
+  "断熱近似",
+  "Adiabatic approximation",
+  "ハミルトニアンの変化が十分に遅いとき、異なる瞬時エネルギー固有空間の間の遷移を無視する近似。",
+  "topic/2701/2027-01-01_majorana-braiding-quantum-dot-feedback"
  ],
  [
   "断熱不変量",
@@ -2296,6 +2314,12 @@
   "Dynamical mean-field theory",
   "相互作用のある格子系を自己無撞着に決まる有効媒質中の量子不純物問題に写像し、局所的な動的相関を扱う理論。",
   "topic/2612/2026-12-29_bilayer-nickelate-orbital-mott-localization"
+ ],
+ [
+  "動力学的位相",
+  "Dynamical phase",
+  "量子状態の時間発展に伴う位相のうち、エネルギー期待値の時間積分を換算プランク定数で割り、負号を付けた成分。",
+  "topic/2701/2027-01-01_majorana-braiding-quantum-dot-feedback"
  ],
  [
   "匿名構造照合",
@@ -2640,6 +2664,12 @@
   "topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy"
  ],
  [
+  "編み込み",
+  "Braiding",
+  "エニオンなどの励起の軌跡が時空内で組みひもを形成するように励起を移動させ、量子状態に変換を施す操作。",
+  "topic/2701/2027-01-01_majorana-braiding-quantum-dot-feedback"
+ ],
+ [
   "保存雑音",
   "Conserved noise",
   "局所的な揺らぎを生じさせながら、対象とする物理量の系全体での総量を保存する確率的な駆動。",
@@ -2712,6 +2742,12 @@
   "topic/2612/2026-12-20_disorder-electron-transport-high-entropy-alloys"
  ],
  [
+  "融合チャネル",
+  "Fusion channel",
+  "複数のエニオンを融合させたときに生じ得る全トポロジカル電荷によって区別される量子状態の区分。",
+  "topic/2701/2027-01-01_majorana-braiding-quantum-dot-feedback"
+ ],
+ [
   "揺動散逸定理",
   "Fluctuation–dissipation theorem",
   "熱平衡にある系の自発的な揺らぎと、弱い外部摂動に対する線形応答の散逸成分との関係を与える定理。",
@@ -2740,6 +2776,12 @@
   "Quantum annealing",
   "量子ゆらぎの強さを時間とともに調整し、対象とするハミルトニアンの基底状態を探索する手法。",
   "topic/2612/2026-12-29_quantum-annealing-coherent-core-correlations"
+ ],
+ [
+  "量子ドット",
+  "Quantum dot",
+  "電子や正孔を空間の三方向すべてに閉じ込めることで、離散的なエネルギー準位が生じる微小な系。",
+  "topic/2701/2027-01-01_majorana-braiding-quantum-dot-feedback"
  ],
  [
   "量子フィッシャー情報",
