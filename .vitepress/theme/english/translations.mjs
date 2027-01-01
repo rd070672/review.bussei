@@ -4422,7 +4422,7 @@ export default {
  "乱れた超伝導体で光子の信号が急速に減衰する理由": "Why photon signals decay rapidly in disordered superconductors",
  "分極と層のずれが決めるNbOCl₂のフォノンの回転": "How polarization and layer displacement control phonon rotation in NbOCl₂",
  "量子渦はどれほどの確率で不安定になるか――音波との共鳴をランダム行列で読む": "How often do quantum vortices become unstable? A random matrix analysis of acoustic resonances",
- "柱の上を細くして粒子の詰まりを防ぐ――微小流路で粒径分離を保つ条件": "Tapered posts prevent clogging during particle size separation in microchannels",
+ "柱の上を細くして粒子の詰まりを防ぐ――微小流路で粒径分離を保つ条件": "How tapered pillars can reduce clogging during particle separation in microchannels",
  "Ni置換で超伝導が消えても温度に比例する抵抗率が残る理由をCeCoIn₅の電子構造から探る": "Why resistivity remains linear in temperature after Ni substitution suppresses superconductivity in CeCoIn₅",
  "自己推進粒子はなぜ探針を溶媒より低温に保てるのか": "How self-propelled particles can cool a probe below the solvent temperature",
  "量子磁石から一つの励起を送り出す――臨界イジング鎖のマヨラナ波束と遠距離相関": "Launching a single excitation in a quantum magnet to probe Majorana wave packets and long-range correlations in the critical Ising chain",
