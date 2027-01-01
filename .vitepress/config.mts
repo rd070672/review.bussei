@@ -1,4 +1,3 @@
-import { redirectMergedArticles } from './merged-articles.mjs'
 import { withEnglish } from './theme/english/build.mjs'
 import { analyticsScript } from './theme/analytics.mjs'
 import { verifiedArticle } from './theme/verified-article.mjs'
@@ -89,9 +88,8 @@ export default defineConfig(withEnglish({
     ]
   },
 
-  buildEnd(site) {
+  buildEnd() {
     math.buildEnd()
-    redirectMergedArticles(site.outDir)
   },
 
   head: [

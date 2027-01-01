@@ -48,7 +48,6 @@
   "topic/2605/2026-05-30_uncertainty-aware-MLIP-CRPS.md": "2026-06-02",
   "topic/2606/2026-06-01_CSP-MACE.md": "2026-06-02",
   "topic/2606/2026-06-01_NMC-MACE.md": "2026-06-02",
-  "topic/2606/2026-06-01_kappa-surrogate.md": "2026-06-02",
   "topic/2605/2026-05-29_stat-phys-neural-networks.md": "2026-05-29",
   "topic/2605/2026-05-29_ElementsClaw-autonomous-superconductor-discovery.md": "2026-05-29",
   "topic/2605/2026-05-29_ising-potts-machines.md": "2026-05-29",
@@ -104,7 +103,6 @@
   "topic/2605/figures/2605.08960/README.md": "2026-05-17",
   "topic/2605/2026-05-10_Li3YCl6-strain-ionic-transport.md": "2026-05-10",
   "topic/2605/2026-05-10_NNP-TBC-Ga2O3-SiC.md": "2026-05-10",
-  "topic/2605/2026-05-10_composition-SR.md": "2026-05-10",
   "focus/miura/2026-05_magnetostriction-damping.md": "2026-05-10",
   "topic/2605/2026-05-09_NV-center-spin-dynamics-ML.md": "2026-05-10",
   "topic/2605/2026-05-09_born-qualified-autonomous-materials.md": "2026-05-10",
@@ -125,7 +123,6 @@
   "topic/2605/2026-05-06_llg-surrogate-model.md": "2026-05-06",
   "topic/2605/2026-05-06_nonreciprocal-active-phase.md": "2026-05-06",
   "focus/mbn/2026-05_MBN-DomainWall.md": "2026-05-04",
-  "focus/mbn_0/2026-05_mbn-domain-wall-dynamics.md": "2026-05-04",
   "topic/2605/2026-05-04_nanoindentation-size-correction.md": "2026-05-04",
   "topic/2605/2026-05-04_QERNEL-large-electron-model.md": "2026-05-04",
   "topic/2605/2026-05_EIS-RL-AutoREC.md": "2026-05-04",
@@ -217,7 +214,6 @@
   "topic/2605/2026-05_TMD-thermal-transport.md": "2026-05-02",
   "topic/2605/2026-05_optical-phonoelectric.md": "2026-05-02",
   "topic/2605/2026-05_altermagnet-quantum-geometry.md": "2026-05-02",
-  "topic/2605/2026-05_altermagnetism_quantum_geometry.md": "2026-05-02",
   "about.md": "2026-03-09",
   "changelog.md": "2026-03-09",
   "index.md": "2026-03-09"
@@ -344,7 +340,6 @@
   "topic/2605/2026-05-09_thermoelectric-GNN-transport.md": "2026-12-16",
   "topic/2605/2026-05-10_Li3YCl6-strain-ionic-transport.md": "2026-12-16",
   "topic/2605/2026-05-10_NNP-TBC-Ga2O3-SiC.md": "2026-12-16",
-  "topic/2605/2026-05-10_composition-SR.md": "2026-12-16",
   "topic/2605/2026-05-10_meta-legnet-interpretable-catalysis.md": "2026-12-16",
   "topic/2605/2026-05-10_polarizable-multipole-mlip-spectroscopy.md": "2026-12-16",
   "topic/2605/2026-05-14_CrystalREPA.md": "2026-12-16",
@@ -421,7 +416,6 @@
   "topic/2605/2026-05_TMD-thermal-transport.md": "2026-12-16",
   "topic/2605/2026-05_ZIF-polymorph-ML.md": "2026-12-16",
   "topic/2605/2026-05_altermagnet-quantum-geometry.md": "2026-12-16",
-  "topic/2605/2026-05_altermagnetism_quantum_geometry.md": "2026-12-16",
   "topic/2605/2026-05_bandgap-GNN-benchmark.md": "2026-12-16",
   "topic/2605/2026-05_moire-ballistic-exciton-transport.md": "2026-12-16",
   "topic/2605/2026-05_optical-phonoelectric.md": "2026-12-16",
@@ -431,7 +425,6 @@
   "topic/2605/2026-05_vicsek-ml-phase.md": "2026-12-16",
   "topic/2606/2026-06-01_CSP-MACE.md": "2026-12-16",
   "topic/2606/2026-06-01_NMC-MACE.md": "2026-12-16",
-  "topic/2606/2026-06-01_kappa-surrogate.md": "2026-12-16",
   "topic/2606/2026-06-02_MLEPI.md": "2026-12-16",
   "topic/2606/2026-06-02_broken-scaling-laws-materials.md": "2026-12-16",
   "topic/2606/2026-06-03_BiMat-ML.md": "2026-12-16",
@@ -442,7 +435,6 @@
   "fields/[field].md": "2026-12-16",
   "topic/2605/figures/2502.13626/README.md": "2026-05-17",
   "topic/2605/figures/2605.08960/README.md": "2026-05-17",
-  "focus/mbn_0/2026-05_mbn-domain-wall-dynamics.md": "2026-05-04",
   "topic/2604/2026-04_autoregressive-entropy-production-RNN.md": "2026-05-02"
  }
 }
